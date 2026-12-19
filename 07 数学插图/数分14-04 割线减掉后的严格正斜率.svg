@@ -1,0 +1,28 @@
+<svg width="900" height="402" viewBox="0 0 900 402" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="898" height="400" rx="12" fill="#ffffff" stroke="#d5e0ea" stroke-width="1.5"/>
+  <text x="450" y="36" text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="600" fill="#1e293b">非仿射函数偏离端点割线：左段斜率严格大于 s</text>
+  <line x1="90" y1="330" x2="820" y2="330" stroke="#8195a7" stroke-width="1.5"/>
+  <line x1="110" y1="350" x2="110" y2="65" stroke="#8195a7" stroke-width="1.5"/>
+  <polygon points="820,330 812,326 812,334" fill="#8195a7"/>
+  <polygon points="110,65 106,73 114,73" fill="#8195a7"/>
+  <!-- Endpoint secant -->
+  <line x1="130" y1="274.0" x2="770" y2="193.5" stroke="#235fae" stroke-width="2.2"/>
+  <!-- Subinterval secant (a, f(a)) to (x0, f(x0)) -->
+  <line x1="130" y1="274.0" x2="450.0" y2="169.3" stroke="#b2580b" stroke-width="2" stroke-dasharray="6,5"/>
+  <!-- Curve -->
+  <polyline points="130.0,274.0 136.4,271.2 142.8,268.3 149.2,265.5 155.6,262.7 162.0,259.9 168.4,257.1 174.8,254.3 181.2,251.5 187.6,248.8 194.0,246.0 200.4,243.3 206.8,240.6 213.2,238.0 219.6,235.3 226.0,232.7 232.4,230.1 238.8,227.5 245.2,225.0 251.6,222.5 258.0,220.0 264.4,217.6 270.8,215.2 277.2,212.9 283.6,210.6 290.0,208.3 296.4,206.1 302.8,204.0 309.2,201.8 315.6,199.8 322.0,197.7 328.4,195.8 334.8,193.9 341.2,192.0 347.6,190.2 354.0,188.4 360.4,186.7 366.8,185.1 373.2,183.5 379.6,182.0 386.0,180.6 392.4,179.2 398.8,177.8 405.2,176.5 411.6,175.3 418.0,174.2 424.4,173.1 430.8,172.1 437.2,171.1 443.6,170.2 450.0,169.3 456.4,168.6 462.8,167.9 469.2,167.2 475.6,166.6 482.0,166.1 488.4,165.7 494.8,165.3 501.2,164.9 507.6,164.7 514.0,164.5 520.4,164.3 526.8,164.2 533.2,164.2 539.6,164.2 546.0,164.3 552.4,164.4 558.8,164.6 565.2,164.9 571.6,165.2 578.0,165.5 584.4,166.0 590.8,166.4 597.2,166.9 603.6,167.5 610.0,168.1 616.4,168.7 622.8,169.4 629.2,170.2 635.6,170.9 642.0,171.7 648.4,172.6 654.8,173.5 661.2,174.4 667.6,175.4 674.0,176.3 680.4,177.3 686.8,178.4 693.2,179.5 699.6,180.5 706.0,181.6 712.4,182.8 718.8,183.9 725.2,185.1 731.6,186.3 738.0,187.5 744.4,188.6 750.8,189.9 757.2,191.1 763.6,192.3 770.0,193.5" fill="none" stroke="#007d75" stroke-width="3"/>
+  <!-- Gap g(x0) -->
+  <line x1="450.0" y1="169.3" x2="450.0" y2="233.8" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="130" y1="274.0" x2="130" y2="330" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <line x1="450.0" y1="233.8" x2="450.0" y2="330" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <line x1="770" y1="193.5" x2="770" y2="330" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <circle cx="130" cy="274.0" r="4.5" fill="#235fae"/>
+  <circle cx="770" cy="193.5" r="4.5" fill="#235fae"/>
+  <circle cx="450.0" cy="169.3" r="4.5" fill="#007d75"/>
+  <text x="130" y="352" text-anchor="middle" font-family="serif" font-size="16" font-style="italic" fill="#334155">a</text>
+  <text x="450.0" y="352" text-anchor="middle" font-family="serif" font-size="16" font-style="italic" fill="#334155">x₀</text>
+  <text x="770" y="352" text-anchor="middle" font-family="serif" font-size="16" font-style="italic" fill="#334155">b</text>
+  <text x="465" y="185" font-family="'Noto Sans SC', sans-serif" font-size="14" fill="#dc2626">g(x₀) &gt; 0</text>
+  <text x="240" y="145" font-family="'Noto Sans SC', sans-serif" font-size="14" fill="#b2580b">左段割线斜率 &gt; s</text>
+  <text x="580" y="252" font-family="'Noto Sans SC', sans-serif" font-size="14" fill="#235fae">端点割线（斜率 s）</text>
+</svg>

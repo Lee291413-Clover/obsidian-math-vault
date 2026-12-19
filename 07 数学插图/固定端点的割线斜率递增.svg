@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 580" width="840" height="580" role="img" aria-labelledby="title desc">
+  <title id="title">固定左端点时下凸函数的割线斜率递增</title>
+  <desc id="desc">固定下凸曲线上的点 a；当右端点从 b 增大到 c，从 a 出发的割线斜率增大。</desc>
+  <rect x="0" y="0" width="840" height="580" rx="18" fill="#ffffff"/>
+  <line x1="95" y1="372.69" x2="785" y2="372.69" stroke="#e8edf3" stroke-width="1"/>
+  <text x="80" y="377.69" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#526176">1</text>
+  <line x1="95" y1="297.38" x2="785" y2="297.38" stroke="#e8edf3" stroke-width="1"/>
+  <text x="80" y="302.38" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#526176">2</text>
+  <line x1="95" y1="222.07" x2="785" y2="222.07" stroke="#e8edf3" stroke-width="1"/>
+  <text x="80" y="227.07" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#526176">3</text>
+  <line x1="95" y1="146.77" x2="785" y2="146.77" stroke="#e8edf3" stroke-width="1"/>
+  <text x="80" y="151.77" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#526176">4</text>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#26364a"/></marker></defs>
+  <line x1="95" y1="448" x2="807" y2="448" stroke="#26364a" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="95" y1="448" x2="95" y2="52" stroke="#26364a" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="809" y="475" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-style="italic" fill="#26364a">x</text>
+  <text x="86" y="45" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-style="italic" fill="#26364a">y</text>
+  <text x="91" y="475" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#526176">O</text>
+  <line x1="301.10" y1="448" x2="301.10" y2="455" stroke="#26364a" stroke-width="1.7"/>
+  <text x="301.10" y="477" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#526176">1</text>
+  <line x1="525.13" y1="448" x2="525.13" y2="455" stroke="#26364a" stroke-width="1.7"/>
+  <text x="525.13" y="477" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#526176">2</text>
+  <line x1="749.16" y1="448" x2="749.16" y2="455" stroke="#26364a" stroke-width="1.7"/>
+  <text x="749.16" y="477" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#526176">3</text>
+  <line x1="200.29" y1="436.61" x2="401.92" y2="368.83" stroke="#0f9f8f" stroke-width="4.2"/>
+  <line x1="200.29" y1="436.61" x2="670.75" y2="183.57" stroke="#e0523f" stroke-width="4.2"/>
+  <polyline fill="none" stroke="#2563c9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="95.00,447.76 99.31,447.63 103.62,447.47 107.94,447.29 112.25,447.07 116.56,446.83 120.88,446.56 125.19,446.26 129.50,445.94 133.81,445.59 138.12,445.20 142.44,444.79 146.75,444.36 151.06,443.89 155.38,443.40 159.69,442.88 164.00,442.33 168.31,441.75 172.62,441.15 176.94,440.52 181.25,439.86 185.56,439.17 189.88,438.45 194.19,437.71 198.50,436.94 202.81,436.14 207.12,435.31 211.44,434.46 215.75,433.57 220.06,432.66 224.38,431.72 228.69,430.75 233.00,429.76 237.31,428.74 241.62,427.69 245.94,426.61 250.25,425.50 254.56,424.37 258.88,423.20 263.19,422.01 267.50,420.79 271.81,419.55 276.12,418.27 280.44,416.97 284.75,415.64 289.06,414.28 293.38,412.90 297.69,411.49 302.00,410.04 306.31,408.57 310.62,407.08 314.94,405.55 319.25,404.00 323.56,402.42 327.88,400.81 332.19,399.17 336.50,397.51 340.81,395.81 345.12,394.09 349.44,392.35 353.75,390.57 358.06,388.76 362.38,386.93 366.69,385.07 371.00,383.18 375.31,381.27 379.62,379.32 383.94,377.35 388.25,375.35 392.56,373.33 396.87,371.27 401.19,369.19 405.50,367.08 409.81,364.94 414.12,362.77 418.44,360.57 422.75,358.35 427.06,356.10 431.38,353.82 435.69,351.51 440.00,349.18 444.31,346.82 448.62,344.43 452.94,342.01 457.25,339.56 461.56,337.09 465.88,334.59 470.19,332.06 474.50,329.50 478.81,326.91 483.12,324.30 487.44,321.66 491.75,318.99 496.06,316.29 500.37,313.57 504.69,310.81 509.00,308.03 513.31,305.22 517.62,302.39 521.94,299.52 526.25,296.63 530.56,293.71 534.88,290.76 539.19,287.78 543.50,284.78 547.81,281.75 552.12,278.69 556.44,275.60 560.75,272.48 565.06,269.34 569.38,266.17 573.69,262.97 578.00,259.74 582.31,256.48 586.62,253.20 590.94,249.89 595.25,246.55 599.56,243.18 603.88,239.79 608.19,236.37 612.50,232.92 616.81,229.44 621.12,225.93 625.44,222.40 629.75,218.83 634.06,215.24 638.38,211.62 642.69,207.98 647.00,204.30 651.31,200.60 655.63,196.87 659.94,193.11 664.25,189.33 668.56,185.52 672.88,181.67 677.19,177.80 681.50,173.91 685.81,169.98 690.12,166.03 694.44,162.05 698.75,158.04 703.06,154.00 707.38,149.94 711.69,145.84 716.00,141.72 720.31,137.58 724.63,133.40 728.94,129.20 733.25,124.96 737.56,120.70 741.88,116.41 746.19,112.10 750.50,107.76 754.81,103.38 759.12,98.98 763.44,94.56 767.75,90.10 772.06,85.62 776.38,81.11 780.69,76.57 785.00,72.00"/>
+  <text x="600.00" y="249.74" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="600" fill="#1d4ed8">y = f(x)</text>
+  <circle cx="200.29" cy="436.61" r="6.5" fill="#0f766e" stroke="#ffffff" stroke-width="2"/>
+  <text x="190.29" y="468.61" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="600" fill="#152536">a</text>
+  <circle cx="401.92" cy="368.83" r="6.5" fill="#0f766e" stroke="#ffffff" stroke-width="2"/>
+  <text x="385.92" y="354.83" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="600" fill="#152536">b</text>
+  <circle cx="670.75" cy="183.57" r="6.5" fill="#b42318" stroke="#ffffff" stroke-width="2"/>
+  <text x="678.75" y="168.57" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="600" fill="#152536">c</text>
+  <line x1="90" y1="523" x2="132" y2="523" stroke="#2563c9" stroke-width="4"/>
+  <text x="142" y="530" font-family="Microsoft YaHei, 'Noto Sans CJK SC', sans-serif" font-size="19" fill="#334155">y=f(x)</text>
+  <line x1="330" y1="523" x2="372" y2="523" stroke="#0f9f8f" stroke-width="4"/>
+  <text x="382" y="530" font-family="Microsoft YaHei, 'Noto Sans CJK SC', sans-serif" font-size="19" fill="#334155">割线 ab</text>
+  <line x1="570" y1="523" x2="612" y2="523" stroke="#e0523f" stroke-width="4"/>
+  <text x="622" y="530" font-family="Microsoft YaHei, 'Noto Sans CJK SC', sans-serif" font-size="19" fill="#334155">割线 ac，b&lt;c</text>
+</svg>
