@@ -61,7 +61,7 @@ t\in\bigl(0,\tfrac{1}{2}\bigr] &\implies -\log(1-t)=\int_0^t\frac{ds}{1-s}\le 2t
 $$
 
 - 必要性：若 $\sum_{k=1}^\infty -\log(1-a_k)<\infty$，由下界立得 $\sum_{k=1}^\infty a_k<\infty$。
-- 充分性：若 $\sum_{k=1}^\infty a_k<\infty$，则 $a_k\to 0$，存在 $N$ 使 $k\ge N$ 时 $a_k\le 1/2$，从而 $-\log(1-a_k)\le 2a_k$，故 $\sum_{k=1}^\infty -\log(1-a_k)<\infty$，即 $m(C)>0$，参见[[21 无穷乘积与对数|无穷乘积与对数]]。
+- 充分性：若 $\sum_{k=1}^\infty a_k<\infty$，则 $a_k\to 0$，存在 $N$ 使 $k\ge N$ 时 $a_k\le 1/2$，从而 $-\log(1-a_k)\le 2a_k$，故 $\sum_{k=1}^\infty -\log(1-a_k)<\infty$，即 $m(C)>0$，参见[[无穷乘积与对数|无穷乘积与对数]]。
 
 **Step 2**　**第二类广义 Cantor 集（按总长删去）。** 第 $n$ 步开始前，$C_{n-1}$ 由 $2^{n-1}$ 个等长且两两不交的闭区间组成，每段长为 $\ell_{n-1}=L_{n-1}/2^{n-1}$；该步在每段正中删去长为 $a_n/2^{n-1}$ 的开区间。每段删后留下两段非退化闭区间的充要条件为
 

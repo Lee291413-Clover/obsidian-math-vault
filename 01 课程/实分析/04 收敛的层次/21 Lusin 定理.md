@@ -52,7 +52,7 @@ $\mu([a,b])<\infty$ ,use Egoroff’s Theorem $\forall\varepsilon>0$ , $\exists$ 
 $\mu(A^{C})<\varepsilon/2$ such that $f_{n}|_{A}\rightrightarrows f|_{A}$ ,thus $f|_{A}$ is continuous
 
 > [!note] Remark
-> [[19 Egorov 定理|Egorov 定理]]提供了一致收敛，再结合[[06 连续函数列一致极限的连续性|连续函数列一致极限的连续性]]，才得到 $f|_A$ 的连续性；但此时 $A$ 还未必是闭集。
+> [[19 Egorov 定理|Egorov 定理]]提供了一致收敛，再结合[[连续函数列一致极限的连续性|连续函数列一致极限的连续性]]，才得到 $f|_A$ 的连续性；但此时 $A$ 还未必是闭集。
 
 **Step 3**
 

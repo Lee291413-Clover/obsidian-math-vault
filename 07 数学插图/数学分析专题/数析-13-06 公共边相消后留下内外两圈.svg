@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="452" viewBox="0 0 900 452" role="img" stroke-linecap="round" stroke-linejoin="round"><title>公共边相消后留下内外两圈</title><desc>把带孔区域剖成八个方块，沿每个小块逆时针绕行。相邻方块在公共边上的积分相消，余下的外边界逆时针、内边界顺时针，沿两条边界行走时区域都在左侧。</desc>
+<rect x="0" y="0" width="900" height="452" rx="0" fill="#ffffff" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="1" y="1" width="898" height="450" rx="16" fill="none" stroke="#d5e0ea" stroke-width="1.6" opacity="1"/>
+<text x="215" y="51.35" fill="#1b344c" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600">每个小方块都逆时针绕行</text>
+<text x="677" y="51.35" fill="#1b344c" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600">相消后仍要沿孔壁绕一圈</text>
+<rect x="77" y="89" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<path d="M85 97L85 173" stroke="#235fae" stroke-width="3" fill="none" opacity="1"/>
+<path d="M85 140.32L79.83 129.32L90.17 129.32Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<path d="M85 173L161 173" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M128.32 173L117.32 178.17L117.32 167.83Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<path d="M161 173L161 97" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M161 129.68L166.17 140.68L155.83 140.68Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<path d="M161 97L85 97" stroke="#235fae" stroke-width="3" fill="none" opacity="1"/>
+<path d="M117.68 97L128.68 91.83L128.68 102.17Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<rect x="77" y="181" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<path d="M85 189L85 265" stroke="#235fae" stroke-width="3" fill="none" opacity="1"/>
+<path d="M85 232.32L79.83 221.32L90.17 221.32Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<path d="M85 265L161 265" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M128.32 265L117.32 270.17L117.32 259.83Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<path d="M161 265L161 189" stroke="#bb3c36" stroke-width="3" fill="none" opacity="1"/>
+<path d="M161 221.68L166.17 232.68L155.83 232.68Z" stroke="none" stroke-width="1" fill="#bb3c36" opacity="1"/>
+<path d="M161 189L85 189" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M117.68 189L128.68 183.83L128.68 194.17Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<rect x="77" y="273" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<path d="M85 281L85 357" stroke="#235fae" stroke-width="3" fill="none" opacity="1"/>
+<path d="M85 324.32L79.83 313.32L90.17 313.32Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<path d="M85 357L161 357" stroke="#235fae" stroke-width="3" fill="none" opacity="1"/>
+<path d="M128.32 357L117.32 362.17L117.32 351.83Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<path d="M161 357L161 281" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M161 313.68L166.17 324.68L155.83 324.68Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<path d="M161 281L85 281" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M117.68 281L128.68 275.83L128.68 286.17Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<rect x="169" y="89" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<path d="M177 97L177 173" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M177 140.32L171.83 129.32L182.17 129.32Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<path d="M177 173L253 173" stroke="#bb3c36" stroke-width="3" fill="none" opacity="1"/>
+<path d="M220.32 173L209.32 178.17L209.32 167.83Z" stroke="none" stroke-width="1" fill="#bb3c36" opacity="1"/>
+<path d="M253 173L253 97" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M253 129.68L258.17 140.68L247.83 140.68Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<path d="M253 97L177 97" stroke="#235fae" stroke-width="3" fill="none" opacity="1"/>
+<path d="M209.68 97L220.68 91.83L220.68 102.17Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<rect x="169" y="273" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<path d="M177 281L177 357" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M177 324.32L171.83 313.32L182.17 313.32Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<path d="M177 357L253 357" stroke="#235fae" stroke-width="3" fill="none" opacity="1"/>
+<path d="M220.32 357L209.32 362.17L209.32 351.83Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<path d="M253 357L253 281" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M253 313.68L258.17 324.68L247.83 324.68Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<path d="M253 281L177 281" stroke="#bb3c36" stroke-width="3" fill="none" opacity="1"/>
+<path d="M209.68 281L220.68 275.83L220.68 286.17Z" stroke="none" stroke-width="1" fill="#bb3c36" opacity="1"/>
+<rect x="261" y="89" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<path d="M269 97L269 173" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M269 140.32L263.83 129.32L274.17 129.32Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<path d="M269 173L345 173" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M312.32 173L301.32 178.17L301.32 167.83Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<path d="M345 173L345 97" stroke="#235fae" stroke-width="3" fill="none" opacity="1"/>
+<path d="M345 129.68L350.17 140.68L339.83 140.68Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<path d="M345 97L269 97" stroke="#235fae" stroke-width="3" fill="none" opacity="1"/>
+<path d="M301.68 97L312.68 91.83L312.68 102.17Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<rect x="261" y="181" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<path d="M269 189L269 265" stroke="#bb3c36" stroke-width="3" fill="none" opacity="1"/>
+<path d="M269 232.32L263.83 221.32L274.17 221.32Z" stroke="none" stroke-width="1" fill="#bb3c36" opacity="1"/>
+<path d="M269 265L345 265" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M312.32 265L301.32 270.17L301.32 259.83Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<path d="M345 265L345 189" stroke="#235fae" stroke-width="3" fill="none" opacity="1"/>
+<path d="M345 221.68L350.17 232.68L339.83 232.68Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<path d="M345 189L269 189" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M301.68 189L312.68 183.83L312.68 194.17Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<rect x="261" y="273" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<path d="M269 281L269 357" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M269 324.32L263.83 313.32L274.17 313.32Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<path d="M269 357L345 357" stroke="#235fae" stroke-width="3" fill="none" opacity="1"/>
+<path d="M312.32 357L301.32 362.17L301.32 351.83Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<path d="M345 357L345 281" stroke="#235fae" stroke-width="3" fill="none" opacity="1"/>
+<path d="M345 313.68L350.17 324.68L339.83 324.68Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<path d="M345 281L269 281" stroke="#576f83" stroke-width="2" fill="none" opacity="1"/>
+<path d="M301.68 281L312.68 275.83L312.68 286.17Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<text x="215" y="233.65" fill="#576f83" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">孔</text>
+<rect x="539" y="89" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<rect x="539" y="181" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<rect x="539" y="273" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<rect x="631" y="89" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<rect x="631" y="273" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<rect x="723" y="89" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<rect x="723" y="181" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<rect x="723" y="273" width="92" height="92" rx="0" fill="#eff6f9" stroke="#bfced9" stroke-width="1.4" opacity="1"/>
+<text x="677" y="233.65" fill="#576f83" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">孔</text>
+<path d="M539 89L539 365" stroke="#235fae" stroke-width="4.3" fill="none" opacity="1"/>
+<path d="M539 246.32L531.48 230.32L546.52 230.32Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<path d="M631 181L723 181" stroke="#bb3c36" stroke-width="4.1" fill="none" opacity="1"/>
+<path d="M683.44 181L669.44 187.58L669.44 174.42Z" stroke="none" stroke-width="1" fill="#bb3c36" opacity="1"/>
+<path d="M539 365L815 365" stroke="#235fae" stroke-width="4.3" fill="none" opacity="1"/>
+<path d="M696.32 365L680.32 372.52L680.32 357.48Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<path d="M723 181L723 273" stroke="#bb3c36" stroke-width="4.1" fill="none" opacity="1"/>
+<path d="M723 233.44L716.42 219.44L729.58 219.44Z" stroke="none" stroke-width="1" fill="#bb3c36" opacity="1"/>
+<path d="M815 365L815 89" stroke="#235fae" stroke-width="4.3" fill="none" opacity="1"/>
+<path d="M815 207.68L822.52 223.68L807.48 223.68Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<path d="M723 273L631 273" stroke="#bb3c36" stroke-width="4.1" fill="none" opacity="1"/>
+<path d="M670.56 273L684.56 266.42L684.56 279.58Z" stroke="none" stroke-width="1" fill="#bb3c36" opacity="1"/>
+<path d="M815 89L539 89" stroke="#235fae" stroke-width="4.3" fill="none" opacity="1"/>
+<path d="M657.68 89L673.68 81.48L673.68 96.52Z" stroke="none" stroke-width="1" fill="#235fae" opacity="1"/>
+<path d="M631 273L631 181" stroke="#bb3c36" stroke-width="4.1" fill="none" opacity="1"/>
+<path d="M631 220.56L637.58 234.56L624.42 234.56Z" stroke="none" stroke-width="1" fill="#bb3c36" opacity="1"/>
+<path d="M390 227L502.32 227" stroke="#576f83" stroke-width="2.5" fill="none" opacity="1"/>
+<path d="M510 227L498 232.64L498 221.36Z" stroke="none" stroke-width="1" fill="#576f83" opacity="1"/>
+<text x="450" y="205.3" fill="#576f83" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400">公共边</text>
+<text x="450" y="262.3" fill="#576f83" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400">反向抵消</text>
+<text x="215" y="416.65" fill="#576f83" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400">灰色箭头总是成对出现</text>
+<text x="590" y="416.65" fill="#235fae" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">外圈逆时针</text>
+<text x="763" y="416.65" fill="#bb3c36" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="600">内圈顺时针</text>
+</svg>

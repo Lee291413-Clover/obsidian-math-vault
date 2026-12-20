@@ -68,7 +68,7 @@ $\Rightarrow\mu(E)<\varepsilon+0$ .as $n>n_{k}$ , $x\in E^{C}$ we have $|f_{n}-f
 
 ## 另一种读法
 
-令 $R_n(x)=\sup_{m\ge n}|f_m(x)-f(x)|$。逐点收敛即 $R_n(x)\downarrow 0$，一致收敛即 $\sup_x R_n(x)\downarrow 0$。若 $R_n$ 是紧空间上的连续函数，[[05 Dini 定理|Dini 定理]]直接解决这一问题；此处一般不具备连续性，原稿便以删去小测度例外集为代价，换取同样的一致控制。
+令 $R_n(x)=\sup_{m\ge n}|f_m(x)-f(x)|$。逐点收敛即 $R_n(x)\downarrow 0$，一致收敛即 $\sup_x R_n(x)\downarrow 0$。若 $R_n$ 是紧空间上的连续函数，[[Dini 定理|Dini 定理]]直接解决这一问题；此处一般不具备连续性，原稿便以删去小测度例外集为代价，换取同样的一致控制。
 
 ## 自检
 
