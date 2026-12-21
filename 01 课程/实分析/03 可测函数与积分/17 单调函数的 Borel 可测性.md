@@ -25,14 +25,14 @@ tags:
 
 $E_{a}:=\{f>a\}$ ,suppose $f(x+\varepsilon)-f(x)\ge0$ ,thus $E_{\alpha}$ is right unbounded
 
-> [!note] Remark
+> [!note]- Remark
 > 严格来说，这里用的是向上封闭性：$x\in E_a$ 且 $y>x$ 蕴含 $y\in E_a$。仅仅“无上界”并不够，例如 $\mathbb N$ 无上界却不是射线。
 
 **Step 2**
 
 $E_{a}=(m,+\infty)$ or $[m,+\infty)$ where $m=\inf\{x:f>a\}$
 
-> [!note] Remark
+> [!note]- Remark
 > 当 $E_a$ 非空且不是全直线 $\mathbb R$ 时，$m=\inf E_a\in\mathbb R$；对任意 $x>m$，由下确界定义存在 $t\in E_a$ 满足 $m\le t<x$，由单调递增立得 $x\in E_a$，而端点 $m$ 是否属于 $E_a$ 取决于 $f(m)>a$ 是否成立。空集与 $\mathbb R$ 显然也是 Borel 集；若 $f$ 单调递减，对 $-f$ 套用上述结果即可。
 
 ## 例子

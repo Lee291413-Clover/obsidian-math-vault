@@ -38,7 +38,7 @@ $\forall z\in U_{r}(z_{0})$ , $\alpha(t)=z_{0}+re^{it}$ , $f^{(n)}(z)=\frac{n!}{
 
 归纳法,assume $f^{(k)}(z)=\frac{k!}{2\pi i}\oint_{\alpha}\frac{f(\zeta)}{(\zeta-z)^{k+1}}d\zeta$
 
-> [!note] Remark
+> [!note]- Remark
 > 归纳起点 $k=0$ 是[[24 Cauchy 积分公式|Cauchy 积分公式]]。先把等式右边写成 $\frac{k!}{2\pi i}\int_0^{2\pi}F_k(t,z)\,dt$，其中
 >
 > $$
@@ -51,7 +51,7 @@ $$
 \begin{aligned}&f^{(k+1)}(z)=\frac{k!}{2\pi i}\frac{d}{dz}\oint_{\alpha}\frac{f(\zeta)}{(\zeta-z)^{k+1}}d\zeta\\&\quad =\frac{k!}{2\pi i}\oint_{\alpha}\frac{\partial}{\partial z}\frac{f(\zeta)}{(\zeta-z)^{k+1}}d\zeta\\&\quad =\frac{(k+1)!}{2\pi i}\oint_{\alpha}\frac{f(\zeta)}{(\zeta-z)^{k+2}}d\zeta\end{aligned}
 $$
 
-> [!note] Remark　为什么可以把导数移进积分号
+> [!note]- Remark　为什么可以把导数移进积分号
 > 我们验证[[26 复参数积分求导的 Leibniz 引理|复参数积分求导的 Leibniz 引理]]的条件。任取半径 $\rho\in(0,r)$，对任意 $t\in[0,2\pi]$ 与 $|w-z_0|\le\rho$ 都有 $|\alpha(t)-w|\ge r-\rho>0$。因此 $F_k(t,w)$ 及其对 $w$ 的复导数在 $[0,2\pi]\times \overline U_\rho(z_0)$ 上连续，且对每个固定 $t$，$F_k(t,\cdot)$ 在 $U_\rho(z_0)$ 上全纯。由该引理，$f^{(k)}$ 在 $U_\rho(z_0)$ 内全纯且可在积分号下对 $z$ 求导。
 >
 > 对 $z$ 求导时，负指数产生的负号与分母中 $-z$ 的链式法则负号相消，得到

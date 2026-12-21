@@ -33,7 +33,7 @@ $V(f,P)=\sum\limits_{1}^{n}|f(x_{k})-f(x_{k-1})|$ , $V_{a}^{b}(f)=\mathop{\sup}\
 
 $f\in BV\iff V_{a}^{b}(f)<\infty$
 
-> [!note] Remark
+> [!note]- Remark
 > 第一行的导数刻画需补条件。在闭区间上，$f$ 为 Lipschitz 函数，等价于 $f$ 绝对连续且 $f'\in L^\infty$。单有几乎处处导数本质有界不够。
 
 ## 直观理解

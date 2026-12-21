@@ -44,7 +44,7 @@ $$
 \begin{aligned}&\int\chi_{E}d(\mu\times\nu)=\mu\times\nu(E)\\&\quad =\int\nu(E_{x})d\mu=\int d\mu\int f_{x}d\nu\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 这一行把[[07 截面测度定理|截面测度定理]]改写成积分语言，是后面所有换序的起点。
 
 **Step 2**
@@ -55,7 +55,7 @@ $$
 \begin{aligned}&\int gd\mu\mathop{=}\limits^{\mathrm{MCT}}\lim\int g_{n}d\mu\\&\quad =\lim\int f_{n}d(\mu\times\nu)\mathop{=}\limits^{\mathrm{MCT}}\int fd(\mu\times\nu)\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 取非负简单函数 $s_n\uparrow f$。逐个固定 $x$，用单调收敛得到 $g_n(x)=\int(s_n)_x\,d\nu\uparrow\int f_x\,d\nu=g(x)$。故 $g$ 可测。再在 $X$ 与乘积空间各用一次单调收敛，
 >
 > $$
@@ -76,7 +76,7 @@ $$
 
 use Tonelli´s results on every part.
 
-> [!note] Remark
+> [!note]- Remark
 > 对 $f\in L^1$，先对 $|f|$ 应用已证的 Tonelli 定理，知 $x\mapsto\int_Y|f_x|\,d\nu$ 在 $X$ 上可积，因而几乎处处有限（即 $f_x\in L^1(\nu)$ a.e.），且内层积分的模受其控制。再将 $f$ 分解为 $u^+-u^-+i(v^+-v^-)$ 并对四项分别应用 Tonelli 定理，因四项积分均有限，可放心作线性组合；另一方向同理。
 
 ## 为什么要用三次单调收敛

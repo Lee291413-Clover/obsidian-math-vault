@@ -46,7 +46,7 @@ $$
 \begin{aligned}&\int\chi_{E}d(\mu\times\nu)=\mu\times\nu(E)\\&\quad =\int\nu(E_{x})d\mu=\int d\mu\int f_{x}d\nu\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > [[07 截面测度定理|截面测度定理]]同时保证 $x\mapsto\nu(E_x)$ 可测，所以外层积分有意义。
 
 **Step 2**
@@ -57,7 +57,7 @@ $$
 \begin{aligned}&\int gd\mu\mathop{=}\limits^{\mathrm{MCT}}\lim\int g_{n}d\mu\\&\quad =\lim\int f_{n}d(\mu\times\nu)\mathop{=}\limits^{\mathrm{MCT}}\int fd(\mu\times\nu)\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿省去了内层的单调收敛步骤：令 $g_n(x)=\int_Y f_n(x,y)\,d\nu(y)$，固定 $x$ 在 $Y$ 上用单调收敛定理得 $g_n(x)\uparrow g(x)$，从而确立 $g$ 的可测性；随后再分别在 $X$ 与 $X\times Y$ 上各用一次单调收敛定理即可。互换两个空间即得另一式。
 
 ## 与 Fubini 定理的分界

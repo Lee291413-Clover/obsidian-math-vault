@@ -42,7 +42,7 @@ $$
 
 $G$ is analytic on $A$ , $\oint_{|\zeta|=\rho} G=\oint_{|\zeta|=P} G$ since
 
-> [!note] Remark
+> [!note]- Remark
 > 不能直接对 $f(\zeta)/(\zeta-z)$ 套用环带上的积分不变性，因为 $\zeta=z$ 在环带内部构成极点。原稿改取差商 $G(\zeta)=(f(\zeta)-f(z))/(\zeta-z)$，并在 $\zeta=z$ 处补为 $f'(z)$（原稿此处误写为 $f'(\zeta)$）。由 $f$ 在 $z$ 处的 Taylor 展开，$G$ 在整个环带 $A$ 上全纯。
 
 **Step 2**
@@ -55,7 +55,7 @@ $$
 
 for any analytic $G$
 
-> [!note] Remark
+> [!note]- Remark
 > **先看图中的两圈剖分。** 对环带上全纯的 $G$，可用有限个含于 $A$ 的开圆盘覆盖紧闭环带 $\rho\le|\zeta|\le P$，再按 Lebesgue 数将径向与角向足够细地剖分成小块，使每块都落在某个全纯圆盘中，从而每块边界上的积分都为零。求和时相邻小块的公共边沿相反方向各走一次而相互抵消，最终只留逆时针的外圈与顺时针的内圈，于是两个同向圆周上的积分相等。
 
 **Step 3**
@@ -72,7 +72,7 @@ $$
 \begin{aligned}&f(z)=\frac{1}{2\pi i}\oint_{|\zeta|=P}\frac{f(\zeta)}{\zeta-z}d\zeta-\frac{1}{2\pi i}\oint_{|\zeta|=\rho}\frac{f(\zeta)}{\zeta-z}d\zeta:\\&\quad =g(z)+h(1/z)\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 点 $z$ 位于内圈之外、外圈之内。因此 $1/(\zeta-z)$ 在内圈及其内部全纯，积分为零；对外圈则由[[23 偏心圆上单极点的积分|偏心圆上单极点的积分]]得 $2\pi i$。
 
 ## 为什么内圈要减去

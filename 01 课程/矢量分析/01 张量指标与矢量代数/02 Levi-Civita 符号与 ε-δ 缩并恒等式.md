@@ -104,7 +104,7 @@ $$
 \varepsilon_{ijk}\varepsilon_{ijk} = 2\delta_{ii} = 2\times 3 = 6.
 $$
 
-> [!note] Remark（关于全缩并的组合解释）
+> [!note]- Remark（关于全缩并的组合解释）
 > $\varepsilon_{ijk}\varepsilon_{ijk}=6$ 也可直接由组合计数看出：$(i,j,k)$ 为 $(1,2,3)$ 的全排列共有 $3!=6$ 种，每种满足 $\varepsilon_{ijk}^2=(\pm 1)^2=1$，其余 $27-6=21$ 种含重复指标的项全为 $0$，总和恰为 $6$。同理，固定 $i=l$ 时其余两指标的合法排列有 $2!=2$ 种，故 $\varepsilon_{ijk}\varepsilon_{ljk}=2\delta_{il}$。
 
 ## 回看证明

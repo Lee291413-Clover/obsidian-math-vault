@@ -23,7 +23,7 @@ tags:
 
 6\. $f$ is locally representable as a convergent power series
 
-> [!note] Remark
+> [!note]- Remark
 > 第 2 条在实全可微的前提下理解。第 3 条取全部落在开集内的闭三角形。第 4 条只要求每一点附近有原函数。
 
 ## 证明思路

@@ -66,7 +66,7 @@ $$
 \oint_{\partial\Sigma} \mathbf F\cdot d\mathbf r = \iint_D (B_u-A_v)\,du\,dv = \iint_D (\nabla\times\mathbf F)\cdot(\mathbf r_u\times\mathbf r_v)\,du\,dv = \iint_\Sigma (\nabla\times\mathbf F)\cdot\mathbf n\,dS.
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 以分量 $P$ 为例，其贡献为 $(P_y y_u+P_z z_u)x_v-(P_y y_v+P_z z_v)x_u$（含 $P_x$ 的项 $P_x x_u x_v - P_x x_v x_u$ 恰好抵消）。按 $P_y,P_z$ 合并同类项，分别得到 $-P_y(x_uy_v-x_vy_u)$ 与 $P_z(z_ux_v-z_vx_u)$；$Q,R$ 两分量循坐标轮换即得完整叉积内积。
 
 **Step 3（分片拼接）**　对分片曲面 $\Sigma=\bigcup_k\Sigma_k$ 逐片选取与既定定向相容的参数，将各片等式相加；内部公共接缝因诱导定向相反成对抵消，从而得到整张曲面的 Stokes 公式。这也顺带解释了原稿为何把三个有向投影写在三阶行列式的第一行。

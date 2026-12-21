@@ -11,7 +11,7 @@ tags:
 
 Fatou´s Lemma:if $\{f_{n}\}\subset L^{+}$ ,then $\int\underline{\lim}f_{n}\le\underline{\lim}\int f_{n}\le\overline{\lim}\int f_{n}\le\int\overline{\lim}f_{n}$
 
-> [!note] Remark
+> [!note]- Remark
 > 只假设 $f_n\ge0$，原证给出第一个不等式。中间的不等式来自数列的上下极限。最后一个不等式一般不成立，若再有共同的可积上界 $g$ 就成立，见下文的反例与补证。
 
 ## 直观理解
@@ -30,7 +30,7 @@ Fatou´s Lemma:if $\{f_{n}\}\subset L^{+}$ ,then $\int\underline{\lim}f_{n}\le\u
 
 $j\ge k\ge1\Rightarrow\mathop{\inf}\limits_{n\ge k}f_{n}\le f_{j}$ ,hence $\int\mathop{\inf}\limits_{n\ge k}f_{n}\le\int f_{j}\Rightarrow\int\mathop{\inf}\limits_{n\ge k}f_{n}\le\mathop{\inf}\limits_{j\ge k}\int f_{j}$ ,let $k\to\infty$
 
-> [!note] Remark
+> [!note]- Remark
 > 先固定 $k$：左端 $\int\inf_{n\ge k}f_n$ 与 $j$ 无关，且对一切 $j\ge k$ 都不超过 $\int f_j$，因此可以对右端关于 $j\ge k$ 取下确界。
 
 **Step 2**
@@ -39,7 +39,7 @@ $$
 \mathop{\lim}\limits_{k\to\infty}\int\mathop{\inf}\limits_{n\ge k}f_{n}\mathop{=}\limits^{\mathrm{MCT}}\int\mathop{\lim}\limits_{k\to\infty}\mathop{\inf}\limits_{n\ge k}f_{n}\le\mathop{\lim}\limits_{k\to\infty}\mathop{\inf}\limits_{j\ge k}\int f_{j}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 随着 $k$ 增大，取下确界的集合不断缩小，故非负可测函数列 $u_k=\inf_{n\ge k}f_n$ 逐点单调递增至 $\liminf_n f_n$，正好满足[[26 单调收敛定理|单调收敛定理]]的条件。
 
 ## 回看证明

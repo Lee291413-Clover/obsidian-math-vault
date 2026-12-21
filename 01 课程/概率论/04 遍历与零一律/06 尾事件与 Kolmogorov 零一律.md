@@ -27,21 +27,21 @@ Kolmogorov 0-1 law: for any product probability $Q$ and $A\in\mathcal{B}^{(\inft
 
 1.尾事件和前n个变量独立 $\Rightarrow$
 
-> [!note] Remark
+> [!note]- Remark
 > $A\in\mathcal B^{(n)}$ 仅依赖下标 $j>n$ 的坐标，与 $|j|\le n$ 的坐标互不相交；由乘积概率的独立性，$Q(A\cap B)=Q(A)Q(B)$ 对每个 $B\in\mathcal B_n$ 成立。
 
 **Step 2**
 
 2.尾事件和自己独立 $\Rightarrow$
 
-> [!note] Remark　补上这一步
+> [!note]- Remark　补上这一步
 > 固定 $A$，记 $\mathcal D=\{B\in\mathcal A:Q(A\cap B)=Q(A)Q(B)\}$。由概率测度对递增并与递减交的连续性，$\mathcal D$ 构成一个单调类；它包含递增代数族的并 $\bigcup_n\mathcal B_n$，而后者仍是代数且生成整个 $\mathcal A$。由[[06 单调类引理|单调类引理]]立得 $\mathcal D=\mathcal A$，特别地 $A\in\mathcal D$。
 
 **Step 3**
 
 3\. $P(A)=P(A\cap A)=P(A)P(A)$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里的 $P$ 即前文的乘积概率 $Q$；方程 $p=p^2$ 在 $[0,1]$ 上仅有 $0$ 与 $1$ 两个解。
 
 ## 回看证明

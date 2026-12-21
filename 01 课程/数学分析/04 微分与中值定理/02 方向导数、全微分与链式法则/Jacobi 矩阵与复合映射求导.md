@@ -43,7 +43,7 @@ $$
 \nabla_{x}A\circ\vec{B}(\vec{x})=\vec{e_{i}}\partial_{i}A=\frac{\partial A}{\partial x^{i}}\vec{e_{i}}=\frac{\partial A}{\partial B^{j}}\frac{\partial B^{j}}{\partial x^{i}}\vec{e_{i}}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿第一个矩阵右下角笔误，应为 $\partial_n f^m$。第 $j$ 行始终对应第 $j$ 个输出分量的全部偏导；Jacobi 矩阵一般为 $m\times n$ 长方阵，仅当 $m=n$ 时才讨论其行列式。
 
 ## 直观理解

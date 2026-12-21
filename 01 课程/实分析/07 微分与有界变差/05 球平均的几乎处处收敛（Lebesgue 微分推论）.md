@@ -35,7 +35,7 @@ as $|x|\le N$ , $r\le1$ , $A_{r}f(x)$ depend only on $f(y)$ for $|y|\le N+1$
 
 replacing $f$ with $f\chi_{B(N+1,0)}$ , so we can assume $f\in L^{1}$
 
-> [!note] Remark
+> [!note]- Remark
 > 当 $|x|\le N$ 且 $r\le 1$ 时，球 $B(x,r)$ 完全包含于 $B(0,N+1)$ 内，因此 $A_rf(x)$ 只依赖 $f$ 在 $B(0,N+1)$ 上的取值，可将 $f$ 截断为 $f\chi_{B(N+1,0)}\in L^1$。对每个 $N\in\mathbb{N}$ 证完后，将对应的可数个零测例外集取并，便得全空间上的结论。
 
 **Step 2**
@@ -52,7 +52,7 @@ $$
 
 therefore $A_{r}g(x)\to g(x)$ as $r\to0$ for $\forall x$
 
-> [!note] Remark
+> [!note]- Remark
 > 由[[13 矩形阶梯函数与紧支集连续函数的稠密性|矩形阶梯函数与紧支集连续函数的稠密性]]，可取紧支集连续函数 $g$ 使 $\|f-g\|_1<\varepsilon$。由 $g$ 的连续性，$|A_rg(x)-g(x)|$ 不超过球 $B(r,x)$ 上 $|g(y)-g(x)|$ 的上确界，因此对每一个 $x\in\mathbb R^n$ 都有 $A_rg(x)\to g(x)$。
 
 **Step 3**
@@ -65,7 +65,7 @@ $$
 
 hence $E_{\alpha}\subset F_{\alpha/2}\cup\{x:H(f-g)(x)>\frac{\alpha}{2}\}$
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿定义坏集 $E_\alpha$ 时把球平均里的 $f$ 误写成了 $g$，应改为 $A_rf(x)$，这样左端集合才不依赖于逼近函数 $g$ 的选取。由于 $r\mapsto A_rf(x)$ 连续，计算 $r\downarrow 0$ 的上极限时可只遍历有理半径，从而 $Df$ 是可测函数，且满足
 >
 > $$
@@ -76,7 +76,7 @@ hence $E_{\alpha}\subset F_{\alpha/2}\cup\{x:H(f-g)(x)>\frac{\alpha}{2}\}$
 
 $\frac{\alpha}{2}m(F_{\alpha/2})\le\int_{F_{\alpha/2}}|f-g|<\varepsilon$ ,so $m(E_{\alpha})\le\frac{2\varepsilon}{\alpha}+\frac{2C\varepsilon}{\alpha}\to0$
 
-> [!note] Remark
+> [!note]- Remark
 > 固定 $\alpha>0$，若 $Df(x)>\alpha$，则右端两项中至少有一项大于 $\alpha/2$。对 $H(f-g)$ 用[[04 Hardy–Littlewood 极大不等式|Hardy–Littlewood 极大不等式]]，对 $|f-g|$ 用[[05 Markov 不等式|Markov 不等式]]，即得
 >
 > $$
@@ -87,7 +87,7 @@ $\frac{\alpha}{2}m(F_{\alpha/2})\le\int_{F_{\alpha/2}}|f-g|<\varepsilon$ ,so $m(
 
 thus $m(E_{\alpha})=0$ for $\forall\alpha>0$ , $\mathop{\lim}\limits_{r\to0}A_{r}f(x)=f(x)$ for $\forall x\notin\bigcup\limits_{1}^{\infty} E_{1/n}$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里可以令 $\varepsilon\downarrow 0$ 推出 $m(E_\alpha)=0$，关键在于集合 $E_\alpha=\{Df>\alpha\}$ 只依赖 $f$ 与 $\alpha$，不随逼近函数 $g$ 变化；因此让 $g$ 随 $\varepsilon$ 任意逼近 $f$ 时，左端始终是同一个集合的测度。最后取 $\alpha=1/n$ 并对 $n\in\mathbb{N}$ 取可数并，即得几乎处处收敛。
 
 ## 回看证明

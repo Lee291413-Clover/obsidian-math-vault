@@ -18,7 +18,7 @@ have finitely many zeros in $D$ ,assume $|g(\zeta)|\le|f(\zeta)|$ for $\zeta\in 
 
 then $f$ , $f+g$ have no zeros in $\operatorname{Image}\alpha$ , $N_{f}(0)=N_{f+g}(0)$ in $\operatorname{int}(\alpha)$
 
-> [!note] Remark　原稿中的非严格不等式需要补条件
+> [!note]- Remark　原稿中的非严格不等式需要补条件
 > 仅有 $|g|\le|f|$ 并不能推出边界无零点：在单位圆周上取 $f(z)=z$、$g(z)=-1$，两者模长相等，而 $f+g$ 在 $z=1$ 处为零。下面先就严格不等式 $|g|<|f|$ 证明；若额外已知 $f$ 与 $f+g$ 在边界上均无零点，非严格形式同样成立。
 
 ## 直观理解

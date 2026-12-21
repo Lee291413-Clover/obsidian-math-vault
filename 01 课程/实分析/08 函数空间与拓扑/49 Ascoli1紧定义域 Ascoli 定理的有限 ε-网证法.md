@@ -32,7 +32,7 @@ Proof1: $\forall\varepsilon>0$ , $F$ 等度连续 $\Rightarrow$ $\forall x\in X$
 
 $X$ 紧 $\Rightarrow$ let $\bigcup\limits_{1}^{n} U_{x_{j}}=X$ .
 
-> [!note] Remark
+> [!note]- Remark
 > $U_x$ 对所有 $f\in F$ 同时有效，故应先选 $U_x$，再让 $f$ 遍历全族。共同邻域使选出的取样点不依赖哪一条曲线。
 
 **Step 2**
@@ -41,7 +41,7 @@ $F_{a}\subset\mathbb{C}$ 有界 $\Rightarrow$ $\{f(x_{j}):f\in F,1\le j\le n\}\s
 
 $\{z_{1}\ldots z_{m}\}\subset\mathbb{C}$ that is $\frac{1}{4}\varepsilon$ -dense( $\forall f(x_{j})\exists z_{k}$ so that $d(f(x_{j}),z_{k})<\frac{1}{4}\varepsilon$ )
 
-> [!note] Remark
+> [!note]- Remark
 > 这里只需逐点有界，因为当前只涉及有限个采样点：各点的取值集各自有界，它们的有限并依然有界。在复平面中，只需将包住该有界集的大正方形细分成足够小的小方格，取各格中心作为 $z_k$ 即可。
 
 **Step 3**
@@ -54,7 +54,7 @@ $$
 
 $\Rightarrow$ $\bigcup\limits_{\phi\in B^{A}} F_{\phi}=F$
 
-> [!note] Remark
+> [!note]- Remark
 > 例如 $A=\{x_1,x_2\}$、$B=\{0,1\}$，可能的记录只有 $(0,0),(0,1),(1,0),(1,1)$ 四种。各 $F_\phi$ 可以重叠，也允许为空。只要每条曲线至少有一种记录就够了。
 
 **Step 4**
@@ -67,7 +67,7 @@ $$
 \begin{aligned}&|f(x)-g(x)|\le|f(x)-f(x_{j})|\\&\quad +|f(x_{j})-g(x_{j})|+|g(x)-g(x_{j})|<\varepsilon\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > $\phi$ 只在 $A$ 上有定义，原稿这里的 $\rho(f,\phi)$ 和最初的 $\rho(f,g)$ 需限定到 $A$。回到 $X$ 后，四份误差依次为
 >
 > $$
@@ -80,12 +80,14 @@ thus $\forall F_{\phi}$ $\operatorname{diam}(F_{\phi})\le\varepsilon$ $\Rightarr
 
 $\overline{F}$ is totally bounded+ $C(X)$ is complete $\Rightarrow$ $\overline{F}$ is compact in $C(X)$
 
-> [!note] Remark
+> [!note]- Remark
 > 从每个非空 $F_\phi$ 中各选一个代表 $g_\phi$。任取 $f\in F_\phi$，连续函数 $|f-g_\phi|$ 在紧集 $X$ 上达到最大值，故 $\rho(f,g_\phi)<\varepsilon$（即使只用直径 $\le\varepsilon$ 的估计，将初始容许误差减半同样足够）。进一步，$\overline F$ 仍全有界（先对 $F$ 取 $\varepsilon/2$-网，再用三角不等式覆盖闭包点）；它又是[[04 有界连续函数空间的一致完备性|完备空间]]的闭子集，故由[[24 完备加全有界|完备加全有界]]立得 $\overline F$ 紧。
 
 ## 回看证明
 
 **为什么不直接拿 $\phi$ 当 $\varepsilon$-网的中心？** 因为 $\phi$ 只定义在有限集 $A$ 上，即便将它连续延拓到整个 $X$，也无法保证延拓后的函数属于 $F$。原证的巧妙之处在于只用 $\phi$ 给 $F$ 分组，再从每个非空组中任选一个成员作代表，彻底避开了延拓问题。
+
+![[实分析08-49 有限记录怎样变成函数空间的 ε 网.svg]]
 
 整个证明两次用到「有限性」：定义域紧保证了采样点集 $A$ 有限，复平面中有界集全有界保证了近似值集 $B$ 有限。对于一般度量空间值域，后一条未必成立，因此[[48 Arzelà–Ascoli 定理|Arzelà–Ascoli 定理]]的第三版改为直接要求每个点态像集的闭包 $\overline{F_a}$ 紧。
 
@@ -96,4 +98,4 @@ $\overline{F}$ is totally bounded+ $C(X)$ is complete $\Rightarrow$ $\overline{F
 如果把相邻采样点间函数值的变化约束也纳入计数，这个上界还可大幅改进为 $(N+1)3^N$，详见[[有限 ε-网的选取策略]]（前面的 $m^n$ 适用于一般等度连续族，后者才用到 Lipschitz 条件）。
 
 ---
-[[48 Arzelà–Ascoli 定理|上一页]]　·　[[实分析导读|实分析目录]]　·　[[50 紧耗尽上的局部一致收敛子列抽取|下一页]]　·　[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)
+[[48 Arzelà–Ascoli 定理|上一页]]　·　[[实分析导读|实分析目录]]　·　[[50 Ascoli2紧耗尽上的局部一致收敛子列抽取|下一页]]　·　[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)

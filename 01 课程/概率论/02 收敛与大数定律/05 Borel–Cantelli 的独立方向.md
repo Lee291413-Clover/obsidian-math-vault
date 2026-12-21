@@ -33,7 +33,7 @@ $$
 
 as $m\to\infty$
 
-> [!note] Remark
+> [!note]- Remark
 > 第一方向无需独立性，只用了可数次可加性；实分析中对应的一般测度版本见 [[23 Borel–Cantelli 引理|Borel–Cantelli 引理]]。
 
 **Step 2**
@@ -42,7 +42,7 @@ $$
 \begin{aligned}&P(\Omega\setminus\bigcup\limits_{n\ge m} A_{n})=\prod\limits_{n\ge m}(1-P(A_{n}))\\&\quad =0\Rightarrow\forall m,P(\bigcup\limits_{n\ge m} A_{n})=1\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 严格来说，应先对有限个补事件 $\bigcap_{n=m}^N A_n^c$ 应用独立性，再借助初等不等式 $1-u\le e^{-u}$ 得到
 >
 > $$
@@ -57,7 +57,7 @@ $$
 P(\limsup A_{n})=P(\bigcap\limits_{m=1}^{\infty}\bigcup\limits_{n\ge m} A_{n})=P(\mathop{\lim}\limits_{m\to\infty}\bigcup\limits_{n\ge m} A_{n})
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 每个尾并 $\bigcup_{n\ge m}A_n$ 的概率都为 $1$，而这列递减集合的可数交自然也具有概率 $1$；原稿末行因此可续写为 $\lim_{m\to\infty}P(\bigcup_{n\ge m}A_n)=1$。
 
 ## 条件少了会怎样

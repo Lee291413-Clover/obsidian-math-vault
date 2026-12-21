@@ -25,7 +25,7 @@ tags:
 
 each $(a_{j},b_{j})=\bigcup\limits_{k=1}^{\infty}(c_{j}^{k},c_{j}^{k+1}]=\bigcup\limits_{k=1}^{\infty} I_{j}^{k}$ , $\sum\limits_{1}^{\infty}\mu((a_{j},b_{j}))=\sum\limits_{j,k=1}^{\infty}\mu(I_{j}^{k})\ge\mu(E)$
 
-> [!note] Remark
+> [!note]- Remark
 > 取 $c_j^1=a_j$ 并令 $c_j^k$ 严格递增趋于 $b_j$ 即可得到该不交拆分。当 $\mu(E)=\infty$ 时，这一步已经直接确立等式。
 
 **Step 2**
@@ -38,7 +38,7 @@ $$
 \begin{aligned}&\sum\limits_{1}^{\infty}\mu((a_{j},b_{j}+\delta_{j}))\\&\quad \le\sum\limits_{1}^{\infty}\mu((a_{j},b_{j}])+\varepsilon\le\mu(E)+2\varepsilon\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 先由[[05 半开区间覆盖与 Stieltjes 测度完备化|半开区间覆盖公式]]选出一套总测度小于 $\mu(E)+\varepsilon$ 的覆盖，原稿中第 $j$ 项的 $b$ 即 $b_j$；最后令 $\varepsilon\downarrow0$ 便得反向不等式。
 
 ## 回看证明

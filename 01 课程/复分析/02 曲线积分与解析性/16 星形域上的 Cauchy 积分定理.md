@@ -29,7 +29,7 @@ then $\oint f=0$ or equivalently $\exists{F'}=f$
 
 $\exists z_{*}\in D$ ,def $F:=\int_{z_{*}}^{z} f$ , $\forall z_{0}\in D$ $\exists B(\delta,z_{0})\subset D$ , $\forall z\in B(\delta,z_{*})$ , $\int_{\left\langle z_{0},z_{*},z\right\rangle} f=0$
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿中 $z$ 应取在 $B(\delta,z_0)$ 内（而非 $B(\delta,z_*)$）。这样线段 $[z_0,z]$ 含于小圆盘 $B(\delta,z_0)\subset D$，而从星形中心 $z_*$ 连到 $[z_0,z]$ 上每一点的线段也都在 $D$ 中，从而保证了**整个**闭三角形含于 $D$，满足[[14 Goursat 三角形定理|Goursat 三角形定理]]的条件。
 
 **Step 2**
@@ -38,7 +38,7 @@ $$
 \begin{aligned}&\int_{z_{*}}^{z_{0}} f+\int_{z_{0}}^{z} f+\int_{z}^{z_{*}} f=0\\&\quad \Rightarrow F(z_{0})+\int_{z_{0}}^{z} f-F(z)=0\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 这一步采用 $z_*\to z_0\to z\to z_*$ 的方向，与前一行的顶点顺序相反。因为积分为零，两种方向都可以。
 
 **Step 3**
@@ -53,7 +53,7 @@ $$
 
 thus ${F'}=f$
 
-> [!note] Remark
+> [!note]- Remark
 > 减去的常数 $f(z_0)$ 与 $f(\zeta)$ 同在积分号内。严写为
 >
 > $$

@@ -25,14 +25,16 @@ tags:
 
 取两个无交闭集AB,由T3公理可以对A中每一个点找到一个开邻域 $W\cap B=\varnothing$ ,且每个 $W$ 有 $W\supset\overline{U}\supset U$ ,所以存在A的一个闭覆盖 $\{\overline{U_{i}}\}_{i\in I}$ 和开覆盖 $\{U\}_{i\in I}$ ,由Lindelof,存在可数开子覆盖 $\{U_{n}\}_{1}^{\infty}$ ,同理可以找到B的覆盖 $\{V_{n}\}_{1}^{\infty}$ , $\bigcup\limits_{1}^{\infty}\overline{U_{i}}\cap B=\varnothing$ , $\bigcup\limits_{1}^{\infty}\overline{V_{i}}\cap A=\varnothing$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里对闭子空间 $A,B$ 用了[[17 Lindelöf 空间的闭子空间|Lindelöf 空间的闭子空间]]。抽取可数子覆盖时必须从开集族 $\{U_i\}$ 中选取，而不能直接从闭覆盖里挑选；若某一侧只需有限个开集，将最后一项重复编号即可。
 
 **Step 2**
 
 define: $U_{n}{}^{\prime}=U_{n}-\bigcup\limits_{1}^{n}\overline{V_{i}}$ 和 $V_{n}{}^{\prime}=V_{n}-\bigcup\limits_{1}^{n}\overline{U_{i}}$ ,于是 $\bigcup\limits_{1}^{\infty} U_{n}{}^{\prime}\supset A$ 和 $\bigcup\limits_{1}^{\infty} V_{n}{}^{\prime}\supset B$ 是两个无交开集
 
-> [!note] Remark
+![[拓扑04-12 两列开集的交叠如何逐对消除.svg]]
+
+> [!note]- Remark
 > 此时每一项仍为开集，且被挖去的闭集原本就避开了己方要覆盖的闭集，因此两列开集依然分别覆盖 $A$ 与 $B$。
 >
 > 任取 $m,n$：若 $m\le n$，则 $U'_n$ 已避开 $V_m$；若 $n\le m$，则 $V'_m$ 已避开 $U_n$。由此可见任意一对 $U'_n$ 与 $V'_m$ 均不相交，各自取并即得所求的不交开邻域。

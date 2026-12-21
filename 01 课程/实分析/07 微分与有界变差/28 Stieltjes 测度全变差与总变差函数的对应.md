@@ -27,7 +27,7 @@ $$
 \begin{aligned}&|\mu_{F}|((-\infty,x])\\&\quad =\sup\{\sum\limits_{1}^{n}|\mu_{F}(I_{j})|:(-\infty,b]=\sqcup_{j=1}^{n}I_{j}\}\}\\&\quad =\sup\{\sum\limits_{1}^{n}|F(b_{j})-F(a_{j})|\}=T_{F}(x)=\mu_{T_{F}}((-\infty,x])\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿公式中下射线的右端应统一写为 $x$（中间误作 $b$），且最左端无界区间取 $a_1=-\infty$ 并用到 $F(-\infty)=0$。此外，第一个等号直接把任意可测分割限缩成了区间分割，这一步的严格依据需由下面的反向估计补足。
 
 ## 补证　为什么只看区间不会漏掉变差

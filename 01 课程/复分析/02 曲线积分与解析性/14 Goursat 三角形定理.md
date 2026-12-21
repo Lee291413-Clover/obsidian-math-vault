@@ -11,7 +11,7 @@ tags:
 
 Cauchy Integral Theorem1:analytic $f:D\to\mathbb{C}$ , $D\subset\mathbb{C}$ open,then $\int_{\left\langle z_{1},z_{2},z_{3}\right\rangle} f=0$
 
-> [!note] Remark
+> [!note]- Remark
 > 假设包括整个闭三角形 $\Delta\subset D$。若只有边界在 $D$，取 $D=\mathbb C^*$、$f(z)=1/z$，让三角形围住原点，结论就不成立。
 
 ## 直观理解
@@ -30,14 +30,14 @@ $\int_{\alpha^{(n)}} f=\int_{\alpha_{1}^{(n)}} f+\int_{\alpha_{2}^{(n)}} f+\int_
 
 choose $\alpha^{(n+1)}:=\alpha_{1}^{(n)}or\alpha_{2}^{(n)}or\alpha_{3}^{(n)}or\alpha_{4}^{(n)}$ such that $|\int_{\alpha^{(n)}} f|\le4|\int_{\alpha^{(n+1)}} f|$
 
-> [!note] Remark
+> [!note]- Remark
 > 设 $I_n=\int_{\alpha^{(n)}}f$。由[[13 三角剖分与边界抵消|三角剖分与边界抵消]]和三角不等式，$|I_n|\le4\max_j|\int_{\alpha_j^{(n)}}f|$。必须选能控制住大三角形的那一块，随便挑一块得不到 $|I_0|\le4^n|I_n|$。
 
 **Step 2**
 
 $\Delta^{(0)}\supset\Delta^{(1)}\supset\Delta^{(2)}\supset\cdots$ , $\Delta^{(n)}$ is closed, $\exists z_{0}\in\bigcap_{0}^{\infty}\Delta^{(n)}$
 
-> [!note] Remark
+> [!note]- Remark
 > 各闭三角形都在最初的紧三角形里，且逐个嵌套。直径是 $2^{-n}d$，其中 $d$ 为最初的直径，故交点存在且唯一。
 
 **Step 3**
@@ -48,7 +48,7 @@ $$
 \begin{aligned}&\int_{\alpha^{(n)}} f(z)-r(z)dz\\&\quad =\int_{\alpha^{(n)}} f(z_{0})+{f'}(z_{0})(z-z_{0})dz=0\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 常数项与一次项的原函数是 $f(z_0)z+\frac12 f'(z_0)(z-z_0)^2$。它们绕闭路的积分都为零。原式的被积函数按 $f(z)-r(z)$ 整体理解。
 
 **Step 4**
@@ -61,7 +61,7 @@ $$
 
 $|z-z_{0}|<l(\alpha^{(n)})=2^{-n}l(\alpha^{(0)})$ for $z\in\Delta^{(n)}$
 
-> [!note] Remark
+> [!note]- Remark
 > 给定 $\varepsilon>0$，先由 $f$ 在 $z_0$ 处的复可微性选取 $\delta>0$，使 $|z-z_0|<\delta$ 时有 $|r(z)|\le\varepsilon|z-z_0|$；再取足够大的 $n$，使整个三角形 $\Delta^{(n)}$ 落在开圆盘 $B(z_0,\delta)$ 内。对绝对值积分估计时，右端两项积分均按弧长微元 $|dz|$ 理解。
 
 **Step 5**
@@ -72,7 +72,7 @@ $$
 
 thus $|\int_{\alpha^{(0)}} f|=0$
 
-> [!note] Remark
+> [!note]- Remark
 > 先选 $\varepsilon$ 再选 $n$。右端是 $\varepsilon L^2$，因此最后一步令 $\varepsilon\downarrow0$。
 
 ## 回看证明

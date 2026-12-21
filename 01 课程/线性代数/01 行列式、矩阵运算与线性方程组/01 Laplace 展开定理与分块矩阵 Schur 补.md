@@ -38,7 +38,7 @@ $$
 \begin{vmatrix}A&B\\C&D\end{vmatrix}=|A|\left|D-CA^{-1}B\right|=|D|\left|A-BD^{-1}C\right|.
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 推论中第一个等式要求 $A$ 可逆，第二个等式要求 $D$ 可逆。矩阵 $D-CA^{-1}B$ 称为 $A$ 在分块矩阵 $\begin{pmatrix}A&B\\C&D\end{pmatrix}$ 中的 **Schur 补**（$A-BD^{-1}C$ 为 $D$ 的 Schur 补）。当 $C=0$ 或 $B=0$ 时，公式退化为分块三角阵的行列式乘积公式 $\begin{vmatrix}A&B\\0&D\end{vmatrix}=|A||D|$，此时并不需要 $A$ 或 $D$ 可逆。
 
 ## 直观理解

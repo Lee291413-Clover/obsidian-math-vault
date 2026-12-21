@@ -27,7 +27,7 @@ $$
 \begin{aligned}&\int_{0}^{\infty} x^{a-1}(e^{x}-1)^{-1}dx=\int_{0}^{\infty}\sum_{k=1}^{\infty} e^{-kx}x^{a-1}dx\\&\quad =\int_{0}^{\infty}\int_{\mathbb{N}\setminus\{0\}} e^{-kx}x^{a-1}d\mu\mathop{=}\limits^{\mathrm{Tonelli}}\int_{\mathbb{N}\setminus\{0\}}\int_{0}^{\infty} e^{-kx}x^{a-1}d\mu\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里 $\mu$ 是正整数集上的计数测度。由于每一项 $x^{a-1}e^{-kx}$ 均非负，可直接应用[[08 Tonelli 定理|Tonelli 定理]]交换积分与求和，无需预先验证积分是否有限。
 
 **Step 3**
@@ -36,7 +36,7 @@ $$
 =\sum_{k=1}^{\infty}\int_{0}^{\infty} e^{-kx}x^{a-1}dx=\sum_{k=1}^{\infty}\frac{\Gamma(a)}{k^{a}}=\Gamma(a)\zeta(a)
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 令 $u=kx$，$x^{a-1}dx=k^{-a}u^{a-1}du$，故每一项等于 $k^{-a}\Gamma(a)$。
 
 ## 两端为何有相同的收敛门槛

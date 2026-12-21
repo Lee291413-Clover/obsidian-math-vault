@@ -31,7 +31,7 @@ $f\in\mathcal{M}(\overline{\mathbb{C}})\Rightarrow S(f)$ is discrete in compact 
 
 $\{z\in\mathbb{C}:|z|>C\ge0\}$ with a suitable $C$ ,then $S(f)\subset\overline{B}(0,C)\cup\{\infty\}$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里的[[01 区域内没有聚点的离散集|离散]]要求在整个球面上没有聚点。若存在无穷多个有限极点，即便它们全部趋于无穷远，也会在 Riemann 球面上以 $\infty$ 为聚点，从而违背亚纯性。
 
 **Step 2**
@@ -44,7 +44,7 @@ $h_{s}$ polynomial
 
 $g(z):=f(z)-\sum\limits_{s\in\mathbb{C}\cap S(f)} h_{s}(\frac{1}{z-s})$ is analytic in $\mathbb{C}$ , $\Rightarrow g$ is entire
 
-> [!note] Remark
+> [!note]- Remark
 > 若约定 $h_s$ 仅收录负次幂（即 $h_s(0)=0$），则剩余的正则部分应从 $n=0$ 开始求和；原稿从 $n=1$ 开始，相当于把常数项也并入了 $h_s$。采用前一种约定时，每个有限极点的主部在无穷远处都趋于零，且减去它在其他有限点不会引入新的极点。
 
 **Step 3**
@@ -57,7 +57,7 @@ $$
 
 by Liouville’s Theorem
 
-> [!note] Remark
+> [!note]- Remark
 > 此时 $g$ 在某个大圆盘外部有界，在剩余的紧闭圆盘上由连续性也有界，故由[[31 Liouville 定理|Liouville 定理]]知 $g$ 为常数。
 
 **Step 4**
@@ -70,7 +70,7 @@ $F(z):=g(z)-P(z)$ is entire, $\mathop{\lim}\limits_{z\to\infty}F(z)=0$ , $\Right
 
 thus $g(z)=\sum_{0}^{m} a_{-n}z^{n}$ on $\mathbb{C}$
 
-> [!note] Remark
+> [!note]- Remark
 > 在局部坐标 $w=1/z$ 下，$\hat g(w)=\sum_{n=-m}^{\infty}a_n w^n$。原证将 $n=0$ 的常数项也收入多项式 $P$ 中，从而使 $g-P$ 在无穷远处趋于零，于是 Liouville 定理推出的常数必为零。
 
 **Step 5**

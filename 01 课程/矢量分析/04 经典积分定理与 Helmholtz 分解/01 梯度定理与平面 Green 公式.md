@@ -37,7 +37,7 @@ $$
 \iint_{D}\left(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)dx\,dy=\oint_{\partial D} P\,dx+Q\,dy.
 $$
 
-> [!note] Remark（符号细节与拓扑前提）
+> [!note]- Remark（符号细节与拓扑前提）
 > - 原稿段 80 中 $f'(t)$ 表示复合函数 $g(t):=f(x(t),y(t),z(t))$ 对参数 $t$ 的一元导数，$a=\vec{r}(\alpha)$、$b=\vec{r}(\beta)$ 分别为曲线的起点与终点。
 > - 原稿段 81 将平面场嵌入三维视作 $(P,Q,0)$，此时 $\nabla\times\vec{f}=\left(0,0,\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\right)$，点乘单位法向 $\vec{n}=(0,0,1)$ 即得标量 $\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}$。
 > - Green 公式同样适用于带「洞」的复连通区域，但内边界必须取顺时针方向，使区域 $D$ 仍位于前进方向的左侧；若区域内存在奇点（如原点处的 $\vec{f}=\frac{(-y,x)}{x^2+y^2}$），则不可直接套用，详见[[局部恰当性与全局拓扑障碍]]。
@@ -67,7 +67,7 @@ $$
 \int_{\alpha}^{\beta} g'(t)\,dt = g(\beta) - g(\alpha) = f(b) - f(a).
 $$
 
-> [!note] Remark（分片光滑曲线的推广）
+> [!note]- Remark（分片光滑曲线的推广）
 > 若 $L$ 由有限段光滑曲线首尾相接而成（接点为 $a=p_0,p_1,\dots,p_m=b$），逐段使用上述等式后相邻端点值构成[[望远镜求和]]，中间项两两抵消，仍有 $\int_L \nabla f\cdot d\vec{r}=f(b)-f(a)$。
 
 ## 补证 · 平面 Green 公式

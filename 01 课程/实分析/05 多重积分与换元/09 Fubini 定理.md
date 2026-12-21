@@ -36,7 +36,7 @@ $$
 
 if $\int fd(\mu\times\nu)<\infty\Rightarrow g<\infty$ a.e. $\Rightarrow f_{x}\in L^{1}(\nu)$ a.e.
 
-> [!note] Remark
+> [!note]- Remark
 > 这一步沿用前面的非负函数结论。对一般 $f$ 先用在 $|f|$ 上，得
 >
 > $$
@@ -53,7 +53,7 @@ $$
 
 use Tonelli´s results on every part.
 
-> [!note] Remark
+> [!note]- Remark
 > 设 $f=u+iv$，原稿虚部前漏写了虚数单位 $i$，完整分解应为 $f=u^+-u^-+i(v^+-v^-)$。每一项都不超过 $|f|$，故均在 $L^1$ 中，且四部分各自的例外集取并仍是零测集。
 
 ## 回看证明

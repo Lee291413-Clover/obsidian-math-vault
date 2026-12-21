@@ -13,7 +13,7 @@ The Lebesgue-Radon-Nikodym Theorem:complex $\nu$ and $\sigma$ -finite positive $
 
 $f\in L^{1}(\mu)$ such that $\lambda\perp\mu$ , $d\nu=d\lambda+fd\mu$ ( $\lambda$ 和 $f$ 在 $\mu$ -a.e.意义下唯一)
 
-> [!note] Remark
+> [!note]- Remark
 > $\lambda$ 作为复测度是唯一的，密度 $f$ 的取值在忽略 $\mu$ 零集后唯一。
 
 ## 直观理解
@@ -30,14 +30,14 @@ $f\in L^{1}(\mu)$ such that $\lambda\perp\mu$ , $d\nu=d\lambda+fd\mu$ ( $\lambda
 
 $d\nu_{r}=d\lambda_{r}+f_{r}d\mu$ , $d\nu_{i}=d\lambda_{i}+f_{i}d\mu$
 
-> [!note] Remark
+> [!note]- Remark
 > 对实部 $\nu_r$ 与虚部 $\nu_i$ 分别应用[[14 Lebesgue–Radon–Nikodym 定理|Lebesgue–Radon–Nikodym 定理]]。由于两者都是有限符号测度，所得的两个密度 $f_r,f_i$ 均属于 $L^1(\mu)$。
 
 **Step 2**
 
 thus $\lambda=\lambda_{r}+i\lambda_{i}$ , $f=f_{r}+if_{i}$
 
-> [!note] Remark
+> [!note]- Remark
 > 若 $\lambda_r,\lambda_i$ 分别集中在 $\mu$-零集 $N_r,N_i$ 上，则 $\lambda$ 集中在它们的并集 $N_r\cup N_i$（仍为 $\mu$-零集）上，故 $\lambda\perp\mu$。又由 $|f|\le|f_r|+|f_i|$ 可知 $f\in L^1(\mu)$。
 
 ## 为什么唯一

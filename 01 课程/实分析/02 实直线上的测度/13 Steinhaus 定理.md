@@ -33,7 +33,7 @@ then $E-E$ contains an open neighbourhood of $0$
 
 choose $\alpha\in(\frac{1}{2},1)$ , $\exists I=(a,b)$ , $m(E\cap I)>\alpha m(I)$ ,let $A=E\cap I$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里调用[[12 正测度集的区间高密度引理|正测度集的区间高密度引理]]。一旦选定 $I$，接下来同一个区间 $I$ 将对所有充分小的 $t$ 统一生效。
 
 **Step 2**
@@ -42,7 +42,7 @@ if $|t|<(2\alpha-1)m(I)$ ,then $m(A+t)=m(A)$
 
 $A\subset I\cup(I+t)$ , $A+t\subset I\cup(I+t)$ , $m(I\cup(I+t))\le m(I)+|t|$
 
-> [!note] Remark
+> [!note]- Remark
 > [[11 Lebesgue 测度的平移与伸缩|平移不变性]]对一切 $t$ 均成立，对 $|t|$ 的约束将在 Step 3 比较长度时用到。记 $L=b-a$，并集 $I\cup(I+t)$ 包含于区间 $(a+\min(0,t),b+\max(0,t))$ 内，故其测度不超过 $L+|t|$。
 
 **Step 3**

@@ -15,7 +15,7 @@ $n\ge3$ , $\mathbb{R}^{n}$ 中的任意有界开集 $U$ , $V$ ,for $J=\{1...k\}$
 
 $\exists$ 两列集合 $\mathop{\sqcup}\limits_{j\in J} A_{j}=U$ , $\mathop{\sqcup}\limits_{j\in J} B_{j}=V$ , $A_{j}\cong B_{j}$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里 $U,V$ 都要非空。$A_j\cong B_j$ 表示某个刚体等距变换能将 $A_j$ 搬到 $B_j$，不预设这些小块可测。
 
 ## 这个结论为什么和测度有关

@@ -37,7 +37,7 @@ $$
 
 $|\frac{z-a}{\zeta-a}|<1$
 
-> [!note] Remark
+> [!note]- Remark
 > 在圆周 $|\zeta-a|=\rho$ 上，公比的模恒为 $q=|z-a|/\rho<1$，与 $\zeta$ 的辐角无关，因此几何级数沿整个积分圆周一致收敛。
 
 **Step 3**
@@ -46,7 +46,7 @@ $$
 \begin{aligned}&f(z)=\frac{1}{2\pi i}\oint_{|\zeta-a|=\rho} f(\zeta)\sum\limits_{0}^{\infty}\frac{1}{(\zeta-a)^{n+1}}(z-a)^{n}d\zeta\\&\quad =\frac{1}{2\pi i}\sum\limits_{0}^{\infty}\oint_{|\zeta-a|=\rho}\frac{f(\zeta)}{(\zeta-a)^{n+1}}d\zeta(z-a)^{n}\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 乘以圆周上有界的 $f(\zeta)$ 后，级数仍一致收敛，因而可逐项积分；积分出的系数恰好由 [[27 Cauchy 高阶导数公式|Cauchy 高阶导数公式]] 识别为 $f^{(n)}(a)/n!$，与辅助半径 $\rho$ 的选取无关。对 $U_R(a)$ 中任意一点都能选到满足 $|z-a|<\rho<R$ 的半径，故同一展开式在整个开圆盘内有效。
 
 ## 还能读出一个误差界

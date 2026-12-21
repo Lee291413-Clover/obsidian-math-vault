@@ -38,7 +38,7 @@ $$
 \int_{V}\nabla\times\vec{B}\,dV=\mathop{\unicode{x222F}}_{S} d\vec{S}\times\vec{B}.
 $$
 
-> [!note] Remark（原稿记号说明）
+> [!note]- Remark（原稿记号说明）
 > - 原稿段 88 中外积写为 $P\,dy\Lambda dz+Q\,dz\Lambda dx+R\,dx\Lambda dy$，此处规范为标准外积楔号 $\wedge$。
 > - 原稿段 86、89–92 沿用物理教材简记，用 $\int_V$ 表示三重体积分、用 $\oint_S$ 表示闭曲面积分；为清晰区分闭合曲面积分与曲线积分，本页公式统一用 $\mathop{\unicode{x222F}}_S$ 表示闭曲面积分。
 
@@ -66,7 +66,7 @@ $$
 
 由于 $\vec{c}$ 为任意常矢量，消去 $\vec{c}$ 即得 $\int_V\nabla\varphi\,dV=\mathop{\unicode{x222F}}_S\varphi\,d\vec{S}$。
 
-> [!note] Remark（Step 1 中隐含的乘积法则）
+> [!note]- Remark（Step 1 中隐含的乘积法则）
 > 因为 $\vec{c}$ 是常矢量，$\nabla\cdot\vec{c}=0$，由散度乘积法则（见[[01 微分算符分化法与一阶矢量恒等式]]）得：
 > $$
 > \nabla\cdot(\varphi\vec{c}) = (\nabla\varphi)\cdot\vec{c} + \varphi(\nabla\cdot\vec{c}) = \vec{c}\cdot\nabla\varphi.
@@ -84,7 +84,7 @@ $$
 
 由 $\vec{c}$ 的任意性即得 $\int_V\nabla\times\vec{B}\,dV=\mathop{\unicode{x222F}}_S d\vec{S}\times\vec{B}$。
 
-> [!note] Remark（Step 2 中隐含的恒等式与混合积顺序）
+> [!note]- Remark（Step 2 中隐含的恒等式与混合积顺序）
 > - 左端用到叉积散度公式（见[[02 矢量积的梯度与旋度展开及二阶恒等式]]）及 $\nabla\times\vec{c}=\vec{0}$：
 >   $$
 >   \nabla\cdot(\vec{B}\times\vec{c}) = \vec{c}\cdot(\nabla\times\vec{B}) - \vec{B}\cdot(\nabla\times\vec{c}) = \vec{c}\cdot(\nabla\times\vec{B}).

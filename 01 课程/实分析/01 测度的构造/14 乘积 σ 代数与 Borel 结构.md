@@ -27,14 +27,14 @@ tags:
 
 $X_{j}$ 可分度量空间 $\iff$ 有可数基 $\mathcal{E}_{j}$ , $\mathcal{B}_{X_{j}}=\sigma(\mathcal{E}_{j})$ , $\otimes_{1}^{n}\mathcal{B}_{X_{j}}$ = $\otimes_{1}^{n}\sigma(\mathcal{E}_{j})$ = $\sigma(\otimes_{1}^{n}\mathcal{E}_{j})$
 
-> [!note] Remark
+> [!note]- Remark
 > 各坐标投影连续，故开集的原像皆为开集，由[[13 乘积 σ-代数的坐标生成族|乘积 σ-代数的坐标生成族]]即得左侧包含于右侧。反向讨论时可往每个可数基中添入全集，这既不破坏可数性，也不改变生成的 $\sigma$ 代数。
 
 **Step 2**
 
 $\mathop{===}\limits^{\otimes_{1}^{n}\mathcal{E}_{j}\text{可数}}$ $\sigma(\tau_{X})$ = $\mathcal{B}_{X}$ ,if $X_{j}$ 不可分则 $\otimes_{1}^{n}\mathcal{E}_{j}$ 不可数 $\Rightarrow$ $\sigma(\otimes_{1}^{n}\mathcal{E}_{j})\subset\sigma(\tau_{X})$ ,因为 $\tau$ 取任意交并而 $\sigma$ 只能取可数交并
 
-> [!note] Remark
+> [!note]- Remark
 > 拓扑对任意并和有限交封闭（而非任意交并）。当矩形基 $\mathcal R$ 可数时，任意开集 $U=\bigcup_{R\in\mathcal R,\,R\subseteq U}R$ 自然是可数并。
 
 ## 回看证明

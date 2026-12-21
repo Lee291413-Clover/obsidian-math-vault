@@ -31,7 +31,7 @@ if $x\in\mathbb{Z}$ , $B(x,y)=\frac{(x-1)!}{y(y+1)\cdots(y+x-1)}$
 
 if $x,y\in\mathbb{Z}$ , $B(x,y)=\frac{(x-1)!(y-1)!}{(x+y-1)!}$
 
-> [!note] Remark
+> [!note]- Remark
 > 整数参数的两条公式沿用 $\Re x>0,\Re y>0$，因此其中的整数是正整数。
 
 ## 直观理解

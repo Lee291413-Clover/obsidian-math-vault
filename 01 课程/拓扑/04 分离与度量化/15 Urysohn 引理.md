@@ -31,21 +31,21 @@ Urysohn引理:X是正规空间,AB是无交闭集, $\exists$ 连续 $f:X\to[a,b]$
 
 $A\subset U_{0},U_{1}=X-B$ , $U$ 是开集,指标集 $P=\{1,0,\frac{1}{2},\frac{1}{3},\frac{2}{3}...\}=\mathbb{Q}\cap[0,1]$ ,将定义扩充到 $\mathbb{Q}$
 
-> [!note] Remark
+> [!note]- Remark
 > 先由正规性取开集 $U_0$ 满足 $A\subseteq U_0\subseteq\overline U_0\subseteq U_1=X\setminus B$。此后按 $P$ 的枚举顺序依次取出新下标 $r$，在**此前已构造的有限个指标**中找紧邻它的最大下界 $p$ 与最小上界 $q$（$p<r<q$），再对闭集 $\overline U_p$ 与开集 $U_q$ 应用正规性插入中间开集 $U_r$。注意这里并非要在全体有理数中找相邻两数。
 
 **Step 2**
 
 $U_{p}=\varnothing$ p<0; $U_{p}=X$ p>1然后定义 $g(x)=\inf\{p|x\in U_{p}\}$ , $g(x)$ 是连续的,因为
 
-> [!note] Remark
+> [!note]- Remark
 > 为所有 $p>1$ 规定 $U_p=X$，可保证集合 $\{p:x\in U_p\}$ 非空，从而下确界良定义。对 $x\in A$，因 $x\in U_0$ 且 $p<0$ 时 $U_p=\varnothing$，故 $g(x)=0$；对 $x\in B$，因 $x\notin U_1$（从而不在任何 $p\le 1$ 的 $U_p$ 中）但属于一切 $p>1$ 的 $U_p$，故 $g(x)=1$。
 
 **Step 3**
 
 $(p\in P)$ , $g^{-1}((c,d))=\bigcup\limits_{p\le d} U_{p}-\overline{\bigcup\limits_{p\le c} U_{p}}$ , $g^{-1}([0,c))=\bigcup\limits_{p\le c} U_{p}$ , $g^{-1}((d,1])=X-\overline{\bigcup\limits_{p\le d} U_{p}}$
 
-> [!note] Remark　勘误 · 开射线的原像
+> [!note]- Remark　勘误 · 开射线的原像
 > 检验严格不等式时，指标同样要取严格不等，才能留出有理数间隙。正确的两式为
 >
 > $$
@@ -54,11 +54,13 @@ $(p\in P)$ , $g^{-1}((c,d))=\bigcup\limits_{p\le d} U_{p}-\overline{\bigcup\limi
 >
 > 第一式直接由下确界定义得出。对于第二式：若 $g(x)>t$，任取有理数 $t<p<q<g(x)$，则 $x\notin U_q$，由 $\overline U_p\subseteq U_q$ 知 $x\notin\overline U_p$；反之，若存在 $p>t$ 使 $x\notin\overline U_p$，则 $x$ 不属于任何指标小于或等于 $p$ 的 $U_s$，从而 $g(x)\ge p>t$。两类开射线的原像均为开集，连续性得证。
 
+![[拓扑04-15 两个有理数怎样给出一个开邻域.svg]]
+
 **Step 4**
 
 $g^{-1}(r)=\bigcap\limits_{p>r} U_{p}-\bigcup\limits_{q<r} U_{q}$ , $p,q\in P$ . 令 $f(x)=g(x)(b-a)+a$ ,则 $f:X\to[a,b]$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里 $\bigcap_{p>r} U_p$ 表示 $g\le r$，减去 $\bigcup_{q<r}U_q$ 表示去掉 $g<r$。端点 $r=1$ 处若只用 $P$，空交按 $X$ 理解。
 
 ## 回看证明

@@ -47,7 +47,7 @@ $$
 
 其中 $\lambda_k\in\mathbb{R}$ 为实特征值，每个 $2\times 2$ 对角块形如 $A_{i}=\begin{pmatrix}a_{i}&b_{i}\\-b_{i}&a_{i}\end{pmatrix}$（对应一对共轭复特征值 $a_i\pm b_i i$，$b_i\ne 0$）。
 
-> [!note] Remark
+> [!note]- Remark
 > 1. **原稿笔误勘误（H227）**：原稿中 $2\times 2$ 对角块写为 $A_i=\begin{pmatrix}a_i & b_i \\ -b_i & a\end{pmatrix}$，右下角元素漏了下标 $i$，应为 $a_i$。此外，严格来说一般**非正规**实矩阵在实 Schur 型中的 $2\times 2$ 对角块只需是实特征值为 $a_i\pm b_i i$ 的任意 $2\times 2$ 实矩阵块（迹为 $2a_i$、行列式为 $a_i^2+b_i^2$，未必具有斜对称非对角元 $\pm b_i$）；当矩阵进一步是**实正规矩阵**时（见[[03 实正规矩阵的正交标准型与特例|第 5 章第 3 节]]），$2\times 2$ 块才强制取 $\begin{pmatrix}a_i & b_i \\ -b_i & a_i\end{pmatrix}$ 的纯旋转伸缩形式，且上三角星号块全部归零。
 > 2. **多项式保持正规性**：因 $\varphi$ 与 $\varphi^*$ 可交换，对任意复系数多项式 $f(x)=\sum_{k=0}^m c_k x^k$，其伴随为 $f(\varphi)^*=\sum_{k=0}^m \overline{c_k}(\varphi^*)^k = \overline{f}(\varphi^*)$，展开乘积时每一项 $\varphi^j$ 都与 $(\varphi^*)^l$ 可交换，故 $f(\varphi)f(\varphi)^*=f(\varphi)^*f(\varphi)$。特别地，取 $f(x)=x-\lambda$ 即知 $\varphi-\lambda I$ 仍为正规算子。
 

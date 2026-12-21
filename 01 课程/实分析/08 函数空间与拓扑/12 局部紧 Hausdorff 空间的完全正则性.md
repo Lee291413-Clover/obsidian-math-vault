@@ -23,14 +23,14 @@ tags:
 
 (1)given $x$ and closed set $F\not\ni x$ ,let $U=X-F$ , $\{x\}=K$ then use Urysohn Lemma
 
-> [!note] Remark
+> [!note]- Remark
 > 在[[11 局部紧空间的截断函数|局部紧空间的截断函数]]中取 $K=\{x\}$，$U=X\setminus F$。由 $\operatorname{supp}g\subset U$ 得 $g|_F=0$。
 
 **Step 2**
 
 (2)one-point compactify $X\to X^{*}$ , $X^{*}$ is T4 $\Rightarrow X^{*}$ is T3.5 $\Rightarrow X$ is T3.5
 
-> [!note] Remark
+> [!note]- Remark
 > 当 $X$ 非紧时作[[49 单点紧化|单点紧化]]。注意 $F$ 虽在 $X$ 中闭，在 $X^*$ 中却未必闭（例如 $\mathbb R$ 中的 $[0,\infty)$ 逼近无穷远点 $\infty$），因此应改取 $F\cup\{\infty\}$，其补集 $X\setminus F$ 在 $X^*$ 中开，故 $F\cup\{\infty\}$ 在 $X^*$ 中闭；在正规空间 $X^*$ 中分离 $\{x\}$ 与 $F\cup\{\infty\}$ 后限制回 $X$ 即可。若 $X$ 本身已紧，则直接应用[[06 紧 Hausdorff 空间的正规性|紧 Hausdorff 空间的正规性]]。
 
 ## 两个证明得到的函数有何不同

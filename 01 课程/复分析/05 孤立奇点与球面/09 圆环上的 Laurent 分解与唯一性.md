@@ -33,7 +33,7 @@ uniqueness:assume $f(z)=g_{1}(z)+h_{1}(1/z)=g_{2}(z)+h_{2}(1/z)$
 
 let $g:=g_{1}+g_{2}$ , $h:=h_{1}+h_{2}$ ,then $g(z)=-h(1/z)$ on $A$ ,by analytic continuation
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿此处笔误写成了加号，应取两份分解之差 $g=g_1-g_2$ 与 $h=h_1-h_2$，才能由 $g_1(z)+h_1(1/z)=g_2(z)+h_2(1/z)$ 推出 $g(z)=-h(1/z)$。
 
 **Step 2**
@@ -46,7 +46,7 @@ $$
 
 $g(z)|_{A}=-h(1/z)|_{A}$
 
-> [!note] Remark
+> [!note]- Remark
 > 两个开集 $|z|<R$ 与 $|z|>r$ 的并集覆盖整个复平面，交集恰好是原圆环 $A$；两段表达式在交集上完全一致，因此在复平面每一点的邻域内皆为全纯函数。
 
 **Step 3**
@@ -55,7 +55,7 @@ $h_{1}(0)=h_{2}(0)=0\Rightarrow h(0)=0$ ,thus $\mathop{\lim}\limits_{|z|\to\inft
 
 $H\equiv0$ by Liouville’s Theorem, $\Rightarrow g\equiv0\equiv h$ , $g_{1}=g_{2}$ , $h_{1}=h_{2}$
 
-> [!note] Remark
+> [!note]- Remark
 > 由 $\lim_{|z|\to\infty}H(z)=0$ 知 $H$ 在某个大圆盘外部有界，在剩余的紧闭圆盘上由连续性也有界，故 $H$ 在全平面有界。由[[31 Liouville 定理|Liouville 定理]]知 $H$ 为常数，而无穷远极限迫使该常数为零。
 
 ## 条件 $h(0)=0$ 解决了什么

@@ -52,7 +52,7 @@ $$
 
 **Step 2（无穷远边界项消失）**　当 $V'$ 扩张至全空间（$R'\to\infty$）时，最后两个体积分可由 Gauss 散度定理及其旋度推论改写为闭曲面积分；在无穷远衰减条件下，这两个曲面积分趋于 $0$，从而得到 $\vec{F}(\vec{R})=\nabla\times\vec{A}(\vec{R})-\nabla\varphi(\vec{R})$。
 
-> [!note] Remark（衰减条件的精确表述与唯一性）
+> [!note]- Remark（衰减条件的精确表述与唯一性）
 > - 原稿段 108 略去了从 $\vec{F}(\vec{R})$ 推出四项恒等式的中间过程，下文 `## 补证` 将完整补全。
 > - 令 $V'$ 为半径 $R'$ 的大球、$S'=\partial V'$ 为其球面。面积元增长量级为 $O(R'^2)$，而 $\nabla\frac{1}{|\vec{R}-\vec{R'}|}=O(R'^{-2})$，因此曲面积分项趋于零只需 $|\vec{F}(\vec{R'})|\to 0$（当 $R'\to\infty$）；若同时要求体势积分 $\varphi(\vec{R})$ 与 $\vec{A}(\vec{R})$ 绝对收敛，充分条件为 $|\vec{F}(\vec{R'})|=O(R'^{-1-\varepsilon})$ 且 $|\nabla'\cdot\vec{F}|,|\nabla'\times\vec{F}|=O(R'^{-2-\varepsilon})$（$\varepsilon>0$）。
 > - 若另一场 $\vec{G}$ 在全空间满足 $\nabla\cdot\vec{G}=\nabla\cdot\vec{F}$、$\nabla\times\vec{G}=\nabla\times\vec{F}$ 且无穷远处趋于零，则差场 $\vec{H}=\vec{F}-\vec{G}$ 同时无散无旋，故 $\vec{H}=-\nabla\psi$ 且 $\nabla^2\psi=0$；由调和函数 Liouville 定理及无穷远衰减即得 $\vec{H}\equiv\vec{0}$，分解与矢量场均唯一。

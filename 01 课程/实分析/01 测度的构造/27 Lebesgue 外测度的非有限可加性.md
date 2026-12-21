@@ -35,7 +35,7 @@ let $r_{k}\in[-1,1]\cap\mathbb{Q}$ , $V_{k}:=V+r_{k}$
 
 so $V_{i}\cap V_{j}=\varnothing$ for $i\ne j$ , $[0,1]\subset\bigcup_{1}^{\infty} V_{k}\subset[-1,2]$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里的 $V$ 是从每个等价类中各选一个实数构成的代表集，详见[[01 Vitali 集与长度的边界|Vitali 集与长度的边界]]。若 $v+r_i=w+r_j$，则 $v-w=r_j-r_i\in\mathbb Q$，从而 $v$ 与 $w$ 同类，必有 $v=w$，进而 $i=j$。
 
 **Step 2**
@@ -50,7 +50,7 @@ $$
 1\le\sum\limits_{1}^{\infty} m^{*}(V_{k})\le3
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 第 92 段两侧数值间应为 $\le$ 而非 $\subset$。此外，上界 $3$ 约束的是并集的外测度，并不能直接约束各项外测度之和；正确的两条估计应写为
 >
 > $$
@@ -65,7 +65,7 @@ $$
 
 $m^{*}(V)\le\frac{3}{N}\to0$ ,so $m^{*}(V)=0$ , $\Rightarrow1\le0=\sum\limits_{1}^{\infty} m^{*}(V_{k})\le3$ ,矛盾
 
-> [!note] Remark
+> [!note]- Remark
 > 这里反设 $m^*$ 满足有限可加性：对每个有限的 $N$ 均可取等号，由此推得 $m^*(V)=0$；再结合可数次可加不等式便得 $1\le0$，矛盾已经出现。
 
 **Remark:**  $m^{*}$ 的定义是用开区间覆盖取inf,但Vitali集调用选择公理构造出了像沙子和盐一样

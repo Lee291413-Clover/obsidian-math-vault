@@ -23,7 +23,7 @@ aliases:
 
 10.Cauchy凝聚判别法: $\sum\limits a_{k}$ 与 $\sum\limits m^{k}a_{m^{k}}$ 同敛散( $2\le m\in\mathbb{N}$ )
 
-> [!note] Remark
+> [!note]- Remark
 > 这里要求 $a_n\ge0$ 且单调不增。
 
 ## 直观理解

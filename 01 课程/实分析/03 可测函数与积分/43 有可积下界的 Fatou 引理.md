@@ -31,7 +31,7 @@ $$
 \begin{aligned}&\int\underline{\lim}h_{n}\le\underline{\lim}\int h_{n}\\&\quad \Rightarrow\int\underline{\lim}f_{n}+\int g\le\underline{\lim}\int f_{n}+\int g\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 令 $h_n=f_n+g\ge 0$，并忽略使 $g=\infty$ 或 $f_n<-g$ 的公共零测集。由于 $g$ 几乎处处有限，故有 $\liminf_n h_n=\liminf_n f_n+g$；又因 $f_n^-\le g$ 且 $(\liminf_n f_n)^-\le g$，各函数的负部积分皆有限，从而所有积分都有定义。
 >
 > 对非负列 $\{h_n\}$ 应用标准 Fatou 引理，再从不等式两边消去有限数 $\int g$ 即得结论。

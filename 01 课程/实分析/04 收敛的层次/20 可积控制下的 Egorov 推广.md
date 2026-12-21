@@ -21,7 +21,7 @@ tags:
 
 令 $A_{k}=\{x\in X\setminus N:|2g\ge\frac{1}{k}|\}$ , $\mu(A_{k})\le2k\int g<\infty$ ,因为 $E_{n}(k)\subseteq A_{k}\subseteq X$ ,所以有限测度 $A_{k}$ 成功替代有限测度 $X$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里的 $A_k$ 应读作 $\{x\notin N:2g(x)\ge1/k\}$。由于 $|f_m-f|\le 2g$，只要存在某个 $m\ge n$ 使误差达到 $1/k$，$x$ 就必属于 $A_k$；再由[[05 Markov 不等式|Markov 不等式]]可知 $\mu(A_k)<\infty$。
 >
 > 于是 $E_n(k)=\bigcup_{m\ge n}\{x\notin N:|f_m-f|\ge1/k\}$ 全部含于有限测度集 $A_k$ 中，且随 $n$ 递减至空集，因而可以应用测度的上连续性。此后仍按 $\delta 2^{-k}$ 选取 $n_k$，原证明其余部分照旧成立。

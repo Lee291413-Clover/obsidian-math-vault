@@ -33,7 +33,7 @@ $$
 \begin{aligned}&\sum\limits_{k=1}^{\infty}\inf\{\varepsilon>0|\mu(f_{n_{k}}-f_{n_{k+1}}|\ge\varepsilon)\le\varepsilon\}\\&\quad =\sum\limits_{k=1}^{\infty} d(f_{n_{k}},f_{n_{k+1}})\mathop{=}\limits^{\mathrm{def}}\sum\limits_{k=1}^{\infty} d_{k}<\infty\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 记 $u_k=f_{n_k}$。若采用截断距离 $\min(1,d_{KF})$，只要令每步距离小于 $2^{-k}$，便已进入不受截断影响的区域。此外，第一个测度表达式中 $f_{n_k}$ 左侧漏了一条绝对值竖线。
 
 **Step 2**
@@ -42,7 +42,7 @@ use inf definition $\forall k$ , $\exists\varepsilon_{k}\in\{\varepsilon>0|\mu(|
 
 $\sum\limits_{1}^{\infty}\varepsilon_{k}\le\sum\limits_{1}^{\infty} d_{k}+2^{-k}<\infty+1=\infty$ , $\mu(|f_{n_{k}}-f_{n_{k+1}}|\ge\varepsilon_{k})\mathop{=}\limits^{\mathrm{def}}\mu(E_{k})\le\varepsilon_{k}$
 
-> [!note] Remark
+> [!note]- Remark
 > 下确界 $d_k$ 未必可取，必须另选实际满足不等式的 $\varepsilon_k$。留下 $2^{-k}$ 余量，是为了保证
 >
 > $$
@@ -57,7 +57,7 @@ means $|f_{n_{k}}-f_{n_{k+1}}|\le\varepsilon_{k}$ a.e. for sufficiently large k.
 
 $\forall\delta>0$ , $|f_{n_{j}}-f_{n_{k}}|\le\sum\limits_{i=k}^{j-1}|f_{n_{i}}-f_{n_{i+1}}|\le\sum\limits_{i=k}^{j-1}\varepsilon_{i}\to0$ a.e. $\Rightarrow$ $f_{n_{k}}\mathop{\to}\limits^{\mathrm{point}}f$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里的 sufficiently large k 可以随 $x$ 改变。由[[23 Borel–Cantelli 引理|Borel–Cantelli 引理]]，$x\notin\limsup_k E_k$ 时，$u_k(x)$ 终将满足所有步长估计。实数或复数完备，因此有极限，在 $\limsup_k E_k$ 上补零即可。
 
 **Step 4**
@@ -72,7 +72,7 @@ $$
 \begin{aligned}&\mu(|f_{n_{k}}-f|\ge\delta)\le\mu(\bigcup\limits_{k=m}^{\infty} E_{k})<\delta\\&\quad \Rightarrow d(f_{n_{k}},f)=\inf\mu(|f_{n_{k}}-f|\ge\delta)\le\delta\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 先给定 $\delta$，再选取 $m$。第 723 段令 $p\to\infty$ 时只能沿已抽出的子列取极限，故 $f_p$ 应读作 $f_{n_p}$。最后一步中，$d_{KF}$ 取下确界的对象是所有合格的阈值：既然已有 $\mu(|u_k-f|\ge\delta)<\delta$，便直接推出 $d_{KF}(u_k,f)\le\delta$。
 
 **Step 5**

@@ -44,7 +44,7 @@ $$
 
 其中 $P$ 为 $m$ 阶正交矩阵，$Q$ 为 $n$ 阶正交矩阵，对角块 $\Sigma = \begin{pmatrix}S & O \\ O & O\end{pmatrix}_{m\times n}$ 的非零对角元 $\sigma_1,\dots,\sigma_r$ 是 $A$ 的全部正奇异值。
 
-> [!note] Remark
+> [!note]- Remark
 > 1. **复矩阵推广（H303–306 补注）**：原稿此处以实欧氏空间和实矩阵 $A\in\mathbb{R}^{m\times n}$ 为例，故写作 $A=P\Sigma Q'$ 与 $A'A, AA'$。对任意复矩阵 $A\in\mathbb{C}^{m\times n}$，结论完全平行：只需把正交阵 $P, Q$ 换成**酉矩阵**，把转置 $Q'$、$A'$ 全部换成共轭转置 $Q^*$、$A^*$，即 $A = P\Sigma Q^*$，其中 $\sigma_i^2$ 为半正定 Hermite 阵 $A^* A$（与 $A A^*$）的正特征值。
 > 2. **计算第 3 步与第 4 步的配对陷阱**：原稿同时列出了两种求左奇异向量 $P$ 的办法——第 3 步独立解 $\ker(AA'-\lambda_i I)$，第 4 步用 $p_i = \frac{1}{\sigma_i} A q_i$ 生成再扩充。**实算中强烈推荐第 4 步**！因为对某个重奇异值（甚至单奇异值的符号 $\pm p_i$），若分别独立求解 $A'A$ 与 $AA'$ 的特征向量，所得 $p_i$ 与 $q_i$ 未必满足同步配对条件 $A q_i = +\sigma_i p_i$（可能差一个负号或子空间内的正交旋转），会导致 $P\Sigma Q' \ne A$。用 $p_i = \frac{1}{\sigma_i} A q_i$（$i=1,\dots,r$）直接由 $q_i$ 计算前 $r$ 个左奇异向量，再用 $\ker(A') = (\operatorname{Im}A)^\perp$ 的标准正交基补足 $p_{r+1},\dots,p_m$，则永远精准无误！
 
@@ -87,7 +87,7 @@ $$
 
 接着，$\Sigma$ 把这两个坐标分别乘以 $\sigma_1\approx1.618$ 和 $\sigma_2\approx0.618$，得到约 $(0.971,0.494)^{\mathsf T}$。最后，$P$ 把这两个分量分别沿 $p_1,p_2$ 摆放，黄点就到了 $Ax$。在这个例子中，最后一步只转动椭圆，两条半轴的长度都没变。
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿第 312–313 段同时用 $x_1,\dots,x_n$ 记 $\{e_i\}$ 与 $\{q_i\}$ 两套基下的坐标分量，容易混淆；上述整理中将 $Q'x$ 的分量改记为 $c_i = (x,q_i)$（即 $x = \sum_{i=1}^n c_i q_i$），清晰区分自然基坐标 $x_i$ 与右奇异基坐标 $c_i$。
 
 ## 直观理解

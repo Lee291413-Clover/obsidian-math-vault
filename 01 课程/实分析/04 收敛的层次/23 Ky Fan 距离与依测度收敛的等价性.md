@@ -23,7 +23,7 @@ $$
 
 $d_{\rho}(f_{n},f)\to0\iff f_{n}\mathop{\to}\limits^{\mu}f$ iff $\mu(X)=\infty$
 
-> [!note] Remark
+> [!note]- Remark
 > 第二种距离 $\rho$ 刻画依测度收敛的条件应为 $\mu(X)<\infty$。原稿 Step3 和随后的反例正好说明这一点，详见[[25 依测度收敛的积分度量与 Ky Fan 度量|依测度收敛的积分度量与 Ky Fan 度量]]。
 
 ## 直观理解
@@ -66,7 +66,7 @@ $$
 \mu(|f_{n}-f|\ge\eta)\le\mu(|f_{n}-f|\ge\varepsilon_{n})\le\varepsilon_{n}\to0
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿若只令 $\delta=\eta$，得到的只是固定的上界 $\eta$，不足以说明在同一 $\eta$ 下左端趋于零；必须允许 $\delta$ 独立地任意缩小。
 >
 > 完整写法如下：设 $d(f_n,f)\to0$，固定函数值门槛 $\eta>0$，再任给测度上界 $\delta>0$。当 $d(f_n,f)<\min(\eta,\delta)$ 时，由下确界定义存在合格的 $r_n<\min(\eta,\delta)$，于是
@@ -93,7 +93,7 @@ $$
 
 thus $\forall\delta>0$ , $d_{KF}(f_{n},f)\le\delta\to0$
 
-> [!note] Remark
+> [!note]- Remark
 > 第 739 段的量词顺序应写作 $\forall\delta>0\ \exists N=N(\delta)$，合格条件中的 $(f,g)$ 即取为 $(f_n,f)$；第 740 段已经确定了所需的 $N$。
 
 ## 回看证明

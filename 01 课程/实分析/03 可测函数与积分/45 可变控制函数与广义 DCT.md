@@ -29,7 +29,7 @@ $$
 \begin{aligned}&\int(g+f)\le\underline{\lim}\int(g_{n}+f_{n})\\&\quad =\int g+\underline{\lim}\int f_{n}\Rightarrow\int f\le\underline{\lim}\int f_{n}\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 先考虑实值情形。因 $g_n+f_n\ge 0$，可应用[[30 Fatou 引理|Fatou 引理]]；又因 $\int g_n$ 收敛到有限极限 $\int g$，可以直接从下极限中拆出。
 
 **Step 2**
@@ -38,7 +38,7 @@ $$
 \int(g-f)\le\int g-\underline{\lim}\int f_{n}\Rightarrow\int f\ge\underline{\lim}\int f_{n}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 反方向对 $g_n-f_n\ge 0$ 应用同一引理，负号会将下极限翻转为上极限：
 >
 > $$
@@ -49,7 +49,7 @@ $$
 
 hence $\int f=\underline{\lim}\int f_{n}$
 
-> [!note] Remark
+> [!note]- Remark
 > 由于 $\int g<\infty$，将两步不等式中的 $\int g$ 消去即得
 >
 > $$

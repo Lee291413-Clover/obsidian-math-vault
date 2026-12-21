@@ -29,14 +29,14 @@ $$
 {f'}(z)=\frac{1}{2\pi i}\oint_{|\zeta-z|=r}\frac{f(\zeta)}{(\zeta-z)^{2}}d\zeta
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 这是[[27 Cauchy 高阶导数公式|Cauchy 高阶导数公式]]取 $n=1$，并把求导点选作圆心。
 
 **Step 2**
 
 $|{f'}(z)|\le\frac{1}{2\pi}2\pi r\frac{C}{r^{2}}=\frac{C}{r}\to0$ as $r\to\infty$
 
-> [!note] Remark
+> [!note]- Remark
 > 不等式左端与 $r$ 无关，右端随 $r\to\infty$ 趋于零，故 $f'(z)=0$。由于 $z\in\mathbb C$ 任意且复平面连通，从而 $f$ 恒为常数。
 
 ## 用半径消去高阶项

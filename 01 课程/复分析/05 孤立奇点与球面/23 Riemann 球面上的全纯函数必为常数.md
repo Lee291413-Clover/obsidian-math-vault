@@ -22,7 +22,7 @@ consider $\overline{\mathbb{C}}\cong S^{2}$ is compact, $|f|:\overline{\mathbb{C
 
 if analytic by the Maximum Principle
 
-> [!note] Remark
+> [!note]- Remark
 > 若最大值在有限点处取到，直接在复平面上应用[[08 最大模原理|最大模原理]]即得局部恒定；若在 $\infty$ 处取到，则改用局部坐标 $w=1/z$，此时 $\hat f(w)=f(1/w)$ 在 $w=0$ 处取到最大模，同样局部恒定。最后由恒等定理与球面的连通性，推出 $f$ 在整个球面上为常数。
 
 这里要求函数值是有限复数。例如球面到自身的恒等映射当然非常数，但它在无穷远处取值 $\infty$，不属于本命题的范围。

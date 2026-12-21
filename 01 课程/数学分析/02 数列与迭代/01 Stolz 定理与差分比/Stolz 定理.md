@@ -35,7 +35,7 @@ $$
 \begin{aligned}&\underline{\lim}\frac{x_{n+1}-x_{n}}{y_{n+1}-y_{n}}\le\underline{\lim}\frac{x_{n}}{y_{n}}\\&\quad \le\overline{\lim}\frac{x_{n}}{y_{n}}\le\overline{\lim}\frac{x_{n+1}-x_{n}}{y_{n+1}-y_{n}}\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > $\infty/\infty$ 型要求 $y_n$ 严格递增且趋于 $+\infty$，并不需要预先假设 $x_n\to+\infty$；$0/0$ 型则要求 $y_n$ 严格递减至 $0$，同时 $x_n\to0$。前两式均是由右侧差商极限的存在性推出左侧原比值的极限。
 
 ## 直观理解
@@ -52,7 +52,7 @@ $$
 
 $\mathrm{proof}:$ $\mathrm{set}$ $\overline{\lim}\frac{x_{n+1}-x_{n}}{y_{n+1}-y_{n}}=L$ , $\frac{x_{n+1}-x_{n}}{y_{n+1}-y_{n}}<L+\varepsilon$ , $x_{n+1}-x_{n}<(L+\varepsilon)(y_{n+1}-y_{n})$
 
-> [!note] Remark
+> [!note]- Remark
 > 设 $L=\limsup r_n$ 有限。由[[确界与上下极限|确界与上下极限]]，给定 $\varepsilon>0$，存在 $N$ 使 $n\ge N$ 时 $r_n<L+\varepsilon$。在递增情形分母为正，
 >
 > $$
@@ -63,14 +63,14 @@ $\mathrm{proof}:$ $\mathrm{set}$ $\overline{\lim}\frac{x_{n+1}-x_{n}}{y_{n+1}-y_
 
 $\sum\limits_{n=N}^{m-1}(x_{n+1}-x_{n})<\sum\limits_{n=N}^{m-1}(L+\varepsilon)(y_{n+1}-y_{n})$ , $x_{m}<(L+\varepsilon)(y_{m}-y_{N})+x_{N}$
 
-> [!note] Remark
+> [!note]- Remark
 > 将上式从 $n=N$ 到 $m-1$ 累加，由[[望远镜求和]]，分子的中间项 $x_{N+1},\ldots,x_{m-1}$ 全部相消，$y$ 的增量同样只剩首尾两项。
 
 **Step 3**
 
 $\frac{x_{m}}{y_{m}}<(L+\varepsilon)(1-\frac{y_{N}}{y_{m}})+\frac{x_{N}}{y_{m}}\sim(L+\varepsilon)$ , $\varepsilon\to0$ , $\overline{\lim}\frac{x_{m}}{y_{m}}\le L$ $\text{下极限的证明类似}$
 
-> [!note] Remark
+> [!note]- Remark
 > 当 $m\to\infty$ 时右端趋于 $L+\varepsilon$（若 $L+\varepsilon=0$，写成极限箭头比用等价记号 $\sim$ 更严谨）。固定 $\varepsilon$ 与 $N$，先令 $m\to\infty$ 得 $\limsup(x_m/y_m)\le L+\varepsilon$，再令 $\varepsilon\downarrow0$ 即得所求上界；对 $\{-x_n\}$ 施用同一结论便得下界。若 $L=-\infty$，只需用任意实数 $c$ 替代 $L+\varepsilon$；若 $L=+\infty$，上界自动成立。
 
 ## 回看证明

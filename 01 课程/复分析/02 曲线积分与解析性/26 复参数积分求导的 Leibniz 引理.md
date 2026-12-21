@@ -41,7 +41,7 @@ then $g(z):=\int_{a}^{b} f(t,z)dt$ is analytic in $D$ and ${g'}(z)=\int_{a}^{b}\
 
 $z=x+iy$ , $f(t,z)=u(t,x,y)+iv(t,x,y)$ , $\frac{\partial u}{\partial x}=\frac{\partial v}{\partial y}$ , $\frac{\partial u}{\partial y}=-\frac{\partial v}{\partial x}$
 
-> [!note] Remark
+> [!note]- Remark
 > 由 $f_z=u_x+iv_x$ 以及 $u_x=v_y,\ u_y=-v_x$，四个实偏导数都能用 $f_z$ 的实部和虚部表示。所以假设中只写一个复导数联合连续，就足够使用实变量的法则。
 
 **Step 2**
@@ -50,7 +50,7 @@ $g(z)=\int_{a}^{b}(u+iv)dt:=U+iV$ ,we can use Leibniz rule on real-value functio
 
 $\frac{\partial U}{\partial x}=\int_{a}^{b}\frac{\partial u}{\partial x}dt$ ……verify $g$ satisfies C-R equations, thus $g$ is analytic
 
-> [!note] Remark　把原稿中的 verify 展开
+> [!note]- Remark　把原稿中的 verify 展开
 > 在任一内点附近取一个完全含于 $D$ 内的闭圆盘，它与 $[a,b]$ 的乘积是紧集，四个实偏导数在其上连续。于是可在积分号下对 $x,y$ 分别求导，得
 >
 > $$
@@ -65,7 +65,7 @@ $$
 \begin{aligned}&{g'}(z)=\frac{\partial U}{\partial x}+i\frac{\partial V}{\partial x}\\&\quad =\int_{a}^{b}(\frac{\partial u}{\partial x}+i\frac{\partial v}{\partial x})dt=\int_{a}^{b}\frac{\partial f}{\partial z}dt\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > $g$ 已经全纯，沿实方向算出的差商极限就是复导数。这也解释了最后一行为什么只剩下 $x$ 偏导。
 
 ## 回看证明

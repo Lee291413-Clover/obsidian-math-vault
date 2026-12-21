@@ -43,7 +43,7 @@ def equivalence on $[0,1)$ : $x\sim y$ iff $x-y\in\mathbb{Q}$
 
 use axiom of choice to construct N={从每个等价类中选一个数字放在一起}
 
-> [!note] Remark
+> [!note]- Remark
 > $1/3\sim5/6$，因为两者之差为有理数；$\sqrt2/2$ 与 $1/3$ 则不同类。$N$ 的元素即是从每个等价类中选出的实数代表。
 
 **Step 2**
@@ -56,7 +56,7 @@ $$
 
 $N_{r}=(N+r)\operatorname{mod}1$ : $N$ 右平移 $r$ ,超过1的部分平移补到左边,容易验证 $N_{r_{i}}\cap N_{r_{j}}=\varnothing$
 
-> [!note] Remark
+> [!note]- Remark
 > $(x+r)\bmod1$ 表示 $x+r$ 的小数部分。若 $a+r\equiv b+s\pmod1$ 且 $a,b\in N$，则 $a-b\in\mathbb Q$，故 $a,b$ 同类从而 $a=b$；再由 $r,s\in[0,1)$ 即得 $r=s$，因此各 $N_r$ 两两不交。
 
 **Step 3**
@@ -67,7 +67,7 @@ if $\mu(E)=0$ then $\mu(\bigcup\limits_{r\in R} N_{r})=0\ne1$ ,if $\mu(E)>0$ the
 
 Thus no such $\mu:E\to\mathbb{R}$ exists
 
-> [!note] Remark
+> [!note]- Remark
 > 任取 $x\in[0,1)$，它必有同类代表 $a\in N$，取 $r=(x-a)\bmod1$ 即有 $x\in N_r$，故并集覆盖整个 $[0,1)$。原稿此处的 $E,E_r$ 分别指 $N,N_r$；而模 $1$ 平移不变性由两次普通平移拼出：
 >
 > $$

@@ -27,7 +27,7 @@ $$
 2. $\delta_{im}\delta_{mj}=\sum\limits_{m=1}^{3}\delta_{im}\delta_{mj}=\delta_{ij}$，$\varepsilon_{ijl}\delta_{lk}=\sum\limits_{l=1}^{3}\varepsilon_{ijl}\delta_{lk}=\varepsilon_{ijl}$（消耗一个求和）。
 3. $\delta_{ij}=\vec{e_{i}}\cdot\vec{e_{j}}$，$\vec{e_{i}}=(\delta_{i1},\delta_{i2},\delta_{i3})$。
 
-> [!note] Remark（原稿笔误与约定说明）
+> [!note]- Remark（原稿笔误与约定说明）
 > - 性质 2 第二式右端原稿写为 $\varepsilon_{ijl}$，属下标笔误：对哑指标 $l$ 求和时仅 $l=k$ 一项非零，正确结果应为
 >   $$
 >   \varepsilon_{ijl}\delta_{lk}=\sum_{l=1}^{3}\varepsilon_{ijl}\delta_{lk}=\varepsilon_{ijk}.

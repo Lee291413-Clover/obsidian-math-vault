@@ -29,7 +29,7 @@ $$
 \mathbf{b}_{k}=(I-P_{k-1})\mathbf{a}_{k}, \qquad P_{k-1}=B_{k-1}(B_{k-1}^{T}B_{k-1})^{-1}B_{k-1}^{T},\qquad B_{k-1}=(\mathbf{b}_{1},\dots,\mathbf{b}_{k-1}).
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 1. **原稿记号说明：** 原稿第 $k$ 步将 $P_{k-1},B_{k-1}$ 简记为 $P,B$，并用 $B'$ 表示转置 $B^T$。
 > 2. **线性无关的必要性：** 若 $\mathbf{a}_1,\dots,\mathbf{a}_n$ 线性无关，则每一步都有 $\mathbf{b}_k\ne 0$，从而可以安全单位化；若存在线性相关向量 $\mathbf{a}_k\in\operatorname{span}\{\mathbf{a}_1,\dots,\mathbf{a}_{k-1}\}$，则 $\mathbf{b}_k=(I-P_{k-1})\mathbf{a}_k=0$（该情形将在第 4 章的[[05 矩阵的 QR 分解|QR 分解]]中通过补全正交补来处理）。
 > 3. **复内积空间推广：** 在酉空间中，需把点积 $\mathbf{b}_j\cdot\mathbf{a}_k$ 换为复内积 $(\mathbf{a}_k,\mathbf{b}_j)$（按第一变元线性约定），转置换为共轭转置 $B^H$，所有投影性质保持不变。

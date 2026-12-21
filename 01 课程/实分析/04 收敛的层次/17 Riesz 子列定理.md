@@ -23,7 +23,7 @@ Riesz theorem: $f_{n}\mathop{\to}\limits^{\mu}f\Rightarrow\exists f_{n_{k}}\righ
 
 取强柯西列 $\{f_{n_{k}}\}$ : $\mu(E_{k})=\mu(|f_{n_{k}}-f|\ge\frac{1}{2^{k}})\le\frac{1}{2^{k}}$
 
-> [!note] Remark
+> [!note]- Remark
 > 在第 $k$ 步，$2^{-k}$ 是固定门槛，由依测度收敛总能挑出满足条件的 $n_k$（并保持严格递增）。由于极限 $f$ 已经给定，直接控制 $f_{n_k}$ 到 $f$ 的距离即可，省去了重新构造极限的步骤。
 
 **Step 2**
@@ -32,7 +32,7 @@ $$
 \mu(E)=\mu(\bigcup\limits_{k=m}^{\infty} E_{k})\le\sum\limits_{k=m}^{\infty}\mu(E_{k})=\sum\limits_{k=m}^{\infty}\frac{1}{2^{k}}<\varepsilon\to0
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 测度之和与几何级数之间应为 $\le$。给定 $\varepsilon>0$，取 $m$ 使 $2^{1-m}<\varepsilon$。所选子列不依赖 $\varepsilon$。
 
 **Step 3**
@@ -41,7 +41,7 @@ $\forall k\ge m$ , $x\in E^{C}\Rightarrow x\notin E_{k}\Rightarrow|f_{n_{k}}-f|<
 
 choose $K=[\frac{1}{\delta\ln2}]+1$ ,then $\forall k>K$ , $|f_{n_{k}}-f|<\delta$ on $E^{C}$ $\Rightarrow f_{n_{k}}\rightrightarrows f$ on $E^{C}$
 
-> [!note] Remark
+> [!note]- Remark
 > 给定 $\delta>0$ 后要兼顾 $k\ge m$ 与 $2^{-k}<\delta$。可直接取 $K=\max(m,\lfloor\log_2(1/\delta)\rfloor+1)$，则 $k\ge K$ 都合格。
 
 ## 回看证明

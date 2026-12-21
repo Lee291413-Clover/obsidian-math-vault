@@ -32,7 +32,7 @@ $$
 
 $d\mu_{F}=d\lambda+f\,dm$ , ${F'}=\mathop{\lim}\limits_{r\to0}\frac{\mu_{F}(E_{r})}{m(E_{r})}=f$ , $E_{r}=(x,x+r]$ or $(x-r,x]$ ( $\mu_{F}$ is regular)
 
-> [!note] Remark
+> [!note]- Remark
 > 两个单侧半开区间 $(x,x+r]$ 与 $(x-r,x]$ 的长度均为 $r$，都包含于球 $B(x,2r)$ 内且占其测度的 $1/4$，故均向 $x$ 规则收缩。由[[11 测度的局部比值与奇异部分|测度的局部比值与奇异部分]]，左右差商几乎处处同时收敛到 $f(x)$，且由 $f\,dm$ 是 $\mu_F$ 的绝对连续部分可知 $F'=f\in L^1(m)$，满足
 >
 > $$

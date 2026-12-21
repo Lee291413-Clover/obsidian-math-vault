@@ -25,7 +25,7 @@ The Jordan Decomposition Theorem:signed measure $\nu=\nu^{+}-\nu^{-}$ , $\nu^{+}
 
 Hahn分解 $X=P\sqcup N$ for $\nu$ ,def $\nu^{+}(E)=\nu(E\cap P)$ and $\nu^{-}(E)=\nu(E\cap N)$
 
-> [!note] Remark
+> [!note]- Remark
 > $$
 > \nu^+(E)=\nu(E\cap P),\qquad \nu^-(E)=-\nu(E\cap N).
 > $$

@@ -41,7 +41,7 @@ $$
 \begin{aligned}&\frac{x_{n}}{x_{n+1}}=1+\frac{1}{n}+\frac{r}{n\ln n}+o(\frac{1}{n\ln n})\\&\quad \iff x_{n}=\frac{1}{n(\ln n)^{r+o(1)}}\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 同[[Raabe 判别法|Raabe 判别法]]，等价号反向不普遍成立。给右端乘一个在 $1$ 与 $2$ 间来回振荡的因子，不改变 $(\ln n)^{o(1)}$ 这一量级，却会改变相邻比。
 
 **Step 2**
@@ -50,7 +50,7 @@ $$
 \begin{aligned}&\frac{(n+1)\ln^{p}(n+1)}{n\ln ^{p}n}\sim\left(1+\frac{1}{n}\right)\left(\frac{\frac{1}{n}+\ln n}{\ln n}\right)^{p}\\&\quad \sim\left(1+\frac{1}{n}\right)\left(1+\frac{p}{n\ln n}\right)\\&\quad =1+\frac{1}{n}+\frac{p}{n\ln n}+o(\frac{1}{n\ln n})\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 不能单凭两个趋于 $1$ 的式子等价就读出次项。这里实际用 $\ln(n+1)=\ln n+1/n+O(n^{-2})$ 和 $(1+u)^p=1+pu+O(u^2)$，所以余项确实是 $o(1/(n\ln n))$。
 
 ## 补全比较

@@ -47,7 +47,7 @@ $$
 \begin{aligned}&\mu^{*}(E\cap A^{C})\\&\quad =\mu^{*}(E\cap A^{C}\cap B)+\mu^{*}(E\cap A^{C}\cap B^{C})\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 这三次展开均直接套用[[28 Carathéodory 可测性|分割等式]]，后两次分别以 $E\cap A$ 和 $E\cap A^c$ 作为测试集。
 
 **Step 2**
@@ -92,7 +92,7 @@ $$
 
 thus $\mathcal{M}$ is an algebra
 
-> [!note] Remark
+> [!note]- Remark
 > 第 130 段中三块的记号略有交错。将 $A^c,B^c$ 代入第 128 段的恒等式，即得
 >
 > $$
@@ -123,7 +123,7 @@ $$
 \mu^{*}(E\cap B_{n})=\sum\limits_{1}^{n}\mu^{*}(E\cap A_{i})
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里用的是[[30 不交可测集对测试集的可加切分|不交可测集对测试集的可加切分]]中的有限步归纳。
 
 **Step 4**
@@ -142,7 +142,7 @@ $$
 
 hence $B\in\mathcal{M}$
 
-> [!note] Remark
+> [!note]- Remark
 > 因为 $B_n^c\supseteq B^c$，可统一用 $\mu^*(E\cap B^c)$ 作下界。最后取 $E=B$ 即得不交族的可数可加性。至于一般的可数并，只需先令 $D_i=A_i\setminus\bigcup_{j<i}A_j$ 将其不交化为 $\bigcup_iA_i=\bigsqcup_iD_i$ 即可。
 
 **Step 5**
@@ -157,7 +157,7 @@ $$
 
 thus $A\in\mathcal{M}$
 
-> [!note] Remark
+> [!note]- Remark
 > 若 $A\subseteq N$ 且 $\mu^*(N)=0$，则由单调性有 $\mu^*(A)=0$，上式直接表明 $A$ 可测。
 
 ## 回看证明

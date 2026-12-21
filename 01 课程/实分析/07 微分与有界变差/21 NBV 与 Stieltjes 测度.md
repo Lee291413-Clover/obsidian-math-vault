@@ -39,7 +39,7 @@ $$
 F=F_{1}^{+}-F_{1}^{-}+i(F_{2}^{+}-F_{2}^{-})\in \mathrm{NBV}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 由[[07 Jordan 分解定理|Jordan 分解定理]]，复测度的实部与虚部各自都是两个有限正测度之差。因为 $\mu_j^\pm$ 有限，当 $x_k\downarrow x$ 时，$(-\infty,x_k]\downarrow(-\infty,x]$，由测度的上连续性即得 $F_j^\pm$ 右连续；同理，当 $x\to-\infty$ 时集合递减交为空集，故 $F_j^\pm(-\infty)=0$，而 $F_j^\pm(\infty)=\mu_j^\pm(\mathbb{R})<\infty$ 保证了其有界变差性。
 
 **Step 2**
@@ -48,7 +48,7 @@ Conversely, $F\in \mathrm{NBV}\Rightarrow T_{F}\pm F\in \mathrm{NBV}$ ,and $T_{F
 
 $F=\frac{1}{2}(T_{F}+F)-\frac{1}{2}(T_{F}-F)\cong\mu_{F}^{+}-\mu_{F}^{-}$ .finally $F=\Re F+\Im F$ ,use the result on each part
 
-> [!note] Remark
+> [!note]- Remark
 > 反向证明先假设 $F$ 为实值函数。由[[16 总变差函数的单调分解引理（TF ± F）|总变差函数的单调分解引理（TF ± F）]]与[[20 总变差函数的左端极限与右连续性|总变差函数的左端极限与右连续性]]，$(T_F\pm F)/2$ 均为不减的 NBV 函数，故由[[03 Lebesgue–Stieltjes 测度|Lebesgue–Stieltjes 测度]]各自生成一个有限正 Borel 测度；取两者之差便得到 $\mu_F$。当 $F$ 取复值时，「不减」不再有意义，因此需对实部 $\Re F$ 与虚部 $\Im F$ 分别构造，再合并为 $\mu_F=\mu_{\Re F}+i\mu_{\Im F}$。
 >
 > 注意两点细节：若用 $\mu_F^\pm$ 记 $(T_F\pm F)/2$ 所生成的测度，须将因子 $1/2$ 计入其定义；另外原稿末行合并实部与虚部时漏写了虚数单位 $i$。

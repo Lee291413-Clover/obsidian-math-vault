@@ -20,7 +20,7 @@ $\rho(f,g)\,:=\int\frac{|f-g|}{1+|f-g|}d\mu$
 
 $d_{\rho}(f_{n},f)\to0\iff f_{n}\mathop{\to}\limits^{\mu}f$ iff $\mu(X)=\infty$
 
-> [!note] Remark　勘误
+> [!note]- Remark　勘误
 > 最后一行的 $\mu(X)=\infty$ 应改为 $\mu(X)<\infty$。原稿的前两个步骤证明[[23 Ky Fan 距离与依测度收敛的等价性|Ky Fan 距离与依测度收敛的等价性]]，以下保留原稿的 Step3 和 Step4。
 
 设 $\phi(t)=t/(1+t)$，定义 $\rho(f,g)=\int\phi(|f-g|)\,d\mu$。在有限测度空间中，它是几乎处处等价类上的度量，且 $\rho(f_n,f)\to0$ 等价于依测度收敛。
@@ -55,7 +55,7 @@ let $\varepsilon\to0$ ,then $\frac{\varepsilon}{1+\varepsilon}\mu(X)\to0$ ,fix $
 
 thus $\rho(f_{n},f)\to0$ as $\varepsilon\to0$ , $n(\varepsilon)\to\infty$
 
-> [!note] Remark
+> [!note]- Remark
 > 这一步利用上述估计的右端：先固定 $\eta>0$ 令 $n\to\infty$，得到
 >
 > $$
@@ -80,7 +80,7 @@ $$
 \rho(f_{n},f)\to0\Rightarrow\mu(|f_{n}-f|\ge\varepsilon)\to0
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里是[[05 Markov 不等式|Markov 不等式]]的同一个估计，完全用不到 $\mu(X)<\infty$。
 
 ## 原稿反例

@@ -46,7 +46,7 @@ $$
 \int_{0}^{\pi/4} \ln\tan x\,dx\mathop{==}\limits^{t:=\tan x}\int_{0}^{1} \ln t\,d\arctan t\mathop{==}\limits^{\text{分部}}-G
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 令 $t=\tan x$，分部积分得
 >
 > $$
@@ -63,7 +63,7 @@ $$
 \begin{aligned}&\int_{0}^{\pi/2}\ln(1+\sin x)dx=\int_{0}^{\pi/2}\ln(1+\cos x)dx\\&\quad =\int_{0}^{\pi/2}\ln(\sin x/\tan\frac{x}{2})dx=2G-\frac{\pi}{2}\ln2\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 先作区间反射将正弦换为余弦，再利用恒等式 $1+\cos x=\sin x/\tan(x/2)$ 拆分对数，并对后一项令 $t=x/2$，得
 >
 > $$
@@ -80,7 +80,7 @@ $$
 \begin{aligned}&\int_{0}^{\pi/2}\frac{x\sin x}{1+\cos x}dx=-\int_{0}^{\pi/2}\frac{x}{1+\cos x}d(1+\cos x)\\&\quad =--\int_{0}^{\pi/2} x\,d\ln (1+\cos x)\mathop{==}\limits^{\text{分部}}-\frac{\pi}{2}\ln2+2G\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿第二等号后多写了一个负号，只需保留一个负号。因为 $\sin x/(1+\cos x)$ 恰为 $-\ln(1+\cos x)$ 的导数，分部积分即得
 >
 > $$
@@ -95,7 +95,7 @@ $$
 \begin{aligned}&\left\{\begin{aligned}&\int_{0}^{\pi/4} \ln\sin x\,dx+\int_{0}^{\pi/4} \ln\cos x\,dx\mathop{==}\limits^{\text{区间平移}}\int_{0}^{\pi/2} \ln\sin x\,dx\\&\int_{0}^{\pi/4} \ln\sin x\,dx-\int_{0}^{\pi/4} \ln\cos x\,dx=\int_{0}^{\pi/4} \ln\tan x\,dx\end{aligned}\right.\\&\quad \Rightarrow\left\{\begin{aligned}&\int_{0}^{\pi/4} \ln\sin x\,dx=-\frac{\pi}{4}\ln2-\frac{1}{2}G\\&\int_{0}^{\pi/4} \ln\cos x\,dx=-\frac{\pi}{4}\ln2+\frac{1}{2}G\end{aligned}\right.\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 记 $S,C$ 分别为 $\ln\sin x$ 与 $\ln\cos x$ 在 $[0,\pi/4]$ 上的积分。作代换 $t=\pi/2-x$ 将 $C$ 化为 $\int_{\pi/4}^{\pi/2}\ln\sin t\,dt$，从而 $S+C=-\frac{\pi}{2}\ln2$；结合第 5 题的 $S-C=-G$，联立即可解出 $S$ 与 $C$。
 
 ## 回看证明

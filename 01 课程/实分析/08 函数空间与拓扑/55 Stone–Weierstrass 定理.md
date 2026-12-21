@@ -102,8 +102,10 @@ $$
 
 由 $\varepsilon>0$ 的任意性及 $\mathcal A$ 的闭性即得 $g\in\mathcal A$，从而 $\mathcal A=C(X,\mathbb R)$。
 
-> [!note] Remark
+> [!note]- Remark
 > 取最大值是为了确保每一点处至少有一个候选函数高于 $g-\varepsilon$，从而得到处处成立的下界；随后取最小值则是为了在每一点处至少有一个候选低于 $g+\varepsilon$，而由于此时所有候选函数 $q_{x_i}$ 均已满足共同下界，取最小值不会破坏下界。
+
+![[实分析08-55 两次有限覆盖怎样把函数夹进误差带.svg]]
 
 ## 补证 · 没有常数时究竟少了什么
 
@@ -127,7 +129,7 @@ $$
 
 由 $\mathcal A$ 的闭性得 $1\in\mathcal A$，矛盾。故必存在公共零点 $x_0\in X$；又因 $\mathcal A$ 分离点，若 $x_1\ne x_0$，则存在 $h\in\mathcal A$ 使 $h(x_1)\ne h(x_0)=0$，故公共零点 $x_0$ 唯一。
 
-> [!note] Remark
+> [!note]- Remark
 > 在 $[m,M]$ 上有 $0\le(1-s/M)^n\le(1-m/M)^n$。原式看上去用了常数 $1$，但展开时两个常数项抵消，确实只用到了 $s,s^2,\ldots,s^n$。
 
 **Step 2**　**添入常数并归约到情形 1。** 显然 $\mathcal A\subset\{f\in C(X,\mathbb R):f(x_0)=0\}$。反之，设 $g\in C(X,\mathbb R)$ 满足 $g(x_0)=0$，考虑添入常数后的闭子代数

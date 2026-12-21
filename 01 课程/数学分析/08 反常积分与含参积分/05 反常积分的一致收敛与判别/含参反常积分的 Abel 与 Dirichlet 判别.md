@@ -35,7 +35,7 @@ $$
 
 D: $\int_{a}^{\omega} f(x,y)dx$ 一致收敛且 $\forall y,g(x,y)\text{在}[a,\omega)\text{对}x\text{单调}$ $\text{使得}|g(x,y)|<M$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里假定 $f$ 在每个有限截断区间上可积，$g$ 为实值函数。注意原稿中 A 与 D 的字母标记与[[函数项级数的一致 Abel–Dirichlet 判别法|函数级数的对应判别法]]恰好对调；下面按原稿顺序补证，并逐条标出通常名称。
 
 ## 证明思路

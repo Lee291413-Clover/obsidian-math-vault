@@ -27,7 +27,7 @@ $\{f_{n}\}\subset C_{c}(X)$ , $f_{n}\rightrightarrows f\in C(X)$ , $\forall\vare
 
 then $|f(x)|<\varepsilon$ if $x\notin\sup p(f_{n})\Rightarrow f\in C_{0}(X)$
 
-> [!note] Remark
+> [!note]- Remark
 > 由一致误差小于 $\varepsilon$ 可知 $\{|f|\ge\varepsilon\}\subseteq\operatorname{supp} f_n$；又因一致极限 $f$ 连续，左侧是紧集 $\operatorname{supp} f_n$ 中的闭子集，因而必紧。
 
 **Step 2**
@@ -36,14 +36,14 @@ Conversely if $f\in C_{0}(X)$ ,let $K_{n}=\{x:|f(x)|\ge n^{-1}\}$ ,then $K_{n}$ 
 
 $\exists g_{n}\in C_{c}(X)$ with $0\le g_{n}\le1$ and $g(K_{n})=\{1\}$ ,let $f_{n}=g_{n}f\Rightarrow f_{n}\in C_{c}(X)$ and
 
-> [!note] Remark
+> [!note]- Remark
 > 这里原稿的 $g(K_n)$ 实指 $g_n(K_n)$。直接乘以示性函数 $\mathbf1_{K_n}$ 虽也能满足误差估计，却会在边界处破坏连续性；借助 $g_n$ 才能保证截断后的函数依然连续。
 
 **Step 3**
 
 $\rho(f_{n},f)\le n^{-1}\to0$ ,thus $f_{n}\mathop{\to}\limits^{\rho}f$
 
-> [!note] Remark
+> [!note]- Remark
 > $$
 > \begin{aligned}&|f(x)-f_n(x)|\\&\quad =\begin{cases}0,&x\in K_n,\\ |f(x)|\,|1-g_n(x)|\le1/n,&x\notin K_n.\end{cases}\end{aligned}
 > $$

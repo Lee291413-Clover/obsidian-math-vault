@@ -27,14 +27,14 @@ Hurwitz Theorem:analytic $f_{n}\mathop{\rightrightarrows}\limits^{\mathrm{locall
 
 assume $f\not\equiv0$ , $\exists f(a)=0$ ,let $f^{-1}(\{0\})\cap U_{2r}(a)=\varnothing$ , $\overline{U}_{2r}(a)\subset D$
 
-> [!note] Remark
+> [!note]- Remark
 > 由[[04 全纯函数列的局部一致极限|全纯函数列的局部一致极限]]知 $f$ 全纯，再由[[02 零点孤立与阶数|零点孤立与阶数]]可取小圆盘使其内除 $a$ 外不含其他零点。原稿中的空交集应是对去心圆盘而言，即 $f^{-1}(\{0\})\cap (U_{2r}(a)\setminus\{a\})=\varnothing$。
 
 **Step 2**
 
 $f_{n}\mathop{\rightrightarrows}\limits^{\mathrm{locally}}f\Rightarrow{f'}_{n}/f_{n}\mathop{\rightrightarrows}\limits^{\mathrm{locally}}{f'}/f$ on $\mathop{U}\limits^{\circ}{}_{2r}(a)$ , $f_{n}^{-1}(\{0\})=\varnothing$ , $\Rightarrow\int_{\partial U_{r}(a)}\frac{{f'}_{n}}{f_{n}}(\zeta)d\zeta=0$
 
-> [!note] Remark
+> [!note]- Remark
 > 记正向圆周 $|z-a|=r$ 为 $\gamma$。因 $\gamma$ 紧致且其上 $f$ 无零点，有 $m=\min_\gamma |f|>0$。由一致收敛性，当 $n$ 充分大时在 $\gamma$ 上 $|f_n|\ge m/2$，且 $f_n'\to f'$ 一致收敛，因此 $f_n'/f_n\to f'/f$ 在 $\gamma$ 上一致收敛。
 
 **Step 3**
@@ -45,7 +45,7 @@ $$
 
 since $f(a)=0\Rightarrow \operatorname{ord}(f;a)\ge1$ ,contradiction
 
-> [!note] Remark
+> [!note]- Remark
 > 先由[[03 局部一致收敛与曲线积分换序|局部一致收敛与曲线积分换序]]交换极限与积分，再由[[08 辐角原理|辐角原理]]知右端恰为 $f$ 在 $a$ 处的零点重数，与左端的 $0$ 矛盾。
 
 ## 为什么不直接在零点处取极限

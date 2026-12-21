@@ -29,7 +29,7 @@ $$
 \nabla^{2}=R^{-2}\partial_{R}(R^{2}\partial_{R})+(R^{2}\sin\theta)^{-1}\partial_{\theta}(\sin\theta\,\partial_{\theta})+(R\sin\theta)^{-2}\partial_{\phi\phi}.
 $$
 
-> [!note] Remark（基矢归一化约定与标量/矢量 Laplacian 警示）
+> [!note]- Remark（基矢归一化约定与标量/矢量 Laplacian 警示）
 > - 原稿此处将**单位正交基矢**简记为 $\vec{e_r},\vec{e_\phi},\vec{e_z}$ 与 $\vec{e_R},\vec{e_\theta},\vec{e_\phi}$（对应第二章[[02 柱坐标系与球坐标系的切基矢和单位正交基]]中的 $\hat{e_r},\hat{e_\theta},\hat{e_\varphi}$），并将球坐标径向记为 $R$、柱坐标方位角记为 $\phi$。
 > - 以上 $\nabla^2$ 表达式专指作用于**标量场 $f$** 的 Laplace 算子 $\nabla^2 f=\nabla\cdot(\nabla f)$。当 $\nabla^2$ 作用于**矢量场** $\vec{A}=A_R\hat{e_R}+A_\theta\hat{e_\theta}+A_\phi\hat{e_\phi}$ 时，由于单位基矢本身随角度变化，**绝不能**把标量 $\nabla^2$ 分别作用于三个分量，而必须先按 $\nabla^2\vec{A}=\nabla(\nabla\cdot\vec{A})-\nabla\times(\nabla\times\vec{A})$ 计算（或对分量和基矢同步求导）。
 

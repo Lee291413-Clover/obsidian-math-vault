@@ -31,7 +31,7 @@ $$
 
 let $E_{\alpha}=\{x:Hf(x)>\alpha\}$ , $\forall x\in E_{\alpha}$ , $\exists r_{x}>0$ such that $A_{r_{x}}|f|(x)>\alpha$
 
-> [!note] Remark
+> [!note]- Remark
 > 由于上确界严格大于 $\alpha$，必然存在某个半径 $r_x>0$ 使该处的平均也严格超过 $\alpha$；这里并不要求上确界被某个球取到。
 
 **Step 2**
@@ -46,7 +46,7 @@ $$
 
 let $c\to m(E_{\alpha})$
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿中对 $B_j$ 的积分前漏写了求和号。因为各 $B_j$ 两两不交，完整的估计链应为
 >
 > $$
@@ -57,7 +57,7 @@ let $c\to m(E_{\alpha})$
 
 so $m(E_{\alpha})\le\frac{3^{n}}{\alpha}\int|f|$
 
-> [!note] Remark
+> [!note]- Remark
 > 不等式右端与 $c$ 无关，因此令 $c\uparrow m(E_\alpha)$（当 $m(E_\alpha)=\infty$ 时对任意有限 $c$ 亦成立，从而排除了无穷的可能）即得 $m(E_\alpha)$ 也不超过该上界；当 $m(E_\alpha)=0$ 时结论显然成立。
 
 ## 弱型估计能控制什么

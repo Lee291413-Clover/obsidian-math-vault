@@ -27,14 +27,14 @@ tags:
 
 $\forall c\in\mathbb{C}$ ,def $g_{c}(x)=|f(x)-c|$ a.e.(除开null set $E_{c}$ )
 
-> [!note] Remark
+> [!note]- Remark
 > 这里 $E_c$ 表示使 $A_rg_c(x)\to g_c(x)$ 失效的零测集。由三角不等式 $g_c\le |f|+|c|$，可见 $g_c$ 也是局部可积的，从而满足球平均定理的条件。
 
 **Step 2**
 
 let $D$ is countable, $\overline{D}=\mathbb{C}$ ,let $E=\bigcup\limits_{c\in D} E_{c}\Rightarrow m(E)=0$
 
-> [!note] Remark
+> [!note]- Remark
 > 例如可取 $D=\mathbb Q+i\mathbb Q$，并顺带把 $|f|=\infty$ 的零测集也并入例外集 $E$。$D$ 的可数性保证了并集 $E$ 仍为零测集，而 $D$ 的稠密性则保证了下一步总能找到充分逼近 $f(x)$ 的 $c$。
 
 **Step 3**
@@ -45,7 +45,7 @@ $$
 \begin{aligned}&\mathop{\lim}\limits_{r\to0}\sup\frac{1}{m(B(r,x))}\int_{B(r,x)}|f(y)-f(x)|dy\\&\quad \le|f(x)-c|+\varepsilon<2\varepsilon\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 固定 $x\in E^c$ 与 $\varepsilon>0$ 后，所选的 $c\in D$ 不再随积分变量 $y$ 或半径 $r$ 变化，因此可以直接对 $g_c=|f-c|$ 应用 $A_r g_c(x)\to g_c(x)$。先令 $r\downarrow 0$ 得到上极限小于 $2\varepsilon$，再由 $\varepsilon>0$ 的任意性及被积函数的非负性，即得极限为 $0$。
 
 ## 从复数推广到度量空间

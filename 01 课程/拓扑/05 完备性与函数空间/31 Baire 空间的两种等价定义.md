@@ -13,7 +13,7 @@ tags:
 
 eg.有理数集Q(子空间拓扑)有空内部,但不是Baire空间 正整数Z+(离散拓扑)是Baire空间
 
-> [!note] Remark
+> [!note]- Remark
 > 有理数集 $\mathbb Q$ 作为 $\mathbb R$ 的子集时内部为空，但作为自身空间时其内部就是整个 $\mathbb Q$。判断 $\mathbb Q$ 是否为 Baire 空间时，所有开闭性与内部都必须在 $\mathbb Q$ 的子空间拓扑中理解。
 
 定义(开集) X是一个Baire空间当且仅当X中开集的任意可数族 $\{U_{n}\}$ ,若每一个 $U_{n}$ 在X中稠密,则 $\bigcap U_{n}$ 也在X中稠密

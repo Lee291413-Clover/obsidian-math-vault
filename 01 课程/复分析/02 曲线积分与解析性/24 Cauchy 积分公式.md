@@ -33,7 +33,7 @@ compact $\overline{U}_{r}(z_{0})\Rightarrow\exists R>r$ such that $D\supset U_{R
 
 then we can assume $D$ is a disk
 
-> [!note] Remark
+> [!note]- Remark
 > 闭圆盘 $\overline U_r(z_0)$ 是紧集，与开集 $D$ 的闭补集有正距离，因而可以把半径略微扩大到某个 $R>r$ 使 $U_R(z_0)\subset D$（若 $D=\mathbb C$，任取 $R>r$ 即可）。这样就能在开圆盘 $U_R(z_0)$ 内处理整个闭圆盘。
 
 **Step 2**
@@ -44,7 +44,7 @@ $$
 
 is continuous, $\frac{f(\omega)-f(z)}{\omega-z}$ is analytic
 
-> [!note] Remark
+> [!note]- Remark
 > 在 $\omega=z$ 处，差商极限为 $f'(z)$。这里只得到 $g$ 连续，还没有证明它在该点全纯。若现在求 $g'(z)$，反而牵涉到我们随后才要证明的高阶可微性。
 
 **Step 3**
@@ -53,7 +53,7 @@ $$
 \begin{aligned}&\oint\frac{f(\zeta)-f(z)}{\zeta-z}d\zeta=0\Rightarrow\oint\frac{f(\zeta)}{\zeta-z}d\zeta\\&\quad =f(z)\oint\frac{1}{\zeta-z}d\zeta=f(z)\cdot2\pi i\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 以 $z$ 为星形中心。上一步的圆盘是凸集，$g$ 在其中连续，除 $z$ 外全纯。由[[17 带单点例外的星形域原函数存在性|带单点例外的星形域原函数存在性]]，$\oint_\alpha g\,d\zeta=0$。剩下的积分就是[[23 偏心圆上单极点的积分|偏心圆上单极点的积分]]。
 
 ## 回看证明

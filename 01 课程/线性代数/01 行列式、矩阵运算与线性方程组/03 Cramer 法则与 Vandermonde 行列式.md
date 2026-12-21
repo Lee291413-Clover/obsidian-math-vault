@@ -32,7 +32,7 @@ $$
 V(x_1,\dots,x_n)=\begin{vmatrix}1&x_{1}&x_{1}^{2}&\cdots&x_{1}^{n-1}\\1&x_{2}&x_{2}^{2}&\cdots&x_{2}^{n-1}\\\vdots&\vdots&\vdots&&\vdots\\1&x_{n}&x_{n}^{2}&\cdots&x_{n}^{n-1}\end{vmatrix}=\prod_{1\le i<j\le n}(x_{j}-x_{i}).
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 当 $n=1$ 时空乘积约定为 $1$。注意原稿中的 Vandermonde 矩阵是以「每行是同一变量 $x_i$ 的幂次」写出的，它与每列是 $x_i$ 幂次的形式互为转置，行列式值完全相同。
 
 ## 直观理解

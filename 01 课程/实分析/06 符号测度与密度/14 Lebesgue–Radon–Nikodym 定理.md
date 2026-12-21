@@ -48,7 +48,7 @@ $$
 \begin{aligned}&\int_{E} hd\mu=\int_{E\cap A} fd\mu+\int_{E-A} gd\mu\\&\quad \le\nu(E\cap A)+\nu(E-A)=\nu(E)\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 记号 $f\,d\mu\le\nu$ 表示对每个可测集 $D$ 都有 $\int_D f\,d\mu\le\nu(D)$。验证 $h=\max(f,g)\in\mathcal{F}$ 时，正是对 $D\cap A$ 和 $D\setminus A$ 分别运用这一逐集不等式。若只要求整体积分 $\int_X f,\int_X g\le\nu(X)$ 是不够的——例如两个不交半区间的指示函数各自积分都是 $1/2$，但它们的最大值积分却为 $1$。
 
 **Step 2**
@@ -57,7 +57,7 @@ let $a=\sup\{\int fd\mu:f\in\mathcal{F}\}$ ,choose $\{f_{n}\}$ so that $\int f_{
 
 $f=\mathop{\sup}\limits_{n}f_{n}$ ,then $g_{n}\in\mathcal{F}$ , $g_{n}\mathop{\nearrow}\limits^{\mathrm{point}}f$ , $\int fd\mu\mathop{=}\limits^{\mathrm{MCT}}\lim\int g_{n}d\mu=\lim\int f_{n}d\mu=a$ , $f\in\mathcal{F}$
 
-> [!note] Remark
+> [!note]- Remark
 > 取前 $n$ 项的逐点最大值 $g_n$，目的是把任意逼近列改造成单调递增列。由于 $\int f_n\,d\mu\le\int g_n\,d\mu\le a$，立即有 $\int g_n\,d\mu\to a$。同时还需核验极限函数 $f$ 仍在候选族内：对任意可测集 $D$ 应用[[26 单调收敛定理|单调收敛定理]]，
 >
 > $$
@@ -82,7 +82,7 @@ $$
 
 矛盾
 
-> [!note] Remark
+> [!note]- Remark
 > 由于 $f\in\mathcal{F}$，剩余测度 $\lambda=\nu-f\mu$ 是非负有限测度。由[[13 非奇异测度的正集比较引理|非奇异测度的正集比较引理]]，若 $\lambda$ 不与 $\mu$ 奇异，就存在 $\varepsilon>0$ 和可测集 $E_\varepsilon$ 满足 $\mu(E_\varepsilon)>0$，且对任意可测集 $D$ 都有 $\varepsilon\mu(D\cap E_\varepsilon)\le\lambda(D)$。前一条保证了总积分严格增加，后一条保证了叠加 $\varepsilon\chi_{E_\varepsilon}$ 后仍留在 $\mathcal{F}$ 中，从而导出矛盾。
 
 **Step 4**
@@ -93,14 +93,14 @@ then $d\nu_{j}=d\lambda_{j}+f_{j}d\mu_{j}$ , $\lambda_{j}\perp\mu_{j}$ ,since $\
 
 assume $f_{j}|_{A_{j}^{C}}=0$ ,let $\lambda=\sum\limits_{1}^{\infty}\lambda_{j}$ , $f=\sum\limits_{1}^{\infty} f_{j}$ ,then $d\nu=d\lambda+fd\mu$ , $\lambda\perp\mu$
 
-> [!note] Remark
+> [!note]- Remark
 > 当 $\nu,\mu$ 均为 $\sigma$-有限正测度时，将各自的有限测度可数覆盖两两相交再不交化，即得共同的可数分割 $X=\bigsqcup_j A_j$，使得每块上 $\mu(A_j),\nu(A_j)<\infty$。逐块应用有限情形，并将各块所得的 $f_j,\lambda_j$ 在 $A_j^c$ 上延拓为零后求和即可。由于各奇异部分所集中的 $\mu$-零集的可数并仍是 $\mu$-零集，故 $\sum_j\lambda_j\perp\mu$。
 
 **Step 5**
 
 Case3: $\nu=\nu^{+}-\nu^{-}$ ,apply the theorem on $\nu^{+}$ and $\nu^{-}$ ...
 
-> [!note] Remark
+> [!note]- Remark
 > 对一般 $\sigma$-有限符号测度 $\nu$，先作[[07 Jordan 分解定理|Jordan 分解]] $\nu=\nu^+-\nu^-$，对 $\nu^+,\nu^-$ 分别应用 $\sigma$-有限正测度情形后再相减。因为 $\nu^+,\nu^-$ 集中在不交的正负集上，可将各自密度在另一块上置零；又因符号测度至多取一种无穷值，$\nu^+$ 与 $\nu^-$ 至少有一方总测度有限，故相减不会出现 $\infty-\infty$。
 
 ## 唯一性的补证

@@ -30,7 +30,7 @@ $$
 \left.\left|||x_{n}||-||x||\right.\right|\le||x_{n}-x||<\varepsilon\Rightarrow||x_{n}||\to||x||
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 原式外层的绝对值是对两个实数范数之差取绝对值。由三角不等式可得 $\|x\|-\|y\|\le\|x-y\|$，交换 $x,y$ 即得反三角不等式；这实际上比连续性更强，表明范数是常数为 $1$ 的 Lipschitz 函数。
 
 ## 反向能否成立

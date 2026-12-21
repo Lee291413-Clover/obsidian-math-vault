@@ -15,7 +15,7 @@ Hewitt-Savage 0-1 law: given $(X,\mathcal{A},P)$ , $I$ is countable, $A\subset X
 
 $P^{I}(A)=0$ or $1$
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿中的 countable 在这里应当取**可数无限**。若只有两枚独立公平硬币，“恰有一次正面”对称，概率却为 $1/2$。
 
 ## 直观理解

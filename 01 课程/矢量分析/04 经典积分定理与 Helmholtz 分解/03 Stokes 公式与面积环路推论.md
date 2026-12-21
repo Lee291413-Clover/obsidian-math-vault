@@ -43,7 +43,7 @@ $$
 \int_{S} d\vec{S}=\frac{1}{2}\oint_{L}\vec{r}\times d\vec{l}, \qquad \vec{r}=x^{i}\vec{e_{i}}.
 $$
 
-> [!note] Remark（原稿记号说明）
+> [!note]- Remark（原稿记号说明）
 > - 原稿段 97 行列式首行中外积记为 $dy\Lambda dz$、$dz\Lambda dx$、$dx\Lambda dy$，此处统一写作标准外积楔号 $\wedge$；并且左侧 $\nabla\times f$ 补齐矢量箭头写作 $\nabla\times\vec{f}$，右端闭曲线积分明确写为 $\oint_{\partial\Sigma}$。
 > - 右手螺旋定向法则：右手四指沿边界曲线 $L$ 的正向弯曲时，大拇指所指方向即为曲面 $S$ 的正法向 $\vec{n}$。
 
@@ -69,7 +69,7 @@ $$
 
 由 $\vec{c}$ 的任意性即得 $\int_S d\vec{S}\times\nabla\varphi = \oint_L \varphi\,d\vec{l}$。
 
-> [!note] Remark（Step 1 中的旋度与混合积细节）
+> [!note]- Remark（Step 1 中的旋度与混合积细节）
 > 因为 $\vec{c}$ 为常矢量，$\nabla\times\vec{c}=\vec{0}$，故由旋度乘积法则得 $\nabla\times(\varphi\vec{c})=\nabla\varphi\times\vec{c}$。再由混合积循环不变性：
 > $$
 > (\nabla\times\vec{A})\cdot d\vec{S} = (\nabla\varphi\times\vec{c})\cdot d\vec{S} = (d\vec{S}\times\nabla\varphi)\cdot\vec{c} = \vec{c}\cdot(d\vec{S}\times\nabla\varphi).
@@ -87,7 +87,7 @@ $$
 \nabla\times(\vec{r}\times\vec{c})=(\vec{c}\cdot\nabla)\vec{r}-(\nabla\cdot\vec{r})\vec{c}=-2\vec{c}.
 $$
 
-> [!note] Remark（验证 $(\vec{c}\cdot\nabla)\vec{r}=\vec{c}$ 与 $\nabla\cdot\vec{r}=3$）
+> [!note]- Remark（验证 $(\vec{c}\cdot\nabla)\vec{r}=\vec{c}$ 与 $\nabla\cdot\vec{r}=3$）
 > 在直角坐标下，第 $i$ 分量满足
 > $$
 > \bigl[(\vec{c}\cdot\nabla)\vec{r}\bigr]_i = c_j\frac{\partial x_i}{\partial x_j} = c_j\delta_{ij} = c_i,
@@ -104,7 +104,7 @@ $$
 =-\oint_{L}(\vec{r}\times d\vec{l})\cdot\vec{c}.
 $$
 
-> [!note] Remark（混合积负号检查）
+> [!note]- Remark（混合积负号检查）
 > $(\vec{r}\times\vec{c})\cdot d\vec{l} = \vec{c}\cdot(d\vec{l}\times\vec{r}) = -\vec{c}\cdot(\vec{r}\times d\vec{l})$。两边同除以 $-2$，再利用常矢量 $\vec{c}$ 的任意性，立得 $\int_S d\vec{S}=\frac{1}{2}\oint_L \vec{r}\times d\vec{l}$。
 
 ## 补证 · Stokes 公式本体（参数化拉回至平面 Green 公式）

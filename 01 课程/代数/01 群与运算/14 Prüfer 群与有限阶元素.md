@@ -31,14 +31,14 @@ $$
 
 $\overline{0}=\overline{0/p^{0}}\in Z(p^{\infty})$ , $\{\overline{1/p^{k}}\}_{1}^{\infty}\subset Z(p^{\infty})$
 
-> [!note] Remark
+> [!note]- Remark
 > $\overline{1/p},\overline{1/p^2},\ldots$ 两两不同：这些代表元都落在开区间 $(0,1)$ 内，任意两者之差不可能是非零整数，因此 $Z(p^\infty)$ 是无限集。
 
 **Step 2**
 
 $\overline{a/p^{i}}+\overline{b/p^{j}}=\overline{(ap^{j-i}+b)/p^{j}}\in Z(p^{\infty})$ if $i\le j$
 
-> [!note] Remark
+> [!note]- Remark
 > 当 $i\le j$ 时有 $p^i\mid p^j$，不必将两分母相乘，直接通分到较大的分母 $p^j$ 即可——更细的那一层已经同时包含这两个元素。
 
 **Step 3**
@@ -47,7 +47,7 @@ $\overline{a/p^{i}}-\overline{a/p^{i}}=0\Rightarrow\overline{-a/p^{i}}\in Z(p^{\
 
 thus $Z(p^{\infty})\subset\mathbb{Q}/\mathbb{Z}$ is an infinite group
 
-> [!note] Remark
+> [!note]- Remark
 > 结合律与交换律直接由母群 $\mathbb Q/\mathbb Z$ 承袭；取负号只改变分子而不影响分母，因此逆元同样留在 $Z(p^\infty)$ 内。
 
 ## 无限群也可以没有无限阶元素

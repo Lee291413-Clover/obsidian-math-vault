@@ -32,7 +32,7 @@ $$
 \begin{aligned}&g(z):=\frac{1}{2\pi i}\oint_{|\zeta|=P}\frac{f(\zeta)}{\zeta-z}d\zeta\\&\quad =\frac{1}{2\pi i}\sum_{0}^{\infty}(\oint_{|\zeta|=\rho}\frac{f(\zeta)}{\zeta^{n+1}}d\zeta)z^{n}:=\sum_{0}^{\infty} a_{n}z^{n}\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 在 $|\zeta|=P$ 上将 Cauchy 核展开为 $\frac{1}{\zeta-z}=\sum_{n\ge0}z^n/\zeta^{n+1}$，由一致收敛性逐项积分，首先得到沿外圈 $|\zeta|=P$ 的系数积分。原稿中将其半径换为 $\rho$ 是合法的，因为被积函数 $f(\zeta)/\zeta^{n+1}$ 在两圆周所夹的闭环带上全纯，由 Cauchy 积分定理两圈积分值相等。
 
 **Step 2**
@@ -45,7 +45,7 @@ $$
 \begin{aligned}&h(1/z):=-\frac{1}{2\pi i}\oint_{|\zeta|=\rho}\frac{f(\zeta)}{\zeta-z}d\zeta\\&\quad =\frac{1}{2\pi i}\sum_{1}^{\infty}(\oint_{|\zeta|=\rho} f(\zeta)\zeta^{n-1}d\zeta)z^{-n}:=\sum_{1}^{\infty} b_{n}z^{-n}\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 将内圈积分前的负号并入分母，化为 $1/(z-\zeta)$ 后再按 $\zeta/z$ 展开。所得级数从 $z^{-1}$ 项起，不含常数项，因此 $h(0)=0$ 自动满足。
 
 **Step 3**

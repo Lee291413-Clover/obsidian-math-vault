@@ -27,7 +27,7 @@ LCH: $\forall$ compact $K\subseteq X$ , $A\cap K\in\tau_{K}^{C}\iff A\in\tau_{X}
 
 if $A\in\tau_{X}^{C}$ ,then the proof is trivial
 
-> [!note] Remark
+> [!note]- Remark
 > 这里 $\tau_X^C$ 表示所有闭集组成的族，即 $\{X\setminus O:O\in\tau_X\}$。正向由子空间拓扑的定义立刻得到。
 
 **Step 2**
@@ -38,7 +38,7 @@ $$
 A\cap K\in\tau_{K}^{C}=\tau_{X}^{C}\cap K\Rightarrow A\cap K\in\tau_{X}^{C}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里取 $K=K_x$。因为 $K_x$ 紧且 $X$ 为 Hausdorff 空间，故 $K_x$ 在 $X$ 中闭；而相对闭集 $A\cap K_x$ 可写作 $F\cap K_x$（$F$ 在 $X$ 中闭），作为两个闭集之交，$A\cap K_x$ 在 $X$ 中也闭。
 
 **Step 3**
@@ -53,7 +53,7 @@ $$
 
 $K_{x}\cap A\in\tau_{X}^{C}\Rightarrow K_{x}\cap A=\overline{K_{x}\cap A}$ ,thus $x\in K_{x}\cap A\Rightarrow x\in A\Rightarrow A=\overline{A}$
 
-> [!note] Remark
+> [!note]- Remark
 > 仅要求 $x\in K_x$ 是不够的（例如取 $K_x=\{x\}$ 时，可能出现 $A\cap K_x=\varnothing$）；正因为 $K_x$ 包含 $x$ 的开邻域 $U$，才能把任意邻域 $V$ 缩小为 $V\cap U$ 而不失其邻域性质。
 
 ## 回看证明

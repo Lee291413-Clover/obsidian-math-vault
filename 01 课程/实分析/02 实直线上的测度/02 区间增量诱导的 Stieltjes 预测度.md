@@ -31,7 +31,7 @@ Prove subadditivitys: $\sqcup_{1}^{\infty}I_{j}\in\mathcal{A}$ , $\mu_{0}(\sqcup
 
 因为 $\sqcup_{1}^{\infty}I_{j}=\sqcup_{1}^{n}(a_{j},b_{j}]$ 不妨设 $\sqcup_{1}^{\infty}I_{j}=(a,b]=I$ , $I_{j}:=(a_{j},b_{j}]$
 
-> [!note] Remark
+> [!note]- Remark
 > 一般情形下，先将总并拆成有限个互不相交的区间，再把每个 $I_j$ 分别与这些区间取交，逐段证完后相加即可。有限可加性直接来自逐点相消 $F(b)-F(a)=[F(b)-F(c)]+[F(c)-F(a)]$。
 
 **Step 2**
@@ -58,7 +58,7 @@ $$
 \forall j=1...N-1,b_{j}+\delta_{j}\in(a_{j+1},b_{j+1}+\delta_{j+1})
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 具体筛选方法：先从有限子覆盖中挑出包含 $a+\delta$ 且右端点最远的一段；若其右端点尚未超过 $b$，则再挑出覆盖该右端点且右端点最远的下一段。如此右端点严格递增，有限步内必越过 $b$，这便保证了第 294 段中相邻区间首尾相接。
 
 **Step 4**
@@ -95,7 +95,7 @@ $$
 \sum\limits_{1}^{\infty}\mu_{0}(I_{j})\le\mu_{0}(I)\le\sum\limits_{1}^{\infty}\mu_{0}(I_{j})
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 第 298 段利用了相接关系 $a_{j+1}<b_j+\delta_j$ 及 $F$ 的单调性。注意重新编号后，每项对应的放宽误差仍应按原下标对应的 $\varepsilon 2^{-k_j}$ 计入，其总和依然不超过 $\varepsilon$。
 
 **Step 5**
@@ -112,7 +112,7 @@ $$
 
 接下来按照相同的流程证明即可
 
-> [!note] Remark
+> [!note]- Remark
 > 第 304 段补入的左端邻域应为 $[-\infty,-M)$（原稿笔误作 $[-\infty,M)$），才能保证其余开区间覆盖 $[-M,b]$。此外，这一步还隐含了 $\widetilde F(-\infty)>-\infty$ 的假设，否则无法把丢掉的左端增量控制在 $\varepsilon$ 以内。
 
 ## 原证中还要补的一种情形

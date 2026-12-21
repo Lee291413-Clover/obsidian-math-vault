@@ -19,7 +19,7 @@ $$
 
 let $G(x)=F(x+)-F(-\infty)$ ,then $G\in \mathrm{NBV}$ and ${F'}={G'}$ a.e. if $F\in BV$
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿首句漏写了虚数单位 $i$，复值函数的分解应写作 $F=\Re F+i\Im F$，再对实部与虚部分别应用[[17 有界变差函数的 Jordan 分解|有界变差函数的 Jordan 分解]]。
 
 ## 为什么需要两个归一化条件

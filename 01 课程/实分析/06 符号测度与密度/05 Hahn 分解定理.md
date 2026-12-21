@@ -33,7 +33,7 @@ $P$ is positive, $N$ is negative. $\nu(P\Delta{P'})=\nu(N\Delta{N'})=0$
 
 thus $\exists\nu(P_{j})\to m$ , $\{P_{j}\}$ are positive,let $P=\bigcup\limits_{1}^{\infty} P_{j}\Rightarrow$ $P$ is positive and $\nu(P)=m$
 
-> [!note] Remark
+> [!note]- Remark
 > 由[[04 符号测度正集的封闭性|符号测度正集的封闭性]]，$P$ 仍是正集。虽然符号测度一般不具单调性，但 $P\setminus P_j$ 是正集 $P$ 的可测子集，故 $\nu(P\setminus P_j)\ge 0$，从而 $\nu(P)\ge\nu(P_j)$，取极限即得 $\nu(P)=m$。又因已假设 $\nu$ 不取 $+\infty$，故必有 $m<\infty$。
 
 **Step 2**
@@ -46,7 +46,7 @@ thus $\exists\nu(P_{j})\to m$ , $\{P_{j}\}$ are positive,let $P=\bigcup\limits_{
 
 $\nu(C)<0\Rightarrow B=A-C$
 
-> [!note] Remark
+> [!note]- Remark
 > 若 $A\subseteq N$ 且 $\nu(A)>0$，则 $A$ 不可能是正集，否则 $P\sqcup A$ 将是测度严格大于 $m$ 的正集，与上确界矛盾。按正集定义的否定，必存在可测子集 $C\subseteq A$ 满足 $\nu(C)<0$，将其删去即得 $\nu(A\setminus C)=\nu(A)-\nu(C)>\nu(A)$。
 
 **Step 3**
@@ -55,7 +55,7 @@ Thus if $N$ is not negative,we can choose $\{A_{j}\}$ , $A_{j}\subset N$ and正�
 
 $\exists B\subset A_{j-1}$ so that $\nu(B)>\nu(A_{j-1})+n_{j}^{-1}$ ,让 $n_{j}$ 缩小直到当 $n_{j}=n$ 时 $\exists B$ 满足条件, $n_{j}=n-1$ 时不 $\exists B$ 满足条件,然后 $n_{j}$ 取 $n$ ,再取一个 $B$ 作为 $A_{j}$
 
-> [!note] Remark
+> [!note]- Remark
 > 从满足 $\nu(A_0)>0$ 的子集 $A_0\subseteq N$ 出发。在第 $j$ 步，原稿的选取规则可以精炼地写作
 >
 > $$
@@ -74,7 +74,7 @@ $$
 
 $j\to\infty$ 时 $n_{j}\to\infty$
 
-> [!note] Remark
+> [!note]- Remark
 > 由于 $A_j\downarrow A$ 且 $\nu$ 不取 $+\infty$（同时 $\nu(A_0)>0$，故 $\nu(A_0)$ 有限），由[[02 符号测度的上下连续性|符号测度的上下连续性]]可得 $\nu(A_j)\to\nu(A)$。从 $A_0$ 起逐项累加，有
 >
 > $$
@@ -87,7 +87,7 @@ $j\to\infty$ 时 $n_{j}\to\infty$
 
 again $\exists B\subset A$ , $\nu(B)>\nu(A)+n^{-1}$ ,这时 $n$ 是一个固定的数,当 $j$ 充分大时 $n<n_{j}\to\infty$ ,然而这与我们的构造过程相矛盾,所以 $N$ is negative
 
-> [!note] Remark
+> [!note]- Remark
 > 此处不必拿 $B\subset A$ 去和 $\nu(A_{j-1})$ 做近似比较，更直接的做法是令 $C=A\setminus B$，则 $\nu(C)=\nu(A)-\nu(B)<-1/n$。由于 $C\subset A\subset A_{j-1}$ 对每个 $j$ 成立，集合 $A_{j-1}\setminus C$ 在第 $j$ 步就能带来超过 $1/n$ 的测度提升；由 $n_j$ 的最小性立得 $n_j\le n$，与 $n_j\to\infty$ 矛盾。
 
 ## 唯一性的补证

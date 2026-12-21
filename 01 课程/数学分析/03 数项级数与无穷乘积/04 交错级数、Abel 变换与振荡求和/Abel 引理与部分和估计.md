@@ -38,7 +38,7 @@ $$
 \begin{aligned}&\left|\sum\limits_{k=1}^{p} a_{k}b_{k}\right|\le|a_{p}B_{p}|+\sum\limits_{k=1}^{p-1}|a_{k+1}-a_{k}|\cdot|B_{k}|\\&\quad \le M(|a_{1}|+2|a_{p}|)\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 中间省去的等式是 $\sum_{k=1}^{p-1}|a_{k+1}-a_k|=|a_p-a_1|$。因此原式先被 $M(|a_p|+|a_p-a_1|)$ 控制，最后才放大为原稿的上界。
 
 ## 可以保留的更精确估计

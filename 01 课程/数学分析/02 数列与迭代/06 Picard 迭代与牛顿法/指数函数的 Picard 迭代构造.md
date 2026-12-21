@@ -37,7 +37,7 @@ $$
 y_{1}(t)=A(0)...y_{n+1}(t)=A(y_{n}(t))
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > $y_0$ 在这里记初值。为与初始试探函数区分，可将迭代记为 $u_0\equiv0,\ u_{n+1}=Au_n$。应用[[Picard 迭代与初值问题|Picard 迭代与初值问题]]时先固定 $|x-x_0|\le h<1$，取得统一的压缩系数 $h$。
 
 **Step 2**
@@ -46,14 +46,14 @@ $$
 \begin{aligned}&y_{1}(x)\equiv y_{0}\\&y_{2}(x)=y_{0}[1+(x-x_{0})]\\&y_{3}(x)=y_{0}\left[1+(x-x_{0})+\frac{1}{2}(x-x_{0})^{2}\right]\\&y_{n+1}(x)=y_{0}\left[1+(x-x_{0})+\frac{1}{2!}(x-x_{0})^{2}+\ldots+\frac{1}{n!}(x-x_{0})^{n}\right]\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 每一步都反复用到 $\int_{x_0}^x\frac{(t-x_0)^k}{k!}\,dt=\frac{(x-x_0)^{k+1}}{(k+1)!}$，而算子前方的 $y_0$ 负责把常数项补回。
 
 **Step 3**
 
 $\text{所以}y=e^{x-x_{0}}$
 
-> [!note] Remark
+> [!note]- Remark
 > 末行对应 $y_0=1$。一般初值要保留因子 $y_0$，即 $y(x)=y_0e^{x-x_0}$，在 $x=x_0$ 代回即可核对。
 
 ## 为什么还能得到整条实轴上的解

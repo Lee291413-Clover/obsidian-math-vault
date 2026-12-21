@@ -21,14 +21,14 @@ tags:
 
 $\forall x\in X$ ,choose an open neighborhood $U_{x}$ such that $\overline{U_{x}}$ is compact
 
-> [!note] Remark
+> [!note]- Remark
 > 由[[09 局部紧 Hausdorff 空间的紧邻域收缩|局部紧 Hausdorff 空间的紧邻域收缩]]可直接取到这样的 $U_x$；也可先取 $x$ 的一个紧邻域 $N_x$ 并令 $U_x=N_x^\circ$，由于 $N_x$ 在 Hausdorff 空间中闭，$\overline{U_x}\subseteq N_x$ 必为紧集。
 
 **Step 2**
 
 $\{U_{x}\}_{x\in X}$ covers $X$ $\mathop{\Rightarrow}\limits^{Lindelof}$ $\exists\bigcup\limits_{1}^{\infty} U_{n}=X$ ,let $K_{n}=\overline{U_{n}}$ ,thus $X=\bigcup\limits_{1}^{\infty} K_{n}$
 
-> [!note] Remark
+> [!note]- Remark
 > $U_{x_n}\subseteq\overline{U_{x_n}}\subseteq X$，取闭包只会扩大覆盖，因而得到可数个紧集的覆盖。
 
 ## 回看证明

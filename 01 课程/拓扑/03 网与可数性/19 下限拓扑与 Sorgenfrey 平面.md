@@ -50,6 +50,8 @@ $$
 \bigl([x,x+1)\times[-x,-x+1)\bigr)\cap D = \{(x,-x)\} \qquad (\forall\,x\in\mathbb R).
 $$
 
+![[拓扑03-19 半开矩形与反对角线.svg]]
+
 因此 $D$ 是不可数的离散闭子空间，不满足 Lindelöf 性；由[[17 Lindelöf 空间的闭子空间|Lindelöf 空间的闭子空间]]可知 $S^2$ 也不是 Lindelöf 空间。
 
 ## 回看证明

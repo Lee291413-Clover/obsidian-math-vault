@@ -43,7 +43,7 @@ $$
 
 与 $\sum\limits_{1}^{\infty}\frac{1}{n^{p}}$ 作比较, $\frac{x_{n}}{x_{n+1}}=1+\frac{r}{n}+o(\frac{1}{n})\iff x_{n}=\frac{1}{n^{r+o(1)}}$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里的展开能推出 $x_n=n^{-r+o(1)}$，因为 $\ln(x_n/x_{n+1})=r/n+o(1/n)$，求和后误差是 $o(\ln n)$。反向一般不成立。例如 $x_n=n^{-r}(2+(-1)^n)$ 有这个量级，相邻比却没有极限。
 
 **Step 2**
@@ -52,7 +52,7 @@ $$
 (\frac{n+1}{n})^{p}=1+\frac{p}{n}+o(\frac{1}{n})
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 取 $b_n=n^{-p}$，上式就是 $b_n/b_{n+1}$ 的展开。下面把 $x_n$ 记为 $a_n$。
 
 ## 补全比较

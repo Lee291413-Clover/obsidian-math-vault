@@ -25,7 +25,7 @@ aliases:
 
 Dini定理(Ascoli特例): $f_{n}$ 和 $f$ 连续, $f_{n}\to f$ , $\{f_{n}(x_{0})\}$ 关于 $n$ 单调, $\Rightarrow f_{n}\rightrightarrows f$
 
-> [!note] Remark
+> [!note]- Remark
 > 定理隐含定义域 $K$ 为紧空间，$f_n,f$ 为实值连续函数，且单调性对每个固定的 $x_0\in K$ 成立。若按原稿提示直接套用紧 Hausdorff 版本的 Ascoli 定理，需设 $K$ 紧 Hausdorff；不过文末给出的有限覆盖证明对任意紧空间均适用。
 
 ## 直观理解
@@ -74,7 +74,7 @@ $$
 \|f_n - f\|_\infty = \|g_n\|_\infty \xrightarrow{n\to\infty} 0 \iff f_n \rightrightarrows f.
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 一般情况下，只抽出一条收敛子列并不能推出整列收敛。这里有两条等价的收尾途径：一是像上面那样对任意子列套用相对紧性；二是直接利用单调性——对 $n\ge n_k$ 恒有 $0\le g_n\le g_{n_k}$，因此只要找到一条一致趋于 $0$ 的子列 $\{g_{n_k}\}$，整列的上确界范数就必然随之趋于 $0$。
 
 ## 回看证明

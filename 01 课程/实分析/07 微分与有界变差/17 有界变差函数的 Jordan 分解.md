@@ -21,7 +21,7 @@ Theorem:
 
 5\. $F\in BV$ iff $F$ =两个单增有界函数之差(Jordan decomposition)
 
-> [!note] Remark
+> [!note]- Remark
 > 第 5 条的两个有界不减函数针对实值 $F$。复值函数分别处理实、虚部。
 
 ## 直观理解
@@ -38,7 +38,7 @@ Theorem:
 
 1.is obvious.(234:let $F=\frac{1}{2}(T_{F}+F)-\frac{1}{2}(T_{F}-F)$ use单调有界定理...
 
-> [!note] Remark
+> [!note]- Remark
 > 第 1 条用 $|\Delta\Re F|,|\Delta\Im F|\le|\Delta F|\le|\Delta\Re F|+|\Delta\Im F|$，再对所有分割取上确界。
 
 ## 原稿省略部分的补证

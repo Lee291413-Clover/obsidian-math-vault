@@ -27,14 +27,14 @@ let $f\in Y^{X}$ be a limit point of $C(X,Y)$ , $\forall n$ consider $B_{C}(f,1/
 
 $B_{C}(f,1/n)\cap C(X,Y)\ne\varnothing\Rightarrow$ choose $f_{n}\in B_{C}(f,1/n)\cap C(X,Y)$
 
-> [!note] Remark
+> [!note]- Remark
 > 注意这里是先固定紧集 $C$ 再选取 $f_n$。原稿中的 limit point 可理解为闭包点 $f\in\overline{C(X,Y)}$，论证中只用到「每个邻域都与 $C(X,Y)$ 相交」。
 
 **Step 2**
 
 thus $f_{n}|_{C}\rightrightarrows f|_{C}$ , $\Rightarrow f|_{C}$ 连续 $\Rightarrow f$ 连续
 
-> [!note] Remark
+> [!note]- Remark
 > 由[[连续函数列一致极限的连续性|连续函数列一致极限的连续性]]可知 $f|_C$ 连续；对每个紧集 $C$ 重复上述论证，再由[[38 紧致生成空间上连续性的紧集检验|紧致生成空间上连续性的紧集检验]]即得 $f$ 在全空间上连续。
 
 ## 回看证明

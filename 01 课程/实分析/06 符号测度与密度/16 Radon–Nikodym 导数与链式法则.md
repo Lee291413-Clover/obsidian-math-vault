@@ -29,7 +29,7 @@ tags:
 
 $g=\chi_{E}\to$ simple functions $\mathop{\to}\limits^{\mathrm{MCT}}$ $f$
 
-> [!note] Remark
+> [!note]- Remark
 > 先假设 $\nu$ 为非负测度。当 $g=\mathbf{1}_E$ 时，第一式即[[15 Radon–Nikodym 导数|Radon–Nikodym 导数]]的定义；由线性性推广到非负简单函数，再由单调收敛定理推广到一般非负可测函数，最后拆分为正负部与实虚部即得一般情形。对符号测度则用 Jordan 分解：若 $p=d\nu/d\mu$，则 $d|\nu|=|p|\,d\mu$，从而 $\int|gp|\,d\mu=\int|g|\,d|\nu|<\infty$。
 
 ## 链式法则的补证

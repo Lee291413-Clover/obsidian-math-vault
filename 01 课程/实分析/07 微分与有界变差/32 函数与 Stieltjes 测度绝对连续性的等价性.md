@@ -25,7 +25,7 @@ tags:
 
 if $\mu_{F}\ll m$ ,then it is obvious.
 
-> [!note] Remark
+> [!note]- Remark
 > 若 $\mu_F\ll m$，则全变差测度也满足 $|\mu_F|\ll m$。由[[11 测度的绝对连续与小集控制|测度的绝对连续与小集控制]]，对任意 $\varepsilon>0$ 存在 $\delta>0$，只要不交半开区间之并 $A=\bigsqcup_{j=1}^N(a_j,b_j]$ 的长度 $m(A)<\delta$，就有 $\sum_{j=1}^N|F(b_j)-F(a_j)|=\sum_{j=1}^N|\mu_F((a_j,b_j])|\le|\mu_F|(A)<\varepsilon$。
 
 **Step 2**
@@ -36,7 +36,7 @@ if $\sum\limits_{1}^{N}(b_{j}-a_{j})<\delta\Rightarrow\sum\limits_{1}^{N}|F(b_{j
 
 $m(U_{1})<\delta$ (thus $\mu(U_{j})<\delta$ for all j)and $\mu_{F}(U_{j})\to\mu_{F}(E)$ , $U_{j}=\sqcup_{k=1}^{n}(a_{j}^{k},b_{j}^{k})$
 
-> [!note] Remark
+> [!note]- Remark
 > 为使开集同时满足 Lebesgue 测度小和逼近 $\mu_F(E)$ 两个要求，可先取开集 $O\supset E$ 使 $m(O)<\delta$，再由有限正测度 $|\mu_F|$ 的外正则性取开集 $V_j\supset E$ 使 $|\mu_F|(V_j\setminus E)<1/j$，然后令
 >
 > $$
@@ -55,7 +55,7 @@ for all $N$ ,let $N\to\infty\Rightarrow|\mu_{F}(U_{j})|<\varepsilon$
 
 and hence $|\mu_{F}(E)|\le\varepsilon\Rightarrow|\mu_{F}(E)|=0\Rightarrow\mu_{F}\ll m$
 
-> [!note] Remark
+> [!note]- Remark
 > 由于 $F$ 绝对连续从而连续，$\mu_F$ 没有单点质量，因此开区间上的测度也满足 $\mu_F((a,b))=F(b)-F(a)$。对有限前 $N$ 项求和得严格小于 $\varepsilon$ 后，令 $N\to\infty$ 应得 $|\mu_F(U_j)|\le\varepsilon$，再令 $j\to\infty$ 得 $|\mu_F(E)|\le\varepsilon$；由 $\varepsilon>0$ 的任意性即推出 $\mu_F(E)=0$。
 
 ## 回看证明

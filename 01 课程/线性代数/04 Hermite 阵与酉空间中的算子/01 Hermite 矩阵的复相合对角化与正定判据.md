@@ -22,7 +22,7 @@ $$
 \begin{pmatrix}A & I\end{pmatrix} \xrightarrow{\text{复相合变换}} \overline{C'}\begin{pmatrix}A & I\end{pmatrix}C \quad \text{（仅对左块行/列成对变换，右块仅同步行变换）} \longrightarrow \begin{pmatrix}\Lambda & L\end{pmatrix} \implies C=\overline{L'}.
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿将初等变换法的增广阵写为 $\overline{C'}\begin{pmatrix}A & I\end{pmatrix}C=\begin{pmatrix}\Lambda & L\end{pmatrix}$ 并推出 $C=\overline{L'}$。按分块乘法严格核算：对左块 $A$ 既左乘 $\overline{C'}$ 又右乘 $C$ 得 $\overline{C'}AC=\Lambda$，而对右侧单位阵 $I$ 仅同步施加相同的行变换（即仅左乘 $\overline{C'}$），从而得到 $L=\overline{C'}I=\overline{C'}$，故 $C=\overline{L'}$。若对 $I$ 同步做列变换，则对应改为上下拼接的增广阵 $\begin{pmatrix}A \\ I\end{pmatrix}$ 右乘 $C$。此外，复数域上做第 $i$ 行乘非零常数 $c$ 时，对应的第 $i$ 列须乘共轭 $\overline{c}$；做第 $i$ 行加 $c$ 倍第 $j$ 行时，第 $i$ 列须加 $\overline{c}$ 倍第 $j$ 列，才能保持变换形式为 $\overline{E'}AE$。
 
 **定理 2**：设 $A$ 为 $n$ 阶 Hermite 矩阵，对任意非零列向量 $\alpha\in\mathbb{C}^{n}$：
@@ -129,7 +129,7 @@ $$
 
 由此进一步作 $\operatorname{diag}(Q, s^{-1/2})$ 的复相合即得 $A \simeq I_n$，故 $A$ 正定。
 
-> [!note] Remark
+> [!note]- Remark
 > 顺序主子式均非负（$\Delta_k \ge 0$）并**不足以**保证半正定！反例：$A = \begin{pmatrix}0 & 0 \\ 0 & -1\end{pmatrix}$ 满足 $\Delta_1 = 0 \ge 0$、$\Delta_2 = 0 \ge 0$，但显然不是半正定的。半正定的行列式判据要求**全部主子式**（而不只是顺序主子式）均非负。
 
 ## 回看证明

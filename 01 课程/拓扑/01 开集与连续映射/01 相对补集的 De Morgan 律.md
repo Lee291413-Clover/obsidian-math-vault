@@ -8,8 +8,6 @@ tags:
 原稿段: 1–2
 ---
 
-Topology
-
 De Morgan: $B\setminus\cup A_{i}=\cap(B\setminus A_{i})$ $B\setminus\cap A_{i}=\cup(B\setminus A_{i})$
 
 ## 证明思路

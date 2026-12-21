@@ -27,7 +27,7 @@ let $\{T_{n}\}$ be Cauchy in $L(X,Y)$ ,then $\forall x\in X$ $\{T_{n}x\}$ is Cau
 
 $m,n>N$ , $||T_{n}x-T_{m}x||\le||T_{n}-T_{m}||\cdot||x||\le\varepsilon||x||$
 
-> [!note] Remark
+> [!note]- Remark
 > 固定 $x$ 后 $\|x\|$ 是一个常数。给定实际希望的误差 $\eta$，可以用 $\varepsilon=\eta/(1+\|x\|)$ 选取下标。
 
 **Step 2**
@@ -36,7 +36,7 @@ define $T:X\to Y$ by $\lim T_{n}x=Tx\in Y$ ,since $Y$ is complete, verify $T=\li
 
 bounded, because a norm is continuous.
 
-> [!note] Remark
+> [!note]- Remark
 > 线性来自取极限，
 >
 > $$
@@ -51,7 +51,7 @@ $$
 ||T_{n}x-Tx||\mathop{=}\limits^{\text{范数连续}}\mathop{\lim}\limits_{m\to\infty}||T_{n}x-T_{m}x||\le\varepsilon||x||
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 对固定的 $n>N$ 与 $x\in X$，利用[[03 范数的 Lipschitz 连续性|范数的 Lipschitz 连续性]]令 $m\to\infty$ 即可得到该式。再取定某个 $n_0>N$，由三角不等式有 $\|Tx\|\le\|T_{n_0}x\|+\|Tx-T_{n_0}x\|\le(\|T_{n_0}\|+\varepsilon)\|x\|$，故 $T\in L(X,Y)$。
 
 **Step 4**

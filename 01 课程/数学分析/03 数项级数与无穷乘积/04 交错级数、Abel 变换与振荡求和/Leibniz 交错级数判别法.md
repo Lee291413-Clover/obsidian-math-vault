@@ -40,7 +40,7 @@ $$
 \sum\limits_{1}^{2m}(-1)^{n+1}u_{n}=\sum\limits_{1}^{m}(u_{2n-1}-u_{2n})\uparrow
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 记 $S_N=\sum_{n=1}^N(-1)^{n+1}u_n$。$S_{2m+2}-S_{2m}=u_{2m+1}-u_{2m+2}\ge0$。
 
 **Step 2**
@@ -51,7 +51,7 @@ $$
 
 $\Rightarrow\sum\limits u_{n}\in(0,u_{1})$
 
-> [!note] Remark
+> [!note]- Remark
 > 本行几个和式应保留交错符号。准确地说 $0\le S_{2m}\le S_{2m+1}\le u_1$，$S_{2m+1}-S_{2m}=u_{2m+1}\to0$。若相邻项允许相等，极限也可能为零，如 $u_{2k-1}=u_{2k}=1/k$。
 
 ## 从证明中得到的余项界

@@ -39,7 +39,7 @@ $$
 \begin{aligned}&\frac{1}{m(E_{r})}\int_{E_{r}}|f(y)-f(x)|dy\\&\quad \le\frac{1}{\alpha m(B(r,x))}\int_{B(r,x)}|f(y)-f(x)|dy\to0\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 因 $x\in L_f$，右端为趋于 $0$ 的球平均乘以与 $r$ 无关的常数 $1/\alpha$，故极限为 $0$。再由积分三角不等式，
 >
 > $$

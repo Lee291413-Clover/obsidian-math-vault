@@ -47,7 +47,7 @@ a) $\mu^{*}(E)=\inf\sum\limits_{1}^{\infty}\mu_{0}(A_{i})$ ,so $\exists\{A_{i}\}
 
 thus $\mu^{*}(\bigcup_{1}^{\infty} A_{i})\le\sum\limits_{1}^{\infty}\mu_{0}(A_{i})\le\mu^{*}(E)+\varepsilon$ , $\bigcup_{1}^{\infty} A_{i}:=A\in\mathcal{A}_{\sigma}$
 
-> [!note] Remark
+> [!note]- Remark
 > 由 $E\subseteq A$ 可得反向估计 $\mu^*(E)\le\mu^*(A)$，两相结合即知第 207 段中的两个下确界相等。
 
 **Step 2**
@@ -56,7 +56,7 @@ let $\mu^{*}(B_{n})\le\mu^{*}(E)+\frac{1}{n}$ , $\bigcap_{1}^{\infty} B_{n}:=B\i
 
 $\mu^{*}(E)\le\mu^{*}(B)\le\mu^{*}(B_{n})\le\mu^{*}(E)+\frac{1}{n}$ ,let $n\to\infty$ , $\mu^{*}(E)=\mu^{*}(B)$
 
-> [!note] Remark
+> [!note]- Remark
 > 若 $\mu^*(E)=\infty$，直接取 $A=B=X$ 即可。
 
 ## 回看证明

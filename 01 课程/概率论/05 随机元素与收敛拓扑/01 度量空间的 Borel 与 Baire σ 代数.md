@@ -29,7 +29,7 @@ $$
 \Rightarrow f_{u}(x)=\left\{\begin{aligned}&0,x\in F\\&(0,+\infty),x\in U\end{aligned}\right.
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 当 $F\ne\varnothing$ 时，由三角不等式有 $|d(x,F)-d(y,F)|\le d(x,y)$，故 $f_U$ 甚至 $1$-Lipschitz 连续；若 $x\in U$，则存在 $r>0$ 使开球 $B(x,r)\subseteq U$，从而 $d(x,F)\ge r>0$。至于 $U=S$（即 $F=\varnothing$）的平凡情形，直接取常函数 $f_S\equiv 1$ 即可。
 
 **Step 2**
@@ -40,7 +40,7 @@ $$
 
 and $\mathcal{B}a(S)\subseteq\mathcal{B}(S)$ is trivial
 
-> [!note] Remark
+> [!note]- Remark
 > 每个连续实函数天然都是 Borel 可测的，因此反向包含 $\mathcal B a(S)\subseteq\mathcal B(S)$ 始终成立。整段证明不依赖可分性，仅用到[[31 距离函数与度量拓扑|距离函数与度量拓扑]]的基本性质。
 
 ## 与 Baire 空间的区别

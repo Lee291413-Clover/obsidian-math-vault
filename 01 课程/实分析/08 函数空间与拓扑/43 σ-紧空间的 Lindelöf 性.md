@@ -22,7 +22,7 @@ Lindelöf 性指每个开覆盖都有可数子覆盖。若 $X=\bigcup_{n\ge1}K_n
 
 This is trivial.
 
-> [!note] Remark
+> [!note]- Remark
 > 设 $\mathcal U$ 为开覆盖。对每个 $n$ 取有限 $\mathcal U_n\subseteq\mathcal U$，使 $K_n\subseteq\bigcup\mathcal U_n$。则 $\mathcal V=\bigcup_{n\ge1}\mathcal U_n$ 至多可数，且 $X=\bigcup\mathcal V$。
 
 ## 例子

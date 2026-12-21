@@ -32,7 +32,7 @@ $$
 
 thus $Hf$ 可测: $Hf^{-1}((a,\infty))=\bigcup\limits_{r>0} A_{r}|f|^{-1}((a,\infty))$ and $A_{r}|f|(x)$ 连续
 
-> [!note] Remark
+> [!note]- Remark
 > 由[[02 球平均关于球心与半径的联合连续性|球平均关于球心与半径的联合连续性]]，固定每个 $r>0$ 时 $x\mapsto A_r|f|(x)$ 连续，故 $\{x:A_r|f|(x)>a\}$ 均为开集，它们的任意并仍是开集。这不仅说明 $Hf$ 是 Borel 可测的，也同时表明 $Hf$ 下半连续。若允许 $Hf$ 取值 $+\infty$，对应的超水平集应写作 $Hf^{-1}((a,\infty])$。
 
 若想让所有小尺度上的平均误差同时不大，只需估计 $H(f-g)$ 超标的范围。见[[04 Hardy–Littlewood 极大不等式|Hardy–Littlewood 极大不等式]]。

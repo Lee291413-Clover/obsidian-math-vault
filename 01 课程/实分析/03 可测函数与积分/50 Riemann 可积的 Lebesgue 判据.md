@@ -61,7 +61,7 @@ $$
 
 thus $|f(y)-c|<\varepsilon$ whenever $|y-x|\le\delta$ , $\Rightarrow f$ is continuous at $x$ , $f(x)=c$
 
-> [!note] Remark
+> [!note]- Remark
 > 特别取 $y=x$，便知对一切 $\varepsilon>0$ 都有 $|f(x)-c|<\varepsilon$，因而必有 $c=f(x)$。
 
 **Step 2**
@@ -76,7 +76,7 @@ $$
 
 thus $H(x)=h(x)=f(x)$
 
-> [!note] Remark
+> [!note]- Remark
 > 此处 $x$ 是预先固定的，量词次序应写作 $\forall\varepsilon>0\ \exists\delta>0\ \forall y$（原稿把 $\forall y$ 写到了 $\exists\delta$ 之前）；若 $\delta$ 依赖 $y$，就无法同时控制整个 $\delta$-邻域内的函数值。
 
 **Step 3**
@@ -87,7 +87,7 @@ $G_{P_{k}}:=\sum\limits_{j} M_{k,j}\chi_{(t_{k,j-1},t_{k,j}]}$ , $M_{k,j}:=\sup_
 
 $g_{P_{k}}:=\sum\limits_{j} m_{k,j}\chi_{(t_{k,j-1},t_{k,j}]}$ , $m_{k,j}:=\inf_{(t_{k,j-1},t_{k,j}]}f$
 
-> [!note] Remark
+> [!note]- Remark
 > 例如可取逐次二等分分割。mesh 指分割中各小区间长度的最大值，记作 $\eta_k$。原证在半开区间上取确界，关于闭区间取确界的常见约定及两者为何等价，见[[49 局部上下包络与 Darboux 和|局部上下包络与 Darboux 和]]。
 
 **Step 4**
@@ -96,7 +96,7 @@ obviously $G_{P_{k}}\searrow H$ a.e., $g_{P_{k}}\nearrow h$ a.e.
 
 since $G_{P_{k}}$ and $g_{P_{k}}$ are measurable,then $\lim G_{P_{k}}$ a.e.and $\lim g_{P_{k}}$ a.e.are measurable
 
-> [!note] Remark
+> [!note]- Remark
 > 记 $I_\delta(x)=[x-\delta,x+\delta]\cap[a,b]$，$G_k=G_{P_k}$，$g_k=g_{P_k}$。删去所有分割 $\{P_k\}$ 的全部端点组成的可数集后，对余下的任一点 $x$，包含 $x$ 的小区间 $J_k$ 既含 $x$ 的一个足够小的闭邻域，又整个落在 $I_{\eta_k}(x)$ 之中，从而有夹逼
 >
 > $$
@@ -115,7 +115,7 @@ $$
 \int h\,dm\mathop{=}\limits^{\mathrm{MCT}}\lim\int g_{P_{k}}dm=\lim s_{P_{k}}f=\underline{I_{a}^{b}}(f)
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 取常数 $M$ 使 $|f|\le M$。常函数 $M$ 在有限区间 $[a,b]$ 上可积，且 $|G_k|,|g_k|\le M$，故两式其实都可直接套用[[44 控制收敛定理|控制收敛定理]]。若按原证对下包络使用[[26 单调收敛定理|单调收敛定理]]，且 $f$ 可取负值，只需先给 $g_k$ 统一加上 $M$ 使之非负，取极限后再消去有限项 $M(b-a)$，同样得到 $\int h\,dm=\lim_k s_{P_k}f$。
 >
 > **补出最优性（为何这一列分割的极限就等于上下积分）。** 对任意分割 $P$，在其有限个分点之外同样有夹逼 $G_P\ge H$ 与 $g_P\le h$，于是
@@ -138,7 +138,7 @@ a.e.
 
 $f$ is R-measurable $\Rightarrow H=h=f$ a.e. $\Rightarrow\int_{a}^{b} f\,dx=\overline{I_{a}^{b}}(f)=\int H\,dm=\int_{[a,b]} f\,dm$
 
-> [!note] Remark
+> [!note]- Remark
 > 因 $H-h\ge 0$，由[[28 非负函数积分为零的判别|非负函数积分为零的判别]]可知 $\int(H-h)\,dm=0\iff H=h$ a.e.。当 $m(E)=0$ 时，夹逼 $h\le f\le H$ 说明 $f$ 在零测集 $E$ 之外与可测函数 $H$ 相等，借由 Lebesgue 测度的完备性便推出 $f$ 本身 Lebesgue 可测。
 
 ## 回看证明

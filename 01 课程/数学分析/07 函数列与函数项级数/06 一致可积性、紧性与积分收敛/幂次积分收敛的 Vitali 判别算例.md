@@ -29,7 +29,7 @@ ii): $\{|f_{n}|^{p}\}$ is tight: $\forall\varepsilon>0\exists\mu(A)<\infty$ such
 
 ( $\mu(X)<\infty\Rightarrow$ $\{|f_{n}|^{p}\}$ is tight,since $\int_{X\setminus X}|f_{n}|^{p}=0<\varepsilon$ )
 
-> [!note] Remark
+> [!note]- Remark
 > 准确而言这里要求 $0<p<\infty$：$p\ge 1$ 时按通常的 $L^p$ 范数理解，$0<p<1$ 时则对应 $\int |f_n-f|^p\to 0$；而 $p=0$ 处无法按此公式定义范数。
 
 ## 直观理解

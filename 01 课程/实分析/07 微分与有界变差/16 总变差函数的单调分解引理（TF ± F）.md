@@ -45,7 +45,7 @@ $$
 \ge T_{F}(x)-\varepsilon\pm F(x)\to T_{F}(x)\pm F(x)
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿第 1209 段的箭头 $\to T_F(y)$ 只需理解为下界估计，因为
 >
 > $$

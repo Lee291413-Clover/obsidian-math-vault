@@ -30,7 +30,7 @@ $$
 A\sim B \implies |\lambda I_n-A|=|\lambda I_n-B| \quad\text{且}\quad m_A(x)=m_B(x).
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > **原稿逻辑方向勘误（H87）：** 原稿段 87 写作 $A\sim B\iff |\lambda I_n-A|=|\lambda I_n-B|\iff m_A(x)=m_B(x)$，这是**单向蕴含而非充要条件**：
 > - 特征多项式相同不能推出极小多项式相同（如 $I_2$ 与 $\begin{pmatrix}1&1\\0&1\end{pmatrix}$）。
 > - 即使特征多项式与极小多项式**同时**相同，在 $n\ge 4$ 时仍不能推出 $A\sim B$。典型反例是两个 $4$ 阶幂零阵：

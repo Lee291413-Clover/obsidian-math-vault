@@ -51,7 +51,7 @@ $$
 \begin{aligned}&\sum\limits_{1}^{n} a_{k}b_{k}=\sum\limits_{1}^{n} a_{k}(B_{k}-B_{k-1})\\&\quad =\sum\limits_{1}^{n} a_{k}B_{k}-\sum\limits_{1}^{n} a_{k}B_{k-1}=\sum\limits_{1}^{n} a_{k}B_{k}-\sum\limits_{0}^{n-1} a_{k+1}B_{k}\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 第二个和式用 $j=k-1$，下限从 $1$ 变成 $0$，上限从 $n$ 变成 $n-1$。首端 $B_0=0$。
 
 **Step 2**
@@ -60,7 +60,7 @@ $$
 \begin{aligned}&=a_{n}B_{n}+\sum\limits_{1}^{n-1} a_{k}B_{k}-\sum\limits_{1}^{n-1} a_{k+1}B_{k}\\&\quad =a_{n}B_{n}-\sum\limits_{1}^{n-1}(a_{k+1}-a_{k})B_{k}\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 最末一项 $a_nB_n$ 没有可以与它合并的对应项，所以单独留下。
 
 **Step 3**
@@ -73,7 +73,7 @@ $$
 \begin{aligned}&=a_{n+p}\Delta B_{n,n+p}+\sum\limits_{n+1}^{n+p-1} a_{k}\Delta B_{n,k}-\sum\limits_{n+1}^{n+p-1} a_{k+1}\Delta B_{n,k}\\&\quad =a_{n+p}\Delta B_{n,n+p}-\sum\limits_{n+1}^{n+p-1}\Delta B_{n,k}(a_{k+1}-a_{k})\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里刻意减去 $B_n$，因为级数收敛时，$B_k$ 本身未必很小，$B_k-B_n$ 却可以对所有 $k>n$ 同时很小。这一步用于[[Abel 引理与部分和估计|Abel 引理与部分和估计]]。
 
 ## 补证 · 原稿的积分形式

@@ -36,28 +36,28 @@ then $\forall\varepsilon>0$ , $\exists E\subset X$ ,such that $\mu(E)<\varepsilo
 
 suppose $f_{n}\mathop{\to}\limits^{\mathrm{point}}f$ on $X\setminus N$ , $E_{n}(k)=\bigcup\limits_{m=n}^{\infty}\{x\in X\setminus N:|f_{m}-f|\ge\frac{1}{k}\}$
 
-> [!note] Remark
+> [!note]- Remark
 > 只要 $x\in(X\setminus N)\setminus E_n(k)$，此后的**每一项**（一切 $m\ge n$）误差都小于 $1/k$。若只考察第 $n$ 项单个集合，后续项仍可能在别处超标；取尾并正是为了把整段尾部一并控制住。
 
 **Step 2**
 
 fixed $k$ , $E_{n}(k)\downarrow$ ,and $\bigcap\limits_{n=1}^{\infty} E_{n}(k)=\varnothing$ , $\mu(X)<\infty\Rightarrow\mathop{\lim}\limits_{n\to\infty}\mu(E_{n}(k))=0$ .given $\varepsilon>0$ , $k\in\mathbb{N}$
 
-> [!note] Remark
+> [!note]- Remark
 > 上面使用[[18 测度的上下连续性与集合极限|测度的上连续性]]。只有这一步需要有限性。实线上取 $f_m=\mathbf1_{[m,m+1)}$，固定 $k=2$，$E_n(2)=[n,\infty)$ 递减到空集，测度却始终无穷。
 
 **Step 3**
 
 choose $n_{k}$ so large that $\mu(E_{n_{k}}(k))<\varepsilon2^{-k}$ then $\mu(\bigcup\limits_{k=1}^{\infty} E_{n_{k}}(k))<\varepsilon$ .def $E=\bigcup\limits_{k=1}^{\infty} E_{n_{k}}(k)\cup N$
 
-> [!note] Remark
+> [!note]- Remark
 > $n_k$ 可以随 $k$ 变化。取并以后删去的 $E$ 已经一次固定，所有精度共同使用它。
 
 **Step 4**
 
 $\Rightarrow\mu(E)<\varepsilon+0$ .as $n>n_{k}$ , $x\in E^{C}$ we have $|f_{n}-f|<\frac{1}{k}$ ,thus $f_{n}\rightrightarrows f$ on $E^{C}$
 
-> [!note] Remark
+> [!note]- Remark
 > 给定精度 $\eta>0$，取 $1/k<\eta$。此时 $n_k$ 就是整个 $E^c$ 上通用的起点。
 
 ## 能从这个证明带走什么

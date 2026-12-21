@@ -34,7 +34,7 @@ $$
 (AB)\begin{pmatrix}i_{1}&i_{2}&\cdots&i_{r}\\j_{1}&j_{2}&\cdots&j_{r}\end{pmatrix}=\sum_{1\le k_{1}<k_{2}<\cdots<k_{r}\le n} A\begin{pmatrix}i_{1}&i_{2}&\cdots&i_{r}\\k_{1}&k_{2}&\cdots&k_{r}\end{pmatrix}B\begin{pmatrix}k_{1}&k_{2}&\cdots&k_{r}\\j_{1}&j_{2}&\cdots&j_{r}\end{pmatrix}.
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 结论 3 与 4 对任意可相乘的矩阵 $A_{p\times n}$、$B_{n\times q}$ 都成立（只需 $r\le\min(p,q)$），不必限制 $p=q=m$。结论 1 与 2 恰是取 $r=m$ 时的特例。
 
 ## 直观理解

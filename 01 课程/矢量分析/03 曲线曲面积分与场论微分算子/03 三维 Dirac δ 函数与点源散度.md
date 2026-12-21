@@ -29,7 +29,7 @@ $$
 \int_{V}\varphi(\vec{r})\delta(\vec{r}-\vec{r'})\,dV=\begin{cases} \varphi(\vec{r'}), & \vec{r'}\in V,\\ 0, & \vec{r'}\notin V. \end{cases}
 $$
 
-> [!note] Remark（原稿笔误与广义函数说明）
+> [!note]- Remark（原稿笔误与广义函数说明）
 > - 原稿段 76 写作 $\delta(r-\vec{r'})$，漏写了前一个位置矢量 $r$ 上的箭头，应为 $\delta(\vec{r}-\vec{r'})$。
 > - 原稿段 74 用分段函数描述 $\delta(\vec{r})$ 属于物理直观记法；在严格数学中，不存在逐点取 $0$ 仅在单点取 $+\infty$ 却积分为 $1$ 的普通函数（单点集 Lebesgue 测度为零）。$\delta(\vec{r})$ 是在**分布（广义函数）意义**下定义的线性泛函，由它对全体光滑紧支检验函数 $\varphi\in C_c^\infty(\mathbb{R}^3)$ 的筛选作用 $\langle\delta,\varphi\rangle=\varphi(\vec{0})$ 唯一确定；等式 $\nabla^2\left(\frac{1}{r}\right)=-4\pi\delta(\vec{r})$ 同样在分布意义下成立。
 > - 若 $\vec{r'}$ 恰好落在区域边界 $\partial V$ 上，积分结果依赖边界的立体角（光滑边界上为 $\frac{1}{2}\varphi(\vec{r'})$），故筛选公式中的「$\vec{r'}\in V$」与「$\vec{r'}\notin V$」分别指 $\vec{r'}$ 在 $V$ 的内部与外部。

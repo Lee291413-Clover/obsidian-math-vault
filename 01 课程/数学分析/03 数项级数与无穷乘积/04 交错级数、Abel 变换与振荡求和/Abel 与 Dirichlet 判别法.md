@@ -57,7 +57,7 @@ $$
 
 上界与 $p$ 无关，由 Cauchy 收敛准则知 $\sum a_k b_k$ 收敛。
 
-> [!note] Remark
+> [!note]- Remark
 > 例如 $\sum_{k\ge1}(1+1/k)(-1)^k/\sqrt k$：原交错级数已收敛，乘以单调有界权重 $1+1/k$ 后仍收敛。
 
 **Step 2（Dirichlet 判别法）**　设 $a_k\downarrow 0$ 且部分和有界 $|B_k|\le M$。由三角不等式，对一切 $m>n$ 有
@@ -74,7 +74,7 @@ $$
 
 上界同样与 $p$ 无关，由 Cauchy 收敛准则知 $\sum a_k b_k$ 收敛。
 
-> [!note] Remark
+> [!note]- Remark
 > 例如当 $t\notin2\pi\mathbb Z$ 时，$\left|\sum_{k=1}^n e^{ikt}\right|\le2/|1-e^{it}|$ 一致有界，故 $\sum e^{ikt}/k$ 收敛；取 $t=\pi$ 即回到[[Leibniz 交错级数判别法|Leibniz 交错级数判别法]]的典型情形。需注意 $t$ 趋近于 $0$ 时该上界会发散，讨论一致收敛时须另作界定。
 
 ## 回看证明

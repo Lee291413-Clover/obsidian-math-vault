@@ -43,7 +43,7 @@ $$
 
 有下界, $\mathop{\lim}\limits_{n\to\infty}c_{n}a_{n}=m$
 
-> [!note] Remark
+> [!note]- Remark
 > 由 $\liminf K_n>0$，先取 $0<\delta<\liminf K_n$，再选 $N$ 使 $n\ge N$ 后 $K_n\ge\delta$。
 
 **Step 2**
@@ -54,7 +54,7 @@ $$
 
 所以 $\sum\limits a_{n}$ 收敛
 
-> [!note] Remark
+> [!note]- Remark
 > 从 $N$ 开始求和即可，
 >
 > $$
@@ -71,7 +71,7 @@ $$
 
 所以 $\sum\limits a_{n}$ 发散
 
-> [!note] Remark
+> [!note]- Remark
 > 若 $\sum1/c_n$ 发散，且最终 $K_n\le0$，则 $c_na_n$ 最终递增，$a_n\ge c_Na_N/c_n$，故发散。原稿的 $\limsup K_n<0$ 是这一条件的特例。
 
 ## 怎样选权重

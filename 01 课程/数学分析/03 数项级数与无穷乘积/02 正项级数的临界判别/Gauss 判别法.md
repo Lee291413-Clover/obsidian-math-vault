@@ -65,7 +65,7 @@ $$
 
 (Bertrand): $\lambda=\mu=1$ 时发散:因为 $\forall$ fixed $\varepsilon>0$ , $\frac{1}{n^{1+\varepsilon}}=\frac{1}{n}\cdot\frac{1}{n^{\varepsilon}}<\frac{1}{n}\cdot\frac{1}{\ln n}$ ( $n\to\infty$ )
 
-> [!note] Remark
+> [!note]- Remark
 > 当 $\lambda=\mu=1$ 时套用[[Bertrand 判别法|Bertrand 判别法]]：余项乘以 $n\ln n$ 为 $O\bigl((\ln n)/n^\varepsilon\bigr)\to0<1$，故级数必发散。
 
 ## 回看证明

@@ -31,7 +31,7 @@ tags:
 
 of $x$ , $\overline{{U'}}\subset F\Rightarrow\overline{{U'}}$ is compact
 
-> [!note] Remark
+> [!note]- Remark
 > 取 $x$ 的一个紧邻域 $F$，令 $U'=U\cap F^\circ$。因 $F$ 在 Hausdorff 空间中闭，$C=\overline{U'}\subset F$ 紧。
 >
 > 注意此时还不能断言 $C\subset U$：即便在实直线上对 $(0,1)$ 取闭包，也会多出两个端点。
@@ -42,7 +42,7 @@ of $x$ , $\overline{{U'}}\subset F\Rightarrow\overline{{U'}}$ is compact
 
 $V\cap U=\varnothing$ ,thus $N=\overline{V}$
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿末尾的不交关系应为 $V\cap W=\varnothing$（$V$ 与 $U$ 都含 $x$，不可能不相交），且还需补充 $W\supseteq\partial U$。这里真正用到的是 $\overline U$ 紧且 Hausdorff，单靠局部紧 Hausdorff 并推不出正规性。回到第一步的记号：在紧 Hausdorff 空间 $C$ 中，单点 $\{x\}$ 与闭集 $C\setminus U'$ 不相交，由[[06 紧 Hausdorff 空间的正规性|紧 Hausdorff 空间的正规性]]可取不相交的相对开集 $V,W$ 分别包含它们，于是 $\overline V^{\,C}\subset C\setminus W\subset U'$。
 
 ## 回看证明

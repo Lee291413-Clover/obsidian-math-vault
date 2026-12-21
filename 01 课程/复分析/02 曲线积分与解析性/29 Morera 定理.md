@@ -27,7 +27,7 @@ $\forall z_{0}\in D$ , $\exists$ open $U_{\varepsilon}(z_{0})\subset D$ , $\int_
 
 let $F(z):=\int_{\sigma(z_{0},z)} f(\zeta)d\zeta$ , $\sigma(z_{0},z)$ is the line segment
 
-> [!note] Remark
+> [!note]- Remark
 > 这里的路径无关只需在小圆盘 $U_\varepsilon(z_0)$ 内使用。对盘内任意两点 $z$ 与 $z+h$，由于圆盘是凸集，整个闭三角形 $\langle z_0,z,z+h\rangle$ 都含于盘内；由题设积分为零，直接得到
 >
 > $$
@@ -42,7 +42,7 @@ $$
 \begin{aligned}&|\frac{F(z+h)-F(z)}{h}-f(z)|\\&\quad =|\frac{1}{h}\int_{\sigma(z,z+h)}(f(\zeta)-f(z))d\zeta|<\frac{1}{|h|}\cdot\varepsilon\cdot|h|\to0\end{aligned}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 由[[05 复线积分与 ML 估计|复线积分与 ML 估计]]，
 >
 > $$
@@ -55,7 +55,7 @@ $$
 
 ${F'}=f$ ,since $z_{0}$ is arbitrary, $F$ analytic in $D$ $\Rightarrow f$ analytic in $D$
 
-> [!note] Remark
+> [!note]- Remark
 > 由[[27 Cauchy 高阶导数公式|Cauchy 高阶导数公式]]，$F$ 的导数 $f$ 在这个圆盘上全纯。任取 $z_0$ 都能这样做，故 $f$ 在 $D$ 全纯。各圆盘上构造的 $F$ 可以不同。
 
 ## 回看证明

@@ -33,7 +33,7 @@ $$
 f=\sum_{0}^{\infty} a_{n}z^{n}=zg(z)=z\sum_{1}^{\infty} a_{n}z^{n-1}
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > $f(0)=0$ 使幂级数的常数项消失，从而 $g(z)=\sum_{n=1}^{\infty} a_n z^{n-1}$ 在原点全纯且 $g(0)=a_1=f'(0)$，补全了商 $f(z)/z$ 在 $0$ 处的定义。
 
 **Step 2**
@@ -42,14 +42,14 @@ $r\in(0,1)$ , $|f(z)|=|zg(z)|\le1\Rightarrow|g(z)|\le\frac{1}{r}$ with $|z|=r<1$
 
 by Maximum Principle, $|g(z)|\le\frac{1}{r}$ with $|z|\le r$
 
-> [!note] Remark
+> [!note]- Remark
 > 先在半径 $r<1$ 的圆周上作估计，再借助[[09 紧集上最大模的位置与像集边界|紧集上最大模的位置与像集边界]]把该上界推广到整个闭圆盘 $|z|\le r$，从而不必假设 $f$ 在单位圆周上有定义。
 
 **Step 3**
 
 let $r\to1$ , $|g(z)|<1\Rightarrow|f(z)|<|z|$ , $|{f'}(0)|=|g(0)|<1$
 
-> [!note] Remark
+> [!note]- Remark
 > 原稿此处误写了严格不等号。固定 $z\in E$，令 $r\uparrow 1$（保持 $|z|<r$），取极限后只能得到 $|g(z)|\le1$，由此推出 $|f(z)|\le|z|$ 与 $|f'(0)|\le1$。旋转映射 $f(z)=iz$ 表明等号必须保留。
 
 **Step 4**
@@ -58,7 +58,7 @@ if $\exists a\in E$ , $|ag(a)|=|f(a)|=|a|\Rightarrow\exists\max(|g(z)|)$ in $E$ 
 
 hence $f(z)=\zeta z$ with $|\zeta|=1$ ,then $|{f'}(0)|=|\zeta|=1$
 
-> [!note] Remark
+> [!note]- Remark
 > 取等点必须满足 $a\ne0$，才能两边约去 $|a|$ 得到 $|g(a)|=1$；若 $|f'(0)|=1$，则直接有 $|g(0)|=1$。这两种情形都说明 $|g|$ 在开圆盘内部取到了最大值 $1$，由[[08 最大模原理|最大模原理]]即知 $g$ 为模长为 $1$ 的常数。
 
 ## 提出一个零点后还能做什么

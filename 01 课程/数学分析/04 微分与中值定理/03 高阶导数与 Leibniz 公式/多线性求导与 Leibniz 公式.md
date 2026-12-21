@@ -31,7 +31,7 @@ $$
 \left(\prod\limits_{1}^{n} f_{i}\right)^{\prime}=\sum\limits_{j=1}^{n}\left({f'}_{j}\prod\limits_{i=1,i\ne j}^{n} f_{i}\right)
 $$
 
-> [!note] Remark
+> [!note]- Remark
 > 第一式的星号表示其余行照抄原矩阵。第 $k$ 个行列式只对第 $k$ 行求导。
 
 ## 直观理解

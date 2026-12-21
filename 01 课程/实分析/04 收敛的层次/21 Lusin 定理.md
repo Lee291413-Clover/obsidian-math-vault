@@ -36,7 +36,7 @@ use approximation of measurable functions by continuous functions
 
 $\exists$ continuous $\{f_{n}\}$ , $f_{n}\to f$ a.e.on $[a,b]$
 
-> [!note] Remark
+> [!note]- Remark
 > $f$ 不一定可积。先令 $u_n=f\mathbf1_{\{|f|\le n\}}$，用[[01 L1 中的稠密逼近|L1 中的稠密逼近]]选连续 $f_n$ 使 $\int|f_n-u_n|<2^{-n}$。于是
 >
 > $$
@@ -51,7 +51,7 @@ $\mu([a,b])<\infty$ ,use Egoroff’s Theorem $\forall\varepsilon>0$ , $\exists$ 
 
 $\mu(A^{C})<\varepsilon/2$ such that $f_{n}|_{A}\rightrightarrows f|_{A}$ ,thus $f|_{A}$ is continuous
 
-> [!note] Remark
+> [!note]- Remark
 > [[19 Egorov 定理|Egorov 定理]]提供了一致收敛，再结合[[连续函数列一致极限的连续性|连续函数列一致极限的连续性]]，才得到 $f|_A$ 的连续性；但此时 $A$ 还未必是闭集。
 
 **Step 3**
@@ -60,7 +60,7 @@ use inner regularity of L-measurable set, $\exists$ compact $E\subset A$ such th
 
 thus $f|_{E}$ is continuous, $\mu(E^{c})=\mu(A^{c})+\mu(A\setminus E)<\frac{\varepsilon}{2}+\frac{\varepsilon}{2}=\varepsilon$
 
-> [!note] Remark
+> [!note]- Remark
 > 这里的补集 $E^c$ 是相对于 $[a,b]$ 而言的。[[07 实线上测度的内正则性与外正则性|内正则性]]正是在这一步用来把可测集 $A$ 收缩为紧集 $E$ 的。
 
 ## 回看证明

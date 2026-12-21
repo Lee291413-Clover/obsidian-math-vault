@@ -21,7 +21,7 @@ tags:
 
 先证明正则性,设a是空间X的一个点,B是不包含点a的一个闭子集,根据Hausdorff条件,对于B中的任意点b,可以选取包含b的一个开集 $U_{b}$ ,使它的闭包仍然不包含点a.这些开集 $U_{b}$ 和开集X-B一起构成了X的一个覆盖,取X的一个局部有限开加细 $\mathcal{C}$ 覆盖X.
 
-> [!note] Remark
+> [!note]- Remark
 > 由 Hausdorff 性取不交开集 $W_b\ni a$ 与 $U_b\ni b$。由于 $X\setminus W_b$ 是包含 $U_b$ 的闭集，必有 $\overline U_b\subseteq X\setminus W_b$，从而 $a\notin\overline U_b$。这一步尚未用到正则性。
 
 **Step 2**
@@ -30,14 +30,14 @@ tags:
 
 令 $V=\bigcup\limits_{D\in\mathcal{D}} D$ .则V是X中包含B的开集.又因 $\mathcal{D}$ 是局部有限的, $\bar{V}=\bigcup\limits_{D\in\mathcal{D}}\bar{D}$ ,从而 $\bar{V}$ 也不包含点a,正则性得证.
 
-> [!note] Remark
+> [!note]- Remark
 > 由[[28 局部有限族的闭包与并|局部有限族的闭包与并]]可知，局部有限族的闭包运算与取并可交换；于是 $V$ 与 $X\setminus\overline V$ 即为分离 $B$ 与 $a$ 的不交开邻域。
 
 **Step 3**
 
 为了证明正规性,我们只需重复上面的论证,用闭集A代替点a,用正则性代替Hausdorff条件就行了
 
-> [!note] Remark
+> [!note]- Remark
 > **再证正规。** 设 $A,B$ 为不交闭集。利用刚证得的正则性，对每个 $b\in B$ 均可取开邻域 $U_b$ 使 $\overline U_b\cap A=\varnothing$；重复前两步，即得包含 $B$ 的开集 $V$ 满足 $\overline V\cap A=\varnothing$，从而 $V$ 与 $X\setminus\overline V$ 分离 $B$ 与 $A$。
 
 ## 回看证明
