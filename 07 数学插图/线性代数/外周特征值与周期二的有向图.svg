@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="410" viewBox="0 0 920 410" font-family="Segoe UI, Microsoft YaHei, sans-serif"><title>外周特征值与周期二的有向图</title><rect width="920" height="410" rx="18" fill="#f9fbfd"/>
+<path d="M460 32 L460 378" fill="none" stroke="#c4d2dc" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="230" y="45" font-size="23" text-anchor="middle" fill="#192f47" font-weight="650">每走一步就换一组</text>
+<text x="690" y="45" font-size="23" text-anchor="middle" fill="#192f47" font-weight="650">外圆上有两个谱点</text>
+<path d="M310 132 L150 132" fill="none" stroke="#67798b" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="150,132 163.8159149100433,137.84127513462977 163.81591491004326,126.15872486537025"/>
+<path d="M143.58210911347055 286.45588692440725 L316.41789088652945 150.54411307559275" fill="none" stroke="#67798b" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="316.41789088652945,150.54411307559275 301.9469015694199,154.4925897671917 309.1683193429014,163.67589560630114"/>
+<path d="M310 305 L150 305" fill="none" stroke="#67798b" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="150,305 163.8159149100433,310.84127513462977 163.81591491004326,299.15872486537023"/>
+<path d="M143.58210911347055 150.54411307559275 L316.41789088652945 286.45588692440725" fill="none" stroke="#67798b" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="316.41789088652945,286.45588692440725 309.1683193429014,273.32410439369886 301.9469015694199,282.5074102328083"/>
+<path d="M321 156 L147 292" fill="none" stroke="#67798b" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="147,292 161.48255322531105,288.0941515549074 154.28820782833404,278.88962141465737"/>
+<circle cx="120" cy="132" r="28" fill="#00776e" fill-opacity=".07" stroke="#00776e" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="120" y="140" font-size="23" text-anchor="middle" fill="#00776e" font-weight="500">1</text>
+<circle cx="120" cy="305" r="28" fill="#00776e" fill-opacity=".07" stroke="#00776e" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="120" y="313" font-size="23" text-anchor="middle" fill="#00776e" font-weight="500">2</text>
+<circle cx="340" cy="132" r="28" fill="#3257af" fill-opacity=".07" stroke="#3257af" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="340" y="140" font-size="23" text-anchor="middle" fill="#3257af" font-weight="500">3</text>
+<circle cx="340" cy="305" r="28" fill="#3257af" fill-opacity=".07" stroke="#3257af" stroke-width="2.6" stroke-dasharray="none"/>
+<text x="340" y="313" font-size="23" text-anchor="middle" fill="#3257af" font-weight="500">4</text>
+<path d="M510 223 L870 223" fill="none" stroke="#67798b" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="870,223 856.1840850899567,217.15872486537023 856.1840850899567,228.84127513462977"/>
+<path d="M690 383 L690 63" fill="none" stroke="#67798b" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="690,63 684.1587248653702,76.81591491004328 695.8412751346298,76.81591491004328"/>
+<circle cx="690" cy="223" r="134" fill="#00776e" fill-opacity="0.03" stroke="#00776e" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="690" cy="223" r="55.504617357994746" fill="#b44923" fill-opacity="0.05" stroke="#b44923" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="556" cy="223" r="6" fill="#00776e"/>
+<circle cx="690" cy="167.49538264200527" r="6" fill="#b44923"/>
+<text x="532" y="207" font-size="22" text-anchor="middle" fill="#00776e" font-weight="500">−r</text>
+<text x="714" y="153.49538264200527" font-size="21" text-anchor="start" fill="#b44923" font-weight="500">is</text>
+<circle cx="824" cy="223" r="6" fill="#00776e"/>
+<circle cx="690" cy="278.50461735799473" r="6" fill="#b44923"/>
+<text x="848" y="207" font-size="22" text-anchor="middle" fill="#00776e" font-weight="500">r</text>
+<text x="714" y="304.50461735799473" font-size="21" text-anchor="start" fill="#b44923" font-weight="500">−is</text>
+</svg>

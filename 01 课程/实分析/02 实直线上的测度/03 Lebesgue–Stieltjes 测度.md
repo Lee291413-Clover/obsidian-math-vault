@@ -4,7 +4,7 @@ tags:
 - 实分析
 - 类型/定理
 - 细讲
-顺序: 44
+顺序: 49
 出处: 实分析.docx
 原稿段: 307–316
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
@@ -38,7 +38,7 @@ $$
 \sigma(\mathcal A)=\sigma(\mathcal E)=\mathcal B_{\mathbb R},\qquad \mathbb R=\bigcup_{n=1}^{\infty}(-n,n],\qquad \mu_0\bigl((-n,n]\bigr)=F(n)-F(-n)<\infty.
 $$
 
-故 $\mu_0$ 是 $\sigma$-有限预测度，由[[34 预测度的扩张与唯一性|预测度的扩张与唯一性]]即得 $\mathcal B_{\mathbb R}$ 上唯一的 Borel 测度 $\mu_F$，满足 $\mu_F((a,b])=F(b)-F(a)$ 且 $\mu_F$ 为 $\sigma$-有限测度。
+故 $\mu_0$ 是 $\sigma$-有限预测度，由[[38 预测度的扩张与唯一性|预测度的扩张与唯一性]]即得 $\mathcal B_{\mathbb R}$ 上唯一的 Borel 测度 $\mu_F$，满足 $\mu_F((a,b])=F(b)-F(a)$ 且 $\mu_F$ 为 $\sigma$-有限测度。
 
 **Step 2**　**证明 $\mu_F=\mu_G\iff F-G=\text{常数}$。**
 - 若 $\mu_F=\mu_G$，则对任意 $a<b$ 均有
@@ -88,7 +88,7 @@ $$
 
 ### 这个对应保留了哪些信息
 
-以 $F(x)=x+\mathbf1_{[0,\infty)}(x)$ 为例，它对应的测度是通常长度加上原点处的单位点质量：普通导数几乎处处等于 $1$，完全看不见原点处的跳跃，而区间增量却把这一单位质量完整保留了下来。更极端地，[[16 Cantor–Lebesgue 函数|Cantor–Lebesgue 函数]]处处连续且几乎处处导数为零，却依然诱导一个非零测度。
+以 $F(x)=x+\mathbf1_{[0,\infty)}(x)$ 为例，它对应的测度是通常长度加上原点处的单位点质量：普通导数几乎处处等于 $1$，完全看不见原点处的跳跃，而区间增量却把这一单位质量完整保留了下来。更极端地，[[18 Cantor–Lebesgue 函数|Cantor–Lebesgue 函数]]处处连续且几乎处处导数为零，却依然诱导一个非零测度。
 
 Remarks:
 

@@ -69,7 +69,7 @@ $$
 再令 $K \to \infty$，即证 $\sum_{k=1}^{\infty} \lvert a_k \rvert \le M$，故 $a = (a_k) \in \ell^1$。从而对任意有界数列 $(w_k)$，级数 $\sum_{k=1}^{\infty} a_k w_k$ 绝对收敛（其绝对值和不超过 $M \sup_k \lvert w_k \rvert$）。
 
 > [!note]- Remark
-> 将三角阵列在 $k > n$ 处补零，这一步实质上是计数测度空间 $\mathbb{N}$ 上的离散 [[30 Fatou 引理]]：$\sum_{k=1}^{\infty} \liminf_{n\to\infty} \lvert a_{nk} \rvert \le \liminf_{n\to\infty} \sum_{k=1}^{n} \lvert a_{nk} \rvert \le M$。它只证明了总质量不会凭空增加，并未阻止质量在 $n \to \infty$ 时向无穷远处泄漏，因此不能推出 $\sum a_k = A$。
+> 将三角阵列在 $k > n$ 处补零，这一步实质上是计数测度空间 $\mathbb{N}$ 上的离散 [[33 Fatou 引理]]：$\sum_{k=1}^{\infty} \liminf_{n\to\infty} \lvert a_{nk} \rvert \le \liminf_{n\to\infty} \sum_{k=1}^{n} \lvert a_{nk} \rvert \le M$。它只证明了总质量不会凭空增加，并未阻止质量在 $n \to \infty$ 时向无穷远处泄漏，因此不能推出 $\sum a_k = A$。
 
 **Step 2**　趋零序列情形的截断估计
 
@@ -173,7 +173,7 @@ $$
 
 其算子范数恰为 $\lVert \Lambda_n \rVert_{c^*} = \sum_{k=1}^{n} \lvert a_{nk} \rvert$（在 $c_0 \subset c$ 上取 $z_k = \overline{\operatorname{sgn}(a_{nk})}$，$k \le n$，其余置零即可达到）。本定理的逆命题同样成立，合称 **Kojima–Schur 定理**：极限 $\lim_{n\to\infty} \Lambda_n(z)$ 对一切 $z \in c$ 存在，**当且仅当**条件 1、2、3 同时成立。
 
-必要性只需三行：分别将测试向量取为标准基 $e_k \in c$ 与常序列 $\mathbf{1} \in c$，立刻推出条件 1 与条件 2；再由 $\Lambda_n$ 在 Banach 空间 $c$ 上逐点收敛从而逐点有界，借助 [[10 线性泛函与连续对偶空间]] 与 [[26 逐点有界与一致有界]]（Banach–Steinhaus 定理），便得 $\sup_n \lVert \Lambda_n \rVert_{c^*} = \sup_n \sum_{k=1}^n \lvert a_{nk} \rvert < \infty$，即条件 3。充分性在泛函分析里也可以走 [[稠密子集逼近法]]：条件 3 保证算子列等度连续，而在 $c$ 中由有限支撑序列与 $\mathbf{1}$ 张成的稠密子空间上（即 $c_{00} \oplus \operatorname{span}\{\mathbf{1}\}$），条件 1 与条件 2 确保 $\Lambda_n$ 逐点收敛，从而在全空间 $c$ 上收敛到同一连续极限泛函。
+必要性只需三行：分别将测试向量取为标准基 $e_k \in c$ 与常序列 $\mathbf{1} \in c$，立刻推出条件 1 与条件 2；再由 $\Lambda_n$ 在 Banach 空间 $c$ 上逐点收敛从而逐点有界，借助 [[13 线性泛函与连续对偶空间]] 与 [[28 逐点有界与一致有界]]（Banach–Steinhaus 定理），便得 $\sup_n \lVert \Lambda_n \rVert_{c^*} = \sup_n \sum_{k=1}^n \lvert a_{nk} \rvert < \infty$，即条件 3。充分性在泛函分析里也可以走 [[稠密子集逼近法]]：条件 3 保证算子列等度连续，而在 $c$ 中由有限支撑序列与 $\mathbf{1}$ 张成的稠密子空间上（即 $c_{00} \oplus \operatorname{span}\{\mathbf{1}\}$），条件 1 与条件 2 确保 $\Lambda_n$ 逐点收敛，从而在全空间 $c$ 上收敛到同一连续极限泛函。
 
 更几何地说，把 $\mathbb{N}$ 作单点紧化 $\widehat{\mathbb{N}} = \mathbb{N} \cup \{\infty\}$，则 $c$ 等距同构于 $C(\widehat{\mathbb{N}})$（约定 $z(\infty) = \lim_k z_k$）。由 Riesz 表示定理，$c^*$ 中的每个泛函对应 $\widehat{\mathbb{N}}$ 上唯一的有限符号（或复）Radon 测度 $\mu = \sum_{k=1}^{\infty} a_k \delta_k + c_\infty \delta_\infty$，其全变差范数为 $\lVert \mu \rVert_{\mathrm{TV}} = \sum_{k=1}^{\infty} \lvert a_k \rvert + \lvert c_\infty \rvert$。此时 $\mu_n := \sum_{k=1}^{n} a_{nk} \delta_k$ 满足弱星收敛 $\mu_n \xrightarrow{w^*} \mu$（见 [[极限换序的拓扑连续性视角]]），其中逃逸点质量恰好是
 

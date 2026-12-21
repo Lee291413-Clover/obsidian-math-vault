@@ -52,7 +52,7 @@ $f\in BV\iff V_{a}^{b}(f)<\infty$
 
 **Step 1**　Lipschitz 条件直接蕴含 $\sum|f(b_k)-f(a_k)|\le M\sum(b_k-a_k)$，故 $f$ 绝对连续；在每个可微点令割线趋于切线，立得 $|f'|\le M$。
 
-**Step 2**　反之，若 $f$ 绝对连续且 $f'\in L^\infty$，由[[34 绝对连续与积分还原|绝对连续与积分还原]]，对任意 $x<y$ 均有
+**Step 2**　反之，若 $f$ 绝对连续且 $f'\in L^\infty$，由[[48 绝对连续与积分还原|绝对连续与积分还原]]，对任意 $x<y$ 均有
 
 $$
 |f(y)-f(x)|=\left|\int_x^y f'(t)\,dt\right|\le\|f'\|_\infty(y-x).

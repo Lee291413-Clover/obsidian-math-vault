@@ -42,7 +42,7 @@ aliases:
 Lebesgue微分定理+Fubini定理
 
 > [!note]- Remark
-> [[09 Lebesgue 微分定理|Lebesgue 微分定理]]通常只保证几乎处处成立，且要求收缩区域满足有界偏心率。这里需要结论在指定的单点 $(a,b)$ 成立，直接利用 $f_{xy}$ 在该点的连续性即可控制任意小矩形上的平均，长宽比无需受限。
+> [[11 Lebesgue 微分定理|Lebesgue 微分定理]]通常只保证几乎处处成立，且要求收缩区域满足有界偏心率。这里需要结论在指定的单点 $(a,b)$ 成立，直接利用 $f_{xy}$ 在该点的连续性即可控制任意小矩形上的平均，长宽比无需受限。
 
 ### 积分方法
 
@@ -52,7 +52,7 @@ $$
 \begin{aligned}&Q(h,k)\\&\quad =\frac{f(a+h,b+k)-f(a,b+k)-f(a+h,b)+f(a,b)}{hk}.\end{aligned}
 $$
 
-**Step 2**　由于 $f_{xy}$ 在 $(a,b)$ 处连续，存在它的一个小矩形邻域，使得其上 $|f_{xy}|\le M$。固定 $k$，令 $G_k(s)=f(s,b+k)-f(s,b)$；对 $f_x(s,\cdot)$ 应用一元中值定理可知 $|G_k'(s)|=|f_x(s,b+k)-f_x(s,b)|\le M|k|$。于是 $G_k$ 以及各条纵线上的 $f_x(s,\cdot)$ 均为 Lipschitz 函数，可由[[34 绝对连续与积分还原|导数积分还原]]，从而
+**Step 2**　由于 $f_{xy}$ 在 $(a,b)$ 处连续，存在它的一个小矩形邻域，使得其上 $|f_{xy}|\le M$。固定 $k$，令 $G_k(s)=f(s,b+k)-f(s,b)$；对 $f_x(s,\cdot)$ 应用一元中值定理可知 $|G_k'(s)|=|f_x(s,b+k)-f_x(s,b)|\le M|k|$。于是 $G_k$ 以及各条纵线上的 $f_x(s,\cdot)$ 均为 Lipschitz 函数，可由[[48 绝对连续与积分还原|导数积分还原]]，从而
 
 $$
 Q(h,k)=\frac1{hk}\int_a^{a+h}\!\!\int_b^{b+k} f_{xy}(s,t)\,dt\,ds.

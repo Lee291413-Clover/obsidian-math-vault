@@ -1,0 +1,30 @@
+/* 只将这两处目录笔记排到同级项目之前。 */
+.nav-files-container :is(
+    .nav-folder-title[data-path="01 课程/数学分析/08 反常积分与含参积分"],
+    .nav-folder-title[data-path="01 课程/数学分析/08 反常积分与含参积分/08 费曼积分法"]
+) + .nav-folder-children {
+    display: flex;
+    flex-direction: column;
+}
+.nav-files-container .nav-file:has(> .nav-file-title:is(
+    [data-path="01 课程/数学分析/08 反常积分与含参积分/00 反常积分与含参积分总览.md"],
+    [data-path="01 课程/数学分析/08 反常积分与含参积分/08 费曼积分法/费曼积分法.md"]
+)) {
+    order: -1;
+}
+
+/* 仅在展开第 08 章时让文件列表完整排版，否则虚拟滚动会卸载排在最后的总览。 */
+.workspace-leaf-content[data-type="file-explorer"]:has(.nav-folder:not(.is-collapsed) > .nav-folder-title[data-path="01 课程/数学分析/08 反常积分与含参积分"]) {
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.workspace-leaf-content[data-type="file-explorer"]:has(.nav-folder:not(.is-collapsed) > .nav-folder-title[data-path="01 课程/数学分析/08 反常积分与含参积分"]) > .nav-files-container {
+    flex-shrink: 0;
+    overflow: visible;
+}
+.workspace-leaf-content[data-type="file-explorer"]:has(.nav-folder:not(.is-collapsed) > .nav-folder-title[data-path="01 课程/数学分析/08 反常积分与含参积分"]) > .nav-header {
+    position: sticky;
+    top: 0;
+    background: var(--background-secondary);
+    z-index: 2;
+}

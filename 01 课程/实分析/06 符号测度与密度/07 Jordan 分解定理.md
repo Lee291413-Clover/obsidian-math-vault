@@ -4,7 +4,7 @@ tags:
 - 实分析
 - 类型/定理
 - 细讲
-顺序: 177
+顺序: 218
 出处: 实分析.docx
 原稿段: 1052–1054
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
@@ -68,6 +68,27 @@ Hahn 分解确定正负区域，Jordan 分解确定正负测度。分界上的�
 ### 推论
 
 对每个可测集 $E$，都有 $\nu^+(E)=\sup\{\nu(A): A\subseteq E\text{ 可测}\}$：事实上，对任意可测 $A\subseteq E$ 均有 $\nu(A)=\nu^+(A)-\nu^-(A)\le\nu^+(E)$，而取 $A=E\cap P$ 时恰取等号。由此立得，对任意非负测度分解 $\nu=\alpha-\beta$（即使不要求 $\alpha\perp\beta$），都有 $\nu(A)=\alpha(A)-\beta(A)\le\alpha(E)$，取上确界即得 $\nu^+\le\alpha$，同理 $\nu^-\le\beta$。这说明 Jordan 分解是所有正负测度拆法中“最小”的一种，恰好剔除了所有可互相抵消的部分。
+
+## 其它视角
+
+### 正负部分的最小性
+
+若不要求两部分互相奇异，写成两个正测度之差有许多办法。例如同加一个有限正测度 $\rho$，仍有 $\nu=(\nu^++\rho)-(\nu^-+\rho)$。那么 Jordan 分解在所有写法里有什么特殊之处？
+
+设 $\nu$ 是有限符号测度，$P,N$ 为 Hahn 分解中的正集和负集。对任意可测集 $E$ 及可测的 $A\subseteq E$，
+$$
+\nu(A)\le \nu(A\cap P)\le\nu(E\cap P)=\nu^+(E).
+$$
+取 $A=E\cap P$ 就能达到上界。对 $-\nu$ 同理，所以
+$$
+\nu^+(E)=\sup_{A\subseteq E}\nu(A),\qquad
+\nu^-(E)=-\inf_{A\subseteq E}\nu(A),
+$$
+其中只考虑可测子集。若另有 $\nu=\alpha-\beta$，$\alpha,\beta$ 是有限正测度，则 $\nu(A)\le\alpha(E)$，$-\nu(A)\le\beta(E)$。因此 $\alpha\ge\nu^+$，$\beta\ge\nu^-$，并且
+$$
+\alpha-\nu^+=\beta-\nu^-\ge0.
+$$
+任何另一种分解，正负两边多出的恰是同一份测度。相互奇异的要求正好排除了这部分可以同时消去的质量。
 
 ---
 [[06 测度的相互奇异性|上一页]]　·　[[实分析导读|实分析目录]]　·　[[08 Jordan 分解与全变差|下一页]]

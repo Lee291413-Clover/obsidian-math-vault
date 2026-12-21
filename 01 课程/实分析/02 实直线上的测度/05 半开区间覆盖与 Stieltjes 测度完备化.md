@@ -4,7 +4,7 @@ tags:
 - 实分析
 - 类型/定义
 - 细讲
-顺序: 46
+顺序: 51
 出处: 实分析.docx
 原稿段: 321–324
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
@@ -36,7 +36,7 @@ $$
 \mathbb R=\bigcup_{n=1}^{\infty}(-n,n],\qquad \mu_0\bigl((-n,n]\bigr)=F(n)-F(-n)<\infty.
 $$
 
-由[[40 σ 有限测度诱导的外测度与完备化|σ 有限测度诱导的外测度与完备化]]，完备化测度空间 $(\mathbb R,\mathcal M_\mu,\mu)$ 与外测度 $\mu^*$ 的 Carathéodory 可测族及其限制一致，即对任意 $E\in\mathcal M_\mu$ 有：
+由[[44 σ 有限测度诱导的外测度与完备化|σ 有限测度诱导的外测度与完备化]]，完备化测度空间 $(\mathbb R,\mathcal M_\mu,\mu)$ 与外测度 $\mu^*$ 的 Carathéodory 可测族及其限制一致，即对任意 $E\in\mathcal M_\mu$ 有：
 
 $$
 \mu(E)=\mu^*(E)=\inf\left\{\sum_{i=1}^{\infty}\mu_0(A_i): A_i\in\mathcal A,\ E\subseteq\bigcup_{i=1}^{\infty}A_i\right\}.

@@ -94,7 +94,7 @@ $$
 \end{aligned}
 $$
 
-把 $\vec{a},\vec{b}$ 视为 $3\times 2$ 矩阵 $U$ 的列，把 $\vec{c},\vec{d}$ 视为 $3\times 2$ 矩阵 $V$ 的列，上式右端正是 $\det(U^T V)$，而左端按分量展开则是 $U^T$ 与 $V$ 对应 $2\times 2$ 子式乘积之和——这正是[[02 Cauchy–Binet 公式与子式乘积|Cauchy–Binet 公式]]在 $2\times 3$ 与 $3\times 2$ 情形下的特例。
+把 $\vec{a},\vec{b}$ 视为 $3\times 2$ 矩阵 $U$ 的列，把 $\vec{c},\vec{d}$ 视为 $3\times 2$ 矩阵 $V$ 的列，上式右端正是 $\det(U^T V)$，而左端按分量展开则是 $U^T$ 与 $V$ 对应 $2\times 2$ 子式乘积之和——这正是[[13 Cauchy–Binet 公式与子式乘积|Cauchy–Binet 公式]]在 $2\times 3$ 与 $3\times 2$ 情形下的特例。
 
 ### 例 2：旋度的旋度与矢积的旋度
 

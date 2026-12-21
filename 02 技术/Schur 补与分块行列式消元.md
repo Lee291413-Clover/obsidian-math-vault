@@ -64,7 +64,7 @@ $$
 
 ### 1. 分块行列式降阶与 Sylvester 行列式恒等式
 
-对核心分解两端取行列式，因单位分块三角阵行列式为 $1$（这在几何上对应剪切变换保持体积，见[[18 可逆线性变换下的体积与积分]]），立即得到[[01 Laplace 展开定理与分块矩阵 Schur 补|Schur 降阶公式]]：
+对核心分解两端取行列式，因单位分块三角阵行列式为 $1$（这在几何上对应剪切变换保持体积，见[[30 可逆线性变换下的体积与积分]]），立即得到[[12 Laplace 展开定理与分块矩阵 Schur 补|Schur 降阶公式]]：
 
 $$
 \det\begin{pmatrix} A & B \\ C & D \end{pmatrix} = \det(A)\det(D - CA^{-1}B) \qquad (A\text{ 可逆}).
@@ -76,7 +76,7 @@ $$
 \det(I_n + YX) = \det\begin{pmatrix} I_m & -X \\ Y & I_n \end{pmatrix} = \det(I_m + XY).
 $$
 
-将 $X$ 替换为 $\lambda^{-1}X$ 并同乘 $\lambda^n$，便立得 $XY$ 与 $YX$ 的特征多项式关系 $\det(\lambda I_n - YX) = \lambda^{n-m}\det(\lambda I_m - XY)$，由此可知 $XY$ 与 $YX$ 具有完全相同的非零特征值及代数重数（参见[[03 特征多项式、对角化与 Cayley–Hamilton 定理]]）。
+将 $X$ 替换为 $\lambda^{-1}X$ 并同乘 $\lambda^n$，便立得 $XY$ 与 $YX$ 的特征多项式关系 $\det(\lambda I_n - YX) = \lambda^{n-m}\det(\lambda I_m - XY)$，由此可知 $XY$ 与 $YX$ 具有完全相同的非零特征值及代数重数（参见[[14 特征多项式、对角化与 Cayley–Hamilton 定理]]）。
 
 ### 2. 秩可加公式（Guttman 公式）
 
@@ -101,7 +101,7 @@ $$
 - **惯性可加性**：$M$ 的正、负惯性指数分别等于 $A$ 与 Schur 补 $D - B^*A^{-1}B$ 的正、负惯性指数之和。
 - **Schur 正定判据**：$M > 0 \iff A > 0\text{ 且 } D - B^*A^{-1}B > 0$。
 
-这一判据把二次型配方法、[[06 矩阵的 LU 三角分解|LU / Cholesky 分解]]以及正定矩阵的 Sylvester 顺序主子式判据完全贯通。
+这一判据把二次型配方法、[[21 矩阵的 LU 三角分解|LU / Cholesky 分解]]以及正定矩阵的 Sylvester 顺序主子式判据完全贯通。
 
 ### 4. 分块求逆公式
 
@@ -124,6 +124,8 @@ $$
 $$
 
 ## 应用和例子
+
+对同一个分块线性方程，先消去大块变量再回代，就得到[[19 矩阵的低秩更新与 Sherman–Morrison–Woodbury 公式|低秩更新的逆矩阵公式]]。小块的阶数由更新项的分解决定。
 
 ### 具体算例：秩 1 扰动与二阶正定检验
 
@@ -162,3 +164,5 @@ $$
 > $$
 >
 > 两端都是关于 $\varepsilon$ 的多项式，在 $\varepsilon = 0$ 的去心邻域内恒等，由多项式连续性令 $\varepsilon\to 0$ 即得 $\det\begin{pmatrix} A & B \\ C & D \end{pmatrix} = \det(AD - CB)$。
+
+在[[03 正定矩阵的 Cholesky 分解与 LDL 分解|Cholesky 分解]]中，消去第一列后要检查剩下的 Schur 补仍正定。在[[07 矩形矩阵乘积的非零谱与特征多项式|矩形矩阵乘积的非零谱]]中，对同一个分块矩阵分别先消去左上块和右下块，就能比较两个不同阶数的行列式。

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="338" viewBox="0 0 920 338" font-family="Segoe UI, Microsoft YaHei, sans-serif"><title>同一向量的正交投影与斜投影</title><rect width="920" height="338" rx="18" fill="#f9fbfd"/>
+<path d="M460 32 L460 306" fill="none" stroke="#c4d2dc" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="230" y="45" font-size="23" text-anchor="middle" fill="#192f47" font-weight="650">沿竖直方向投影</text>
+<text x="690" y="45" font-size="23" text-anchor="middle" fill="#192f47" font-weight="650">沿斜线方向投影</text>
+<path d="M41 235 L402 235" fill="none" stroke="#67798b" stroke-width="2" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="402,235 388.18408508995674,229.15872486537023 388.18408508995674,240.84127513462977"/>
+<path d="M81 235 L201 115" fill="none" stroke="#3257af" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#3257af" points="201,115 187.100267620339,120.63892186271487 195.36107813728512,128.899732379661"/>
+<path d="M201 115 L201 235" fill="none" stroke="#b44923" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polygon fill="#b44923" points="201,235 206.84127513462977,221.18408508995674 195.15872486537023,221.18408508995674"/>
+<path d="M81 235 L201 235" fill="none" stroke="#00776e" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#00776e" points="201,235 187.18408508995674,229.15872486537023 187.18408508995674,240.84127513462977"/>
+<path d="M187 235v-14h14" stroke="#67798b" stroke-width="2" fill="none"/>
+<circle cx="81" cy="235" r="5" fill="#192f47"/>
+<text x="81" y="263" font-size="22" text-anchor="middle" fill="#192f47" font-weight="500">0</text>
+<text x="201" y="94" font-size="22" text-anchor="middle" fill="#3257af" font-weight="500">(1, 1)</text>
+<text x="201" y="270" font-size="22" text-anchor="middle" fill="#00776e" font-weight="500">(1, 0)</text>
+<text x="230" y="308" font-size="22" text-anchor="middle" fill="#192f47" font-weight="500">1 &lt; √2</text>
+<path d="M501 235 L862 235" fill="none" stroke="#67798b" stroke-width="2" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="862,235 848.1840850899567,229.15872486537023 848.1840850899567,240.84127513462977"/>
+<path d="M541 235 L661 115" fill="none" stroke="#3257af" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#3257af" points="661,115 647.100267620339,120.63892186271487 655.3610781372852,128.899732379661"/>
+<path d="M661 115 L781 235" fill="none" stroke="#b44923" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polygon fill="#b44923" points="781,235 775.3610781372852,221.100267620339 767.100267620339,229.36107813728515"/>
+<path d="M541 235 L781 235" fill="none" stroke="#00776e" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#00776e" points="781,235 767.1840850899567,229.15872486537023 767.1840850899567,240.84127513462977"/>
+<circle cx="541" cy="235" r="5" fill="#192f47"/>
+<text x="541" y="263" font-size="22" text-anchor="middle" fill="#192f47" font-weight="500">0</text>
+<text x="661" y="94" font-size="22" text-anchor="middle" fill="#3257af" font-weight="500">(1, 1)</text>
+<text x="781" y="270" font-size="22" text-anchor="middle" fill="#00776e" font-weight="500">(2, 0)</text>
+<text x="690" y="308" font-size="22" text-anchor="middle" fill="#192f47" font-weight="500">2 > √2</text>
+</svg>

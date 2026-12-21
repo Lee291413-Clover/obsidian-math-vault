@@ -1,5 +1,8 @@
 {
   "showRibbon": true,
   "nativeMenus": false,
-  "theme": "obsidian"
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "math-analysis-08-overview-first"
+  ]
 }

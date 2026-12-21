@@ -4,7 +4,7 @@ tags:
 - 复分析
 - 类型/定理
 - 细讲
-顺序: 89
+顺序: 124
 出处: 复分析.docx
 原稿段: 413–421
 原稿链接: "[复分析.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E5%A4%8D%E5%88%86%E6%9E%90.docx)"
@@ -55,7 +55,7 @@ $h_{1}(0)=h_{2}(0)=0\Rightarrow h(0)=0$ ,thus $\mathop{\lim}\limits_{|z|\to\inft
 $H\equiv0$ by Liouville’s Theorem, $\Rightarrow g\equiv0\equiv h$ , $g_{1}=g_{2}$ , $h_{1}=h_{2}$
 
 > [!note]- Remark
-> 由 $\lim_{|z|\to\infty}H(z)=0$ 知 $H$ 在某个大圆盘外部有界，在剩余的紧闭圆盘上由连续性也有界，故 $H$ 在全平面有界。由[[31 Liouville 定理|Liouville 定理]]知 $H$ 为常数，而无穷远极限迫使该常数为零。
+> 由 $\lim_{|z|\to\infty}H(z)=0$ 知 $H$ 在某个大圆盘外部有界，在剩余的紧闭圆盘上由连续性也有界，故 $H$ 在全平面有界。由[[38 Liouville 定理|Liouville 定理]]知 $H$ 为常数，而无穷远极限迫使该常数为零。
 
 ## 证明的直观思路
 
@@ -66,6 +66,27 @@ $H\equiv0$ by Liouville’s Theorem, $\Rightarrow g\equiv0\equiv h$ , $g_{1}=g_{
 ### 条件 $h(0)=0$ 解决了什么
 
 即便去掉 $h(0)=0$，上述构造的 $H$ 仍满足 $\lim_{|z|\to\infty}H(z)=-h(0)$，因而仍为常数。可见，两种分解之间唯一可能出现的差异，就是把同一个常数从一边移到另一边；规定 $h(0)=0$ 后，常数项便统一归入 $g$。
+
+## 应用和例子
+
+![[07 数学插图/复分析专题/同一有理函数的三个展开区域.png|600]]
+
+$$
+F(z)=\frac1{(1-z)(2-z)}=\frac1{1-z}-\frac1{2-z}.
+$$
+
+每一项都要按分母中模较大的部分提出公因子，故
+
+$$
+F(z)=
+\begin{cases}
+\displaystyle\sum_{n=0}^\infty(1-2^{-n-1})z^n,& |z|<1,\\[4pt]
+\displaystyle-\sum_{n=1}^\infty z^{-n}-\sum_{n=0}^\infty 2^{-n-1}z^n,& 1<|z|<2,\\[4pt]
+\displaystyle\sum_{n=1}^\infty(2^{n-1}-1)z^{-n},&|z|>2.
+\end{cases}
+$$
+
+最外一圈的 $z^{-1}$ 系数为零，首项为 $z^{-2}$，与无穷远处的增长阶吻合。Laurent 展开的唯一性同时依赖中心和指定圆环。
 
 ---
 [[08 圆环上的 Laurent 分解|上一页]]　·　[[复分析导读|复分析目录]]　·　[[10 任意中心的 Laurent 系数公式|下一页]]

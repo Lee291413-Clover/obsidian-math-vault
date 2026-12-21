@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="366" viewBox="0 0 920 366" font-family="Segoe UI, Microsoft YaHei, sans-serif"><title>商空间中的两条平行纤维</title><rect width="920" height="366" rx="18" fill="#f9fbfd"/>
+<path d="M53 307 L860 307" fill="none" stroke="#67798b" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="860,307 846.1840850899567,301.15872486537023 846.1840850899567,312.84127513462977"/>
+<path d="M108 337 L108 25" fill="none" stroke="#67798b" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="108,25 102.15872486537025,38.815914910043276 113.84127513462975,38.815914910043276"/>
+<path d="M108 307 L458 27" fill="none" stroke="#00776e" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="358" cy="107" r="6" fill="#00776e"/>
+<path d="M283 307 L633 27" fill="none" stroke="#b44923" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="533" cy="107" r="6" fill="#b44923"/>
+<path d="M112 107 L531 107" fill="none" stroke="#67798b" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="558" cy="87" r="6" fill="#b44923"/>
+<text x="96" y="114" font-size="18" text-anchor="end" fill="#67798b" font-weight="500">20</text>
+<text x="86" y="330" font-size="18" text-anchor="middle" fill="#67798b" font-weight="500">0</text>
+<text x="342" y="88" font-size="20" text-anchor="end" fill="#00776e" font-weight="500">(10, 20)</text>
+<text x="552" y="134" font-size="20" text-anchor="start" fill="#b44923" font-weight="500">(17, 20)</text>
+<text x="583" y="90" font-size="20" text-anchor="start" fill="#b44923" font-weight="500">(18, 22)</text>
+<text x="163" y="190" font-size="22" text-anchor="middle" fill="#00776e" font-weight="500">T = 0</text>
+<text x="497" y="230" font-size="22" text-anchor="middle" fill="#b44923" font-weight="500">T = −14</text>
+<text x="850" y="337" font-size="22" text-anchor="middle" fill="#192f47" font-weight="500">x</text>
+<text x="83" y="44" font-size="22" text-anchor="middle" fill="#192f47" font-weight="500">y</text>
+</svg>

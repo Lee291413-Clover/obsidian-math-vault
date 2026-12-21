@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="374" viewBox="0 0 920 374" font-family="Segoe UI, Microsoft YaHei, sans-serif"><title>等长向量之差与反射的法向</title><rect width="920" height="374" rx="18" fill="#f9fbfd"/>
+<path d="M55 184 L843 184" fill="none" stroke="#67798b" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 6"/>
+<text x="820" y="165" font-size="22" text-anchor="middle" fill="#67798b" font-weight="500">反射轴</text>
+<path d="M138 184 L508 53" fill="none" stroke="#3257af" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#3257af" points="508,53 493.0267389617428,52.10476043417987 496.92582301848444,63.11744059444237"/>
+<path d="M138 184 L508 315" fill="none" stroke="#00776e" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#00776e" points="508,315 496.92582301848444,304.88255940555763 493.0267389617428,315.89523956582013"/>
+<path d="M508 315 L508 53" fill="none" stroke="#b44923" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#b44923" points="508,53 502.15872486537023,66.81591491004328 513.8412751346298,66.81591491004328"/>
+<path d="M494 184v-14h14" stroke="#67798b" stroke-width="2" fill="none"/>
+<circle cx="138" cy="184" r="5" fill="#192f47"/>
+<circle cx="508" cy="184" r="5" fill="#192f47"/>
+<text x="126" y="215" font-size="22" text-anchor="middle" fill="#192f47" font-weight="500">0</text>
+<text x="528" y="55" font-size="25" text-anchor="start" fill="#3257af" font-weight="500">x</text>
+<text x="528" y="324" font-size="25" text-anchor="start" fill="#00776e" font-weight="500">Hx = y</text>
+<text x="531" y="118" font-size="23" text-anchor="start" fill="#b44923" font-weight="500">v = x − y</text>
+<text x="531" y="214" font-size="21" text-anchor="start" fill="#192f47" font-weight="500">(x + y) / 2</text>
+<text x="282" y="107" font-size="22" text-anchor="middle" fill="#3257af" font-weight="500">‖x‖</text>
+<text x="282" y="277" font-size="22" text-anchor="middle" fill="#00776e" font-weight="500">‖y‖</text>
+</svg>

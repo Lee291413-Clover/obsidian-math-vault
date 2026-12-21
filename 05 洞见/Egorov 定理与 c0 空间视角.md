@@ -33,7 +33,7 @@ $$
 
 **Step 3**　依次取尺度 $r_k=2^{-k}$ 重复上述步骤，并使第 $k$ 轮遗漏集合的测度小于 $\delta 2^{-k}$。将各轮遗漏集合与零测集 $N$ 合并为 $E$，便有 $\mu(E)<\delta$；而余集的像 $T(X\setminus E)$ 在每个尺度 $2^{-k}$ 上都能被有限个球覆盖，因而是全有界集。
 
-**Step 4**　$c_0$ 是有界序列空间 $\ell^\infty$ 的闭子空间：若 $c_0$ 中序列一致逼近某极限序列，先令整体误差小于 $\varepsilon/2$，再令近似序列的尾部小于 $\varepsilon/2$，即知极限序列也趋于零。由[[06 一致度量下函数空间的完备性|一致度量下函数空间的完备性]]与[[24 完备加全有界|完备加全有界]]可知 $K=\overline{T(X\setminus E)}$ 是紧集。此时对 $q_m|_K$ 应用 Dini 定理，便得
+**Step 4**　$c_0$ 是有界序列空间 $\ell^\infty$ 的闭子空间：若 $c_0$ 中序列一致逼近某极限序列，先令整体误差小于 $\varepsilon/2$，再令近似序列的尾部小于 $\varepsilon/2$，即知极限序列也趋于零。由[[06 一致度量下函数空间的完备性|一致度量下函数空间的完备性]]与[[26 完备加全有界|完备加全有界]]可知 $K=\overline{T(X\setminus E)}$ 是紧集。此时对 $q_m|_K$ 应用 Dini 定理，便得
 
 $$
 \begin{aligned}&\sup_{x\notin E}|f_n(x)-f(x)|\le\sup_{u\in K}q_m(u)\\&\quad \to0\quad(n\ge m,\ m\to\infty).\end{aligned}

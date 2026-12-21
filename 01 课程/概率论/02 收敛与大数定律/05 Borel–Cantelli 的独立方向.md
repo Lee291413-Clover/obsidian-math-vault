@@ -33,7 +33,7 @@ $$
 as $m\to\infty$
 
 > [!note]- Remark
-> 第一方向无需独立性，只用了可数次可加性；实分析中对应的一般测度版本见 [[23 Borel–Cantelli 引理|Borel–Cantelli 引理]]。
+> 第一方向无需独立性，只用了可数次可加性；实分析中对应的一般测度版本见 [[25 Borel–Cantelli 引理|Borel–Cantelli 引理]]。
 
 **Step 2**
 

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="368" viewBox="0 0 920 368" font-family="Segoe UI, Microsoft YaHei, sans-serif"><title>相交圆盘中的两个共轭根</title><rect width="920" height="368" rx="18" fill="#f9fbfd"/>
+<path d="M42 184 L520 184" fill="none" stroke="#67798b" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="520,184 506.18408508995674,178.15872486537023 506.18408508995674,189.84127513462977"/>
+<path d="M163 332 L163 34" fill="none" stroke="#67798b" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="163,34 157.15872486537023,47.815914910043276 168.84127513462977,47.815914910043276"/>
+<text x="508" y="211" font-size="19" text-anchor="middle" fill="#67798b" font-weight="500">Re</text>
+<text x="185" y="41" font-size="19" text-anchor="middle" fill="#67798b" font-weight="500">Im</text>
+<circle cx="163" cy="184" r="85" fill="#00776e" fill-opacity=".07" stroke="#00776e" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="333" cy="184" r="136" fill="#3257af" fill-opacity=".07" stroke="#3257af" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="163" cy="184" r="5" fill="#00776e"/>
+<circle cx="333" cy="184" r="5" fill="#3257af"/>
+<text x="151" y="211" font-size="22" text-anchor="middle" fill="#00776e" font-weight="500">0</text>
+<text x="334" y="211" font-size="22" text-anchor="middle" fill="#3257af" font-weight="500">1</text>
+<path d="M163 184 L248 249.8407168855261" fill="none" stroke="#67798b" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="248" cy="249.8407168855261" r="6" fill="#b44923"/>
+<text x="266" y="255.8407168855261" font-size="22" text-anchor="start" fill="#b44923" font-weight="500">λ₂</text>
+<path d="M163 184 L248 118.15928311447391" fill="none" stroke="#67798b" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="248" cy="118.15928311447391" r="6" fill="#b44923"/>
+<text x="266" y="124.15928311447391" font-size="22" text-anchor="start" fill="#b44923" font-weight="500">λ₁</text>
+<path d="M551 42 L551 326" fill="none" stroke="#c4d2dc" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="590" y="100" font-size="23" text-anchor="start" fill="#00776e" font-weight="500">以 0 为心，半径 0.5</text>
+<text x="590" y="154" font-size="23" text-anchor="start" fill="#3257af" font-weight="500">以 1 为心，半径 0.8</text>
+<text x="590" y="223" font-size="21" text-anchor="start" fill="#192f47" font-weight="500">两根到两个圆心的距离</text>
+<text x="590" y="266" font-size="23" text-anchor="start" fill="#b44923" font-weight="650">均为 √0.4 ≈ 0.632</text>
+</svg>

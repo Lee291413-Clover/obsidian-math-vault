@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="409" viewBox="0 0 920 409" font-family="Segoe UI, Microsoft YaHei, sans-serif"><title>对角缩放与三个复圆盘</title><rect width="920" height="409" rx="18" fill="#f9fbfd"/>
+<path d="M460 32 L460 377" fill="none" stroke="#c4d2dc" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="230" y="45" font-size="23" text-anchor="middle" fill="#192f47" font-weight="650">缩放前</text>
+<text x="690" y="45" font-size="23" text-anchor="middle" fill="#192f47" font-weight="650">缩放后</text>
+<path d="M16 254 L430 254" fill="none" stroke="#67798b" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="430,254 416.18408508995674,248.15872486537023 416.18408508995674,259.84127513462977"/>
+<path d="M100 349 L100 60" fill="none" stroke="#67798b" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="100,60 94.15872486537025,73.81591491004328 105.84127513462975,73.81591491004328"/>
+<circle cx="100" cy="134" r="36" fill="#00776e" fill-opacity=".07" stroke="#00776e" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="100" cy="134" r="20" fill="#f9fbfd"/>
+<text x="100" y="142" font-size="19" text-anchor="middle" fill="#00776e" font-weight="500">10i</text>
+<circle cx="220" cy="254" r="60" fill="#3257af" fill-opacity=".07" stroke="#3257af" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="220" cy="254" r="4" fill="#3257af"/>
+<text x="220" y="281" font-size="19" text-anchor="middle" fill="#3257af" font-weight="500">10</text>
+<circle cx="340" cy="254" r="69.6" fill="#b44923" fill-opacity=".07" stroke="#b44923" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="340" cy="254" r="4" fill="#b44923"/>
+<text x="340" y="281" font-size="19" text-anchor="middle" fill="#b44923" font-weight="500">20</text>
+<text x="230" y="377" font-size="22" text-anchor="middle" fill="#192f47" font-weight="500">5.8 + 5 > 10</text>
+<path d="M476 254 L890 254" fill="none" stroke="#67798b" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="890,254 876.1840850899567,248.15872486537023 876.1840850899567,259.84127513462977"/>
+<path d="M560 349 L560 60" fill="none" stroke="#67798b" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="560,60 554.1587248653702,73.81591491004328 565.8412751346298,73.81591491004328"/>
+<circle cx="560" cy="134" r="72" fill="#00776e" fill-opacity=".07" stroke="#00776e" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="560" cy="134" r="20" fill="#f9fbfd"/>
+<text x="560" y="142" font-size="19" text-anchor="middle" fill="#00776e" font-weight="500">10i</text>
+<circle cx="680" cy="254" r="54" fill="#3257af" fill-opacity=".07" stroke="#3257af" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="680" cy="254" r="4" fill="#3257af"/>
+<text x="680" y="281" font-size="19" text-anchor="middle" fill="#3257af" font-weight="500">10</text>
+<circle cx="800" cy="254" r="64.80000000000001" fill="#b44923" fill-opacity=".07" stroke="#b44923" stroke-width="2.6" stroke-dasharray="none"/>
+<circle cx="800" cy="254" r="4" fill="#b44923"/>
+<text x="800" y="281" font-size="19" text-anchor="middle" fill="#b44923" font-weight="500">20</text>
+<text x="690" y="377" font-size="22" text-anchor="middle" fill="#192f47" font-weight="500">5.4 + 4.5 &lt; 10</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="320" viewBox="0 0 920 320" font-family="Segoe UI, Microsoft YaHei, sans-serif"><title>正交分解与直线上的最近点</title><rect width="920" height="320" rx="18" fill="#f9fbfd"/>
+<path d="M48 249 L873 249" fill="none" stroke="#67798b" stroke-width="2" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="873,249 859.1840850899567,243.15872486537023 859.1840850899567,254.84127513462977"/>
+<path d="M105 249 L420 73" fill="none" stroke="#3257af" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#3257af" points="420,73 405.089871665474,74.6395343997501 410.78814354000843,84.83814599337718"/>
+<path d="M105 249 L420 249" fill="none" stroke="#00776e" stroke-width="5" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#00776e" points="420,249 406.18408508995674,243.15872486537023 406.18408508995674,254.84127513462977"/>
+<path d="M420 249 L420 73" fill="none" stroke="#b44923" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#b44923" points="420,73 414.15872486537023,86.81591491004328 425.84127513462977,86.81591491004328"/>
+<path d="M420 73 L730 249" fill="none" stroke="#67798b" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 7"/>
+<path d="M406 249v-14h14" stroke="#67798b" stroke-width="2" fill="none"/>
+<circle cx="105" cy="249" r="5" fill="#192f47"/>
+<text x="105" y="287" font-size="25" text-anchor="middle" fill="#192f47" font-weight="500">0</text>
+<circle cx="420" cy="249" r="5" fill="#00776e"/>
+<text x="420" y="287" font-size="25" text-anchor="middle" fill="#00776e" font-weight="500">cy</text>
+<circle cx="730" cy="249" r="5" fill="#192f47"/>
+<text x="730" y="287" font-size="25" text-anchor="middle" fill="#192f47" font-weight="500">ty</text>
+<circle cx="420" cy="73" r="5" fill="#3257af"/>
+<text x="420" y="56" font-size="25" text-anchor="middle" fill="#3257af" font-weight="500">x</text>
+<text x="456" y="160" font-size="25" text-anchor="middle" fill="#b44923" font-weight="500">w</text>
+<text x="607" y="146" font-size="22" text-anchor="middle" fill="#192f47" font-weight="500">‖x − ty‖</text>
+<text x="864" y="228" font-size="20" text-anchor="end" fill="#67798b" font-weight="500">span(y)</text>
+<text x="272" y="229" font-size="21" text-anchor="middle" fill="#00776e" font-weight="500">投影</text>
+</svg>

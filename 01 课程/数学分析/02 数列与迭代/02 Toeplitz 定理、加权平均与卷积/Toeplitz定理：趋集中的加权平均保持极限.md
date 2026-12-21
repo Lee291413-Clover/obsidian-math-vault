@@ -168,7 +168,7 @@ $$
 若将视角升至泛函分析，记收敛数列空间 $c=\{a=(a_k):\Lambda_\infty(a):=\lim_{k\to\infty}a_k\text{ 存在}\}$ 与零极限子空间 $c_0=\{a\in c:\Lambda_\infty(a)=0\}$，赋予上确界范数 $\lVert a\rVert_\infty=\sup_{k\ge 1}\lvert a_k\rvert$，则两者均为 Banach 空间。矩阵第 $n$ 行对应线性泛函 $\Lambda_n(a)=\sum_{k=1}^\infty t_{nk}a_k$，正则性追问的正是 $\Lambda_n$ 何时在**弱星拓扑** $\sigma(c^*,c)$ 下收敛于 $\Lambda_\infty$：
 
 - **算子范数等于行 $\ell^1$ 范数**：用截断符号向量 $u_k^{(N)}=\overline{\operatorname{sgn}(t_{nk})}$（$k\le N$）在 $c_0$ 上测试，得 $\lVert\Lambda_n\rVert_{c_0^*}=\lVert\Lambda_n\rVert_{c^*}=\sum_{k=1}^\infty\lvert t_{nk}\rvert=\lVert t_n\rVert_{\ell^1}$。
-- **Banach–Steinhaus 替代滑峰法**：在必要性方向，先对固定 $n$ 的部分和泛函列 $\{S_{n,N}\}_{N\ge 1}$ 在 $c_0$ 上调用 [[26 逐点有界与一致有界|一致有界原理]] 推出 $t_n\in\ell^1$，再对 $\{\Lambda_n\}_{n\ge 1}$ 在 $c$ 上调用一次即得 $\sup_n\lVert t_n\rVert_{\ell^1}<\infty$；充分性则化归为在稠密子空间 $D=c_{00}\oplus\mathbb{K}\mathbf{1}$ 上验算基向量 $e_j,\mathbf{1}$ 再配一致范数界。
+- **Banach–Steinhaus 替代滑峰法**：在必要性方向，先对固定 $n$ 的部分和泛函列 $\{S_{n,N}\}_{N\ge 1}$ 在 $c_0$ 上调用 [[28 逐点有界与一致有界|一致有界原理]] 推出 $t_n\in\ell^1$，再对 $\{\Lambda_n\}_{n\ge 1}$ 在 $c$ 上调用一次即得 $\sup_n\lVert t_n\rVert_{\ell^1}<\infty$；充分性则化归为在稠密子空间 $D=c_{00}\oplus\mathbb{K}\mathbf{1}$ 上验算基向量 $e_j,\mathbf{1}$ 再配一致范数界。
 - **单点紧化测度视角**：把 $c$ 等距同构地看作 $\widehat{\mathbb{N}}=\mathbb{N}\cup\{\infty\}$ 上的连续函数空间 $C(\widehat{\mathbb{N}})$，带号测度列 $\mu_n=\sum_{k=1}^\infty t_{nk}\delta_k$ 在不同拓扑下的行为对比如下：
 
 | 收敛模式 | 等价刻画（针对 $\mu_n=\sum_k t_{nk}\delta_k$） | 典型例子的表现 |
@@ -181,7 +181,7 @@ $$
 
 - [[Toeplitz定理的应用：正权滑动平均与卷积和]]：把本定理特化到单调部分和与绝对可和卷积核。
 - [[Stolz 定理]]：$\frac{*}{\infty}$ 型 Stolz 判据对应三角非负权 $t_{nk}=(b_k-b_{k-1})/b_n$。
-- [[01 半范数、范数与 Banach 空间]]、[[10 线性泛函与连续对偶空间]]、[[26 逐点有界与一致有界]]：现代泛函推广的对偶与一致有界框架。
+- [[01 半范数、范数与 Banach 空间]]、[[13 线性泛函与连续对偶空间]]、[[28 逐点有界与一致有界]]：现代泛函推广的对偶与一致有界框架。
 - [[头尾分段与上极限截断法]]：Step 1 用截断阈值 $N$ 分离有限前段与无限尾段的跨章节通用方法。
 - [[稠密子集逼近法]]、[[极限换序的拓扑连续性视角]]、[[逐项收敛与尾部一致收敛的差距]]、[[Egorov 定理与 c0 空间视角]]：刻画一致尾部控制与稠密子集延拓。
 

@@ -74,7 +74,7 @@ $$
 \bigcap_{n=1}^\infty F_n \neq \varnothing \implies \exists x\in L,\ \forall n\ge 1,\ \pi_{J_n}(x)\in K_n\subseteq B_n \implies x\in \bigcap_{n=1}^\infty C_n.
 $$
 
-这与 $C_n\downarrow\varnothing$ 矛盾，故 $p$ 是圆柱代数上的预测度。最后由[[34 预测度的扩张与唯一性|预测度的扩张与唯一性]]即得乘积 $\sigma$ 代数上唯一的概率测度 $\mu$。
+这与 $C_n\downarrow\varnothing$ 矛盾，故 $p$ 是圆柱代数上的预测度。最后由[[38 预测度的扩张与唯一性|预测度的扩张与唯一性]]即得乘积 $\sigma$ 代数上唯一的概率测度 $\mu$。
 
 ## 证明的直观思路
 

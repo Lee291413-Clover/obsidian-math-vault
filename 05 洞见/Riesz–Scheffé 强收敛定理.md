@@ -23,7 +23,7 @@ $$
 
 因此 $u_n - v_n \ge 0$ 处处成立。
 
-**Step 2**　对非负函数列 $u_n-v_n$ 应用 [[30 Fatou 引理|Fatou 引理]]。由 $f_n\to f$ 几乎处处可得 $u_n-v_n\to 2^p|f|^p - 0 = 2^p|f|^p$ 几乎处处；同时由范数收敛 $\|f_n\|_p\to\|f\|_p$ 知 $\int u_n = 2^{p-1}(\|f_n\|_p^p+\|f\|_p^p)\to 2^p\|f\|_p^p$，于是：
+**Step 2**　对非负函数列 $u_n-v_n$ 应用 [[33 Fatou 引理|Fatou 引理]]。由 $f_n\to f$ 几乎处处可得 $u_n-v_n\to 2^p|f|^p - 0 = 2^p|f|^p$ 几乎处处；同时由范数收敛 $\|f_n\|_p\to\|f\|_p$ 知 $\int u_n = 2^{p-1}(\|f_n\|_p^p+\|f\|_p^p)\to 2^p\|f\|_p^p$，于是：
 
 $$
 \begin{aligned}
@@ -39,7 +39,7 @@ $$
 \limsup_{n\to\infty}\|f_n-f\|_p^p \le 0 \implies \lim_{n\to\infty}\|f_n-f\|_p = 0.
 $$
 
-这正是[[45 可变控制函数与广义 DCT|可变控制函数与广义 DCT]]中的核心估计。
+这正是[[50 可变控制函数与广义 DCT|可变控制函数与广义 DCT]]中的核心估计。
 
 ## 证明的直观思路
 

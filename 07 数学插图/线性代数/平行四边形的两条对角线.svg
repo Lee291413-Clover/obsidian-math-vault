@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330" font-family="Segoe UI, Microsoft YaHei, sans-serif"><title>平行四边形的两条对角线</title><rect width="920" height="330" rx="18" fill="#f9fbfd"/>
+<path d="M100 258 L615 258" fill="none" stroke="#67798b" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="615,258 601.1840850899567,252.15872486537023 601.1840850899567,263.84127513462977"/>
+<path d="M100 258 L275 70" fill="none" stroke="#67798b" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="275,70 261.3109880714936,76.13277689315454 269.8621584035085,84.0926428937003"/>
+<path d="M275 70 L790 70" fill="none" stroke="#67798b" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="790,70 776.1840850899567,64.15872486537025 776.1840850899567,75.84127513462975"/>
+<path d="M615 258 L790 70" fill="none" stroke="#67798b" stroke-width="3" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#67798b" points="790,70 776.3109880714936,76.13277689315454 784.8621584035085,84.0926428937003"/>
+<path d="M100 258 L790 70" fill="none" stroke="#00776e" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#00776e" points="790,70 775.1344550411573,67.9961105128715 778.2055727599911,79.26776597029388"/>
+<path d="M275 70 L615 258" fill="none" stroke="#b44923" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<polygon fill="#b44923" points="615,258 605.7358783723877,246.2027100370973 600.0827664948382,256.42642300713345"/>
+<text x="317" y="291" font-size="25" text-anchor="middle" fill="#192f47" font-weight="500">x</text>
+<text x="521" y="48" font-size="25" text-anchor="middle" fill="#192f47" font-weight="500">x</text>
+<text x="154" y="153" font-size="25" text-anchor="middle" fill="#192f47" font-weight="500">y</text>
+<text x="727" y="176" font-size="25" text-anchor="middle" fill="#192f47" font-weight="500">y</text>
+<text x="371" y="108" font-size="23" text-anchor="start" fill="#b44923" font-weight="500">x − y</text>
+<text x="612" y="102" font-size="23" text-anchor="middle" fill="#00776e" font-weight="500">x + y</text>
+<text x="84" y="282" font-size="22" text-anchor="middle" fill="#192f47" font-weight="500">0</text>
+<circle cx="445" cy="164" r="5" fill="#192f47"/>
+</svg>

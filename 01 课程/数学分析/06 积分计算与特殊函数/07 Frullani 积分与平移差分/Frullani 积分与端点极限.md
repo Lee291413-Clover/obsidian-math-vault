@@ -159,6 +159,8 @@ Frullani 积分的本质是在对数尺度 $d(\ln x)=dx/x$ 上比较函数与其
 > 1. 因为只要 $L\neq 0$ 或 $M\neq 0$，单侧积分 $\int_0^\infty\frac{f(u)}{u}\,du$ 在 $0^+$ 或 $+\infty$ 处通常发散，不能把发散积分直接拆开相减；必须先在 $[\delta,A]$ 上截断，消去重叠区间 $[b\delta,aA]$ 后再分别让 $\delta\to 0^+$ 与 $A\to +\infty$。
 > 2. 不能直接套用公式结论，因为 $\lim_{x\to +\infty}\cos x$ 不存在。但仍可在 $[\delta,A]$ 上化为 $\int_{a\delta}^{b\delta}\frac{\cos u}{u}\,du-\int_{aA}^{bA}\frac{\cos u}{u}\,du$：当 $\delta\to 0^+$ 时，由 $\cos 0=1$ 得前一项趋于 $\ln\frac{b}{a}$；当 $A\to +\infty$ 时，分部积分可得 $\int_{aA}^{bA}\frac{\cos u}{u}\,du=\left.\frac{\sin u}{u}\right|_{aA}^{bA}+\int_{aA}^{bA}\frac{\sin u}{u^2}\,du\to 0$。因此该积分收敛且仍等于 $\ln\frac{b}{a}$。
 
+指数核下的两个尺度可以由[[正切换元与指数差商积分|正切换元]]自然产生。若再令 $u=e^{-t}$，就得到[[对数分母的幂差积分与多项式积分|对数分母的幂差积分]]，也能直接从幂指数求导证明。
+
 > [[00 积分计算与特殊函数总览|06 · 积分计算与特殊函数]]　›　[[00 积分计算与特殊函数总览#07 · Frullani 积分与平移差分|Frullani 积分与平移差分]]　·　专题内顺序 **01 / 03**
 
 ---

@@ -3,7 +3,7 @@ tags:
 - math
 - 线性代数
 - 类型/定理
-顺序: 24
+顺序: 69
 出处: 线性代数.docx
 原稿段: '222–227'
 原稿链接: "[线性代数.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0.docx)"
@@ -52,7 +52,7 @@ $$
 其中 $\lambda_k\in\mathbb{R}$ 为实特征值，每个 $2\times 2$ 对角块形如 $A_{i}=\begin{pmatrix}a_{i}&b_{i}\\-b_{i}&a_{i}\end{pmatrix}$（对应一对共轭复特征值 $a_i\pm b_i i$，$b_i\ne 0$）。
 
 > [!note]- Remark
-> 1. **符号勘误**：原稿中 $2\times 2$ 对角块写为 $A_i=\begin{pmatrix}a_i & b_i \\ -b_i & a\end{pmatrix}$，右下角元素漏了下标 $i$，应为 $a_i$。此外，严格来说一般**非正规**实矩阵在实 Schur 型中的 $2\times 2$ 对角块只需是实特征值为 $a_i\pm b_i i$ 的任意 $2\times 2$ 实矩阵块（迹为 $2a_i$、行列式为 $a_i^2+b_i^2$，未必具有斜对称非对角元 $\pm b_i$）；当矩阵进一步是**实正规矩阵**时（见[[03 实正规矩阵的正交标准型与特例|第 5 章第 3 节]]），$2\times 2$ 块才强制取 $\begin{pmatrix}a_i & b_i \\ -b_i & a_i\end{pmatrix}$ 的纯旋转伸缩形式，且上三角星号块全部归零。
+> 1. **符号勘误**：原稿中 $2\times 2$ 对角块写为 $A_i=\begin{pmatrix}a_i & b_i \\ -b_i & a\end{pmatrix}$，右下角元素漏了下标 $i$，应为 $a_i$。此外，严格来说一般**非正规**实矩阵在实 Schur 型中的 $2\times 2$ 对角块只需是特征值为 $a_i\pm b_i i$ 的任意 $2\times 2$ 实矩阵块（迹为 $2a_i$、行列式为 $a_i^2+b_i^2$，未必具有斜对称非对角元 $\pm b_i$）；当矩阵进一步是**实正规矩阵**时（见[[05 实正规矩阵的正交标准型与特例|实正规矩阵的正交标准型]]），$2\times 2$ 块才强制取 $\begin{pmatrix}a_i & b_i \\ -b_i & a_i\end{pmatrix}$ 的纯旋转伸缩形式，且上三角星号块全部归零。
 > 2. **多项式保持正规性**：因 $\varphi$ 与 $\varphi^*$ 可交换，对任意复系数多项式 $f(x)=\sum_{k=0}^m c_k x^k$，其伴随为 $f(\varphi)^*=\sum_{k=0}^m \overline{c_k}(\varphi^*)^k = \overline{f}(\varphi^*)$，展开乘积时每一项 $\varphi^j$ 都与 $(\varphi^*)^l$ 可交换，故 $f(\varphi)f(\varphi)^*=f(\varphi)^*f(\varphi)$。特别地，取 $f(x)=x-\lambda$ 即知 $\varphi-\lambda I$ 仍为正规算子。
 
 ## 直观理解
@@ -87,7 +87,7 @@ $$
 \alpha\in\ker(\varphi) \iff \|\varphi(\alpha)\|=0 \iff \|\varphi^*(\alpha)\|=0 \iff \alpha\in\ker(\varphi^*).
 $$
 
-结合第 4 章[[03 伴随算子与不变子空间的正交对偶|核像正交对偶]] $\operatorname{Im}(\varphi) = (\ker\varphi^*)^\perp$ 与 $\operatorname{Im}(\varphi^*) = (\ker\varphi)^\perp$，立得
+结合第 4 章[[04 伴随算子与不变子空间的正交对偶|核像正交对偶]] $\operatorname{Im}(\varphi) = (\ker\varphi^*)^\perp$ 与 $\operatorname{Im}(\varphi^*) = (\ker\varphi)^\perp$，立得
 
 $$
 \operatorname{Im}(\varphi) = (\ker\varphi^*)^\perp = (\ker\varphi)^\perp = \operatorname{Im}(\varphi^*),
@@ -179,6 +179,16 @@ $$
 
 ## 应用和例子
 
+由非实特征值对应的特征向量的实部和虚部得到[[04 实 Schur 分解与共轭特征值的二维不变子空间|实 Schur 分解]]中的二维不变平面。若矩阵正规，各块之间的耦合消失，二维块还能在标准正交基下写成旋转与等比伸缩的复合。单看块间耦合却不足以判定正规性。例如
+
+$$
+A=\begin{pmatrix}0&-2\\1/2&0\end{pmatrix}\oplus[3],\qquad
+A^TA=\operatorname{diag}(1/4,4,9),\qquad
+AA^T=\operatorname{diag}(4,1/4,9).
+$$
+
+这里两个块已互相分离，长度随方向变化的现象仍留在第一个块内。
+
 **练习**
 
 1. 利用引理 1 迅速判断：若矩阵 $A$ 正规且满足 $A^k = O$（幂零矩阵），则 $A$ 必须是什么矩阵？
@@ -190,4 +200,4 @@ $$
 > $A$ 必须是零矩阵 $O$。事实上，若 $A^2 x = 0$，令 $y=Ax$，则 $Ay=0$；由引理 1 知 $A^* y = 0$，于是 $\|Ax\|^2 = (Ax, Ax) = (x, A^* A x) = (x, A^* y) = 0$，即 $Ax=0$。由此递推得 $\ker(A^k)=\ker(A)$；当 $A^k=O$ 时 $\ker(A)=\mathbb{C}^n$，故 $A=O$。这也直观解释了为何正规矩阵不可能有非平凡 Jordan 块。
 
 ---
-[[06 自伴随算子与 Hermite 矩阵的酉对角化|上一页]]　·　[[线性代数导读|线性代数目录]]　·　[[02 复正规矩阵的酉谱分解|下一页]]
+[[15 严格增生矩阵与 Hermite 部分|上一页]]　·　[[线性代数导读|线性代数目录]]　·　[[02 复正规矩阵的酉谱分解|下一页]]

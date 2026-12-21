@@ -44,7 +44,7 @@ D: $\int_{a}^{\omega} f(x,y)dx$ 一致收敛且 $\forall y,g(x,y)\text{在}[a,\o
 
 ## proof
 
-固定 $a\le u<v<\omega$ 与参数 $y\in E$，记从尾段起点出发的原函数 $H(s):=\int_u^s f(x,y)\,dx$，并作分部积分（$g$ 关于 $x$ 连续可微时末项即 $\int_u^v H g_x\,dx$；一般单调函数调用[[37 有界变差的分部积分|有界变差的分部积分]]或单调阶梯函数逼近）：
+固定 $a\le u<v<\omega$ 与参数 $y\in E$，记从尾段起点出发的原函数 $H(s):=\int_u^s f(x,y)\,dx$，并作分部积分（$g$ 关于 $x$ 连续可微时末项即 $\int_u^v H g_x\,dx$；一般单调函数调用[[53 有界变差的分部积分|有界变差的分部积分]]或单调阶梯函数逼近）：
 
 $$
 \int_u^v f(x,y)g(x,y)\,dx = H(v)g(v,y) - \int_u^v H(x)\,d_x g(x,y).
