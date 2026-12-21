@@ -7,7 +7,10 @@ tags:
 顺序: 62
 出处: 实分析.docx
 原稿段: 412–415
+原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
+
+## 命题
 
 Lebesgue-measurable:= $(\mathcal{L},\mathcal{B}_{\mathbb{C}})$ -measurable
 
@@ -15,17 +18,15 @@ $f,g:\mathbb{C}\to\mathbb{C}$ are Lebesgue-measurable but $f\circ g$ 不一定�
 
 if $f$ is Borel-measurable then $f\circ g$ is Lebesgue-measurable
 
-## 这和复合可测定理矛盾吗
+## 直观理解
+
+### 这和复合可测定理矛盾吗
 
 在实线或复平面上，通常说 $g$ 为 Lebesgue 可测函数，是指定义域配 Lebesgue σ 代数 $\mathcal L$，而值域配 Borel σ 代数 $\mathcal B$。这个不对称的约定对函数复合有实质影响。
 
 若外层函数 $f$ 只是 Lebesgue 可测，对 Borel 集 $C$，原像 $f^{-1}(C)$ 可能落在 $\mathcal L\setminus\mathcal B$ 中；但内层函数 $g$ 的条件只保证 Borel 集的原像可测，因此[[01 可测映射与复合|可测映射与复合]]的第二步在这里可能卡住。
 
-## 证明思路
-
-正面结论按定义逐层取原像即可。反例的核心是找一个 Lebesgue 可测集 $B$ 和一个连续映射 $g$，使 $g^{-1}(B)$ 成为不可测集：只要让 $B$ 藏在某个零测集里，它就自动 Lebesgue 可测；同时让这个零测集在 $g$ 下的原像具有正测度，从而能在其中挑出不可测集。
-
-## 补证
+## proof
 
 **Step 1**　**正面结论：外层 Borel 可测则复合 Lebesgue 可测。** 若 $f$ 为 $(\mathcal B,\mathcal B)$-可测且 $g$ 为 $(\mathcal L,\mathcal B)$-可测，则对任意 Borel 集 $C\in\mathcal B$，逐层取原像即得
 
@@ -82,9 +83,13 @@ $$
 
 也将是二维 Lebesgue 可测集；但由[[11 完备乘积与欧氏空间的截面|完备乘积与欧氏空间的截面]]，几乎每个 $y\in[0,1]$ 对应的水平截面都应一维可测，而所有 $y\in(0,1)$ 的水平截面全是不可测集 $V$，矛盾。
 
-## 回看构造
+## 证明的直观思路
+
+正面结论按定义逐层取原像即可。反例的核心是找一个 Lebesgue 可测集 $B$ 和一个连续映射 $g$，使 $g^{-1}(B)$ 成为不可测集：只要让 $B$ 藏在某个零测集里，它就自动 Lebesgue 可测；同时让这个零测集在 $g$ 下的原像具有正测度，从而能在其中挑出不可测集。
+
+## 复盘
 
 连续性只能保证 Borel 集的原像仍是 Borel 集。要让内层函数能处理全部 Lebesgue 可测集，还必须额外控制那些从零测集中任意挑出的子集——例如，若每个 Borel 零测集的原像仍为零测集，借助[[24 测度与完备化|测度与完备化]]便可将结论推广到整个 Lebesgue σ 代数。
 
 ---
-[[04 在子集上可测与迹 σ 代数|上一页]]　·　[[实分析导读|实分析目录]]　·　[[06 可测映射与坐标判别|下一页]]　·　[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)
+[[04 在子集上可测与迹 σ 代数|上一页]]　·　[[实分析导读|实分析目录]]　·　[[06 可测映射与坐标判别|下一页]]

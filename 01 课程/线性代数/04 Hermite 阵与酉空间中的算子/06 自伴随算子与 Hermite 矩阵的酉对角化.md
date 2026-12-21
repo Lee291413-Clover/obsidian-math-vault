@@ -6,7 +6,10 @@ tags:
 顺序: 23
 出处: 线性代数.docx
 原稿段: '215–221'
+原稿链接: "[线性代数.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0.docx)"
 ---
+
+## 命题
 
 **自伴随算子与 Hermite 矩阵的酉对角化**
 
@@ -28,119 +31,16 @@ $$
 
 等价的矩阵形式：对任意 $n$ 阶 Hermite 矩阵 $A$，存在酉矩阵 $P$ 使得 $\overline{P'} A P$ 为实对角阵，且 $P$ 的各列向量构成 $A$ 的一组标准正交特征向量。
 
-### 例 9.5.2　实对称矩阵的正交对角化
-
-求正交矩阵 $P$，使 $P'AP$ 为对角阵，其中
-
-$$
-A=\begin{pmatrix}
-4&2&2\\
-2&4&2\\
-2&2&4
-\end{pmatrix}.
-$$
-
-这里的撇号表示转置。
-
-**Step 1　求特征值和特征向量。**
-
-$$
-\begin{aligned}
-|\lambda I-A|
-&=\begin{vmatrix}
-\lambda-4&-2&-2\\
--2&\lambda-4&-2\\
--2&-2&\lambda-4
-\end{vmatrix}\\
-&=(\lambda-8)(\lambda-2)^2.
-\end{aligned}
-$$
-
-因此 $\lambda_1=8$，$\lambda_2=\lambda_3=2$。分别解齐次线性方程组 $(\lambda I-A)x=0$。
-
-当 $\lambda=8$ 时，三个分量相等，取基础解系
-
-$$
-\eta_1=(1,1,1)'.
-$$
-
-当 $\lambda=2$ 时，方程组化为 $x_1+x_2+x_3=0$，取基础解系
-
-$$
-\eta_2=(-1,1,0)',\qquad \eta_3=(-1,0,1)'.
-$$
-
-**Step 2　只对同一特征值下的两个向量做正交化。**
-
-实对称矩阵属于不同特征值的特征向量必正交，所以 $\eta_1$ 已经垂直于 $\eta_2,\eta_3$。但 $\eta_2'\eta_3=1$，后两个向量还不垂直。用 Gram–Schmidt 方法，从 $\eta_3$ 中减去它在 $\eta_2$ 上的投影，得
-
-$$
-\begin{aligned}
-\xi_2&=\eta_2=(-1,1,0)',\\
-\xi_3&=\eta_3-\frac{\eta_2'\eta_3}{\eta_2'\eta_2}\eta_2\\
-&=\eta_3-\frac12\eta_2
-=\left(-\frac12,-\frac12,1\right)'.
-\end{aligned}
-$$
-
-**Step 3　把三个向量单位化，按列排成 $P$。**
-
-将 $\eta_1,\xi_2,\xi_3$ 化为单位向量，得到
-
-$$
-\begin{aligned}
-v_1&=\left(\frac1{\sqrt3},\frac1{\sqrt3},\frac1{\sqrt3}\right)',\\
-v_2&=\left(-\frac1{\sqrt2},\frac1{\sqrt2},0\right)',\\
-v_3&=\left(-\frac1{\sqrt6},-\frac1{\sqrt6},\frac2{\sqrt6}\right)'.
-\end{aligned}
-$$
-
-令
-
-$$
-P=(v_1,v_2,v_3)=
-\begin{pmatrix}
-\frac1{\sqrt3}&-\frac1{\sqrt2}&-\frac1{\sqrt6}\\[5pt]
-\frac1{\sqrt3}&\frac1{\sqrt2}&-\frac1{\sqrt6}\\[5pt]
-\frac1{\sqrt3}&0&\frac2{\sqrt6}
-\end{pmatrix}.
-$$
-
-由 $Av_1=8v_1$、$Av_2=2v_2$、$Av_3=2v_3$ 以及 $P'P=I$，得
-
-$$
-P'AP=\begin{pmatrix}
-8&0&0\\
-0&2&0\\
-0&0&2
-\end{pmatrix}.
-$$
-
-**注**　上述方法也适用于 Hermite 矩阵。此时取标准正交特征向量组成酉矩阵 $P$，相应的对角阵为 $\overline{P'}AP=P^*AP$。
-
-> [!note]- Remark
-> 1. 原稿中把「标准正交基」简写为「正交基」，严格来说须是**标准**正交基（单位正交基），其过渡矩阵才满足 $P^* P = I_n$；若仅仅两两正交而长度不一，过渡矩阵只是酉阵乘以对角缩放阵。
-> 2. 注意对比本章第 1 节与本节的两种对角化：[[01 Hermite 矩阵的复相合对角化与正定判据|复相合对角化]]只要求可逆阵 $C$ 满足 $C^* A C = \Lambda$，对角元不是特征值（只有正负个数与原阵相同）；本节的**酉对角化**要求变换矩阵 $P$ 为**酉矩阵**（$P^* = P^{-1}$），因此 $P^* A P = P^{-1} A P$ 同时是复相合又是相似变换，对角元恰好就是 $A$ 的全部特征值。
-
 ## 直观理解
 
 实对称矩阵（如三维刚体的惯量张量、弹性力学中的应力张量、二次曲面方程的系数阵）都有一个共同的几何特征：总能找到一组**互相垂直的主轴**（标准正交基），沿着每根主轴，算子仅仅做纯实数倍的拉伸或压缩，既没有剪切，也没有复相位旋转。Hermite 阵与自伴随算子正是把这一「实主轴拉伸」图景从 $\mathbb{R}^n$ 推广到了 $\mathbb{C}^n$。
 
 举一个二阶复 Hermite 阵的例子：$A = \begin{pmatrix}1 & i \\ -i & 1\end{pmatrix}$。其特征多项式为 $(\lambda-1)^2 - 1 = \lambda(\lambda-2)$，特征值为实数 $\lambda_1=2, \lambda_2=0$。求得单位特征向量 $p_1 = \frac{1}{\sqrt{2}}\begin{pmatrix}1 \\ -i\end{pmatrix}$ 与 $p_2 = \frac{1}{\sqrt{2}}\begin{pmatrix}1 \\ i\end{pmatrix}$，核验内积 $(p_1, p_2) = \frac{1}{2}(1\cdot 1 + (-i)\overline{i}) = \frac{1}{2}(1-1)=0$，正交！令 $P=(p_1,p_2)$，便有 $P^* A P = \operatorname{diag}(2, 0)$。
 
-## 这个定理揭示了什么
-
 - **自伴随算子与实数的深层类比**：若把线性算子的伴随 $\varphi\mapsto\varphi^*$ 比作复数的共轭 $z\mapsto\overline{z}$，那么自伴随条件 $\varphi^*=\varphi$ 对应实数条件 $\overline{z}=z$。本定理证明了这一类比不止停留在形式上：自伴随算子的谱完全落在实轴 $\mathbb{R}$ 上，并且它绝不会出现任何非平凡的 Jordan 块（几何重数恒等于代数重数）。
 - **物理含义**：在量子力学中，所有可观测量（位置、动量、能量、角动量）均由自伴随算子表示，正是本定理保证了测量结果（特征值）必然为实数，且不同测量结果的本征态彼此正交并张成完备态空间。
 
-## 证明思路
-
-1. **过渡矩阵为酉矩阵**：将新标准正交基按旧基展开，直接计算内积矩阵即得 $P^* P = I_n$。
-2. **特征值为实数**：对 $\varphi(\alpha)=\lambda\alpha$（$\alpha\ne 0$），在 $(\varphi(\alpha),\alpha)$ 中把 $\varphi$ 移到右边，两相比较立得 $\lambda=\overline{\lambda}$。
-3. **不同特征值对应的特征子空间正交**：对 $\varphi(\alpha)=\lambda_1\alpha$ 与 $\varphi(\beta)=\lambda_2\beta$，同样把 $\varphi$ 从左移到右，得 $(\lambda_1-\lambda_2)(\alpha,\beta)=0$。
-4. **完全正交直和分解（酉对角化）**：对空间维数 $n$ 施数学归纳法。在复数域上 $\varphi$ 必有特征值 $\lambda$（实数）及单位特征向量 $e_1$；令 $U=\operatorname{span}\{e_1\}$，由[[03 伴随算子与不变子空间的正交对偶|不变子空间的正交对偶]]与 $\varphi^*=\varphi$，正交补 $U^\perp$ 仍是 $\varphi$-不变子空间且 $\varphi|_{U^\perp}$ 仍自伴随，归纳即得整组标准正交特征基。
-
-## 补证
+## proof
 
 ### Proposition：标准正交基的过渡矩阵为酉矩阵
 
@@ -187,12 +87,115 @@ $$
 > [!note]- Remark
 > **实对称矩阵的实正交对角化**：若 $A$ 为实对称矩阵，Step 1 已经保证它在 $\mathbb{C}$ 上的特征值全为**实数** $\mu_1\in\mathbb{R}$。因此齐次实线性方程组 $(A-\mu_1 I)x=0$ 必有**实非零解** $e_1\in\mathbb{R}^n$！于是整个归纳过程可以完全停留在实欧氏空间 $\mathbb{R}^n$ 中进行，最终得到**实正交矩阵** $Q$ 使得 $Q^T A Q = \Lambda$。
 
-## 回看证明
+## 证明的直观思路
+
+1. **过渡矩阵为酉矩阵**：将新标准正交基按旧基展开，直接计算内积矩阵即得 $P^* P = I_n$。
+2. **特征值为实数**：对 $\varphi(\alpha)=\lambda\alpha$（$\alpha\ne 0$），在 $(\varphi(\alpha),\alpha)$ 中把 $\varphi$ 移到右边，两相比较立得 $\lambda=\overline{\lambda}$。
+3. **不同特征值对应的特征子空间正交**：对 $\varphi(\alpha)=\lambda_1\alpha$ 与 $\varphi(\beta)=\lambda_2\beta$，同样把 $\varphi$ 从左移到右，得 $(\lambda_1-\lambda_2)(\alpha,\beta)=0$。
+4. **完全正交直和分解（酉对角化）**：对空间维数 $n$ 施数学归纳法。在复数域上 $\varphi$ 必有特征值 $\lambda$（实数）及单位特征向量 $e_1$；令 $U=\operatorname{span}\{e_1\}$，由[[03 伴随算子与不变子空间的正交对偶|不变子空间的正交对偶]]与 $\varphi^*=\varphi$，正交补 $U^\perp$ 仍是 $\varphi$-不变子空间且 $\varphi|_{U^\perp}$ 仍自伴随，归纳即得整组标准正交特征基。
+
+## 复盘
 
 - **归纳降阶的关键闭环**：本节证明的真正核心只有一句话——「自伴随性让一维不变子空间的正交补自动仍是不变子空间」。下一章的[[01 正规算子的基本性质与 Schur 三角化定理|正规算子与 Schur 定理]]正是将这一机制推向极致的产物：对一般矩阵只需保留单侧不变子空间即可做到上三角化，而对正规算子则能像自伴随算子一样完整对角化。
 - **对比一般矩阵**：一般矩阵即便在 $\mathbb{C}$ 上也可能无法对角化（参见第 3 章[[05 Jordan 标准型与矩阵多项式函数|Jordan 标准型]]），而 Hermite 条件彻底消灭了所有高阶 Jordan 块。
 
-## 自检
+## 应用和例子
+
+### 实对称矩阵的正交对角化
+
+求正交矩阵 $P$，使 $P'AP$ 为对角阵，其中
+
+$$
+A=\begin{pmatrix}
+4&2&2\\
+2&4&2\\
+2&2&4
+\end{pmatrix}.
+$$
+
+这里的撇号表示转置。
+
+**Step 1**　求特征值和特征向量。
+
+$$
+\begin{aligned}
+|\lambda I-A|
+&=\begin{vmatrix}
+\lambda-4&-2&-2\\
+-2&\lambda-4&-2\\
+-2&-2&\lambda-4
+\end{vmatrix}\\
+&=(\lambda-8)(\lambda-2)^2.
+\end{aligned}
+$$
+
+因此 $\lambda_1=8$，$\lambda_2=\lambda_3=2$。分别解齐次线性方程组 $(\lambda I-A)x=0$。
+
+当 $\lambda=8$ 时，三个分量相等，取基础解系
+
+$$
+\eta_1=(1,1,1)'.
+$$
+
+当 $\lambda=2$ 时，方程组化为 $x_1+x_2+x_3=0$，取基础解系
+
+$$
+\eta_2=(-1,1,0)',\qquad \eta_3=(-1,0,1)'.
+$$
+
+**Step 2**　只对同一特征值下的两个向量做正交化。
+
+实对称矩阵属于不同特征值的特征向量必正交，所以 $\eta_1$ 已经垂直于 $\eta_2,\eta_3$。但 $\eta_2'\eta_3=1$，后两个向量还不垂直。用 Gram–Schmidt 方法，从 $\eta_3$ 中减去它在 $\eta_2$ 上的投影，得
+
+$$
+\begin{aligned}
+\xi_2&=\eta_2=(-1,1,0)',\\
+\xi_3&=\eta_3-\frac{\eta_2'\eta_3}{\eta_2'\eta_2}\eta_2\\
+&=\eta_3-\frac12\eta_2
+=\left(-\frac12,-\frac12,1\right)'.
+\end{aligned}
+$$
+
+**Step 3**　把三个向量单位化，按列排成 $P$。
+
+将 $\eta_1,\xi_2,\xi_3$ 化为单位向量，得到
+
+$$
+\begin{aligned}
+v_1&=\left(\frac1{\sqrt3},\frac1{\sqrt3},\frac1{\sqrt3}\right)',\\
+v_2&=\left(-\frac1{\sqrt2},\frac1{\sqrt2},0\right)',\\
+v_3&=\left(-\frac1{\sqrt6},-\frac1{\sqrt6},\frac2{\sqrt6}\right)'.
+\end{aligned}
+$$
+
+令
+
+$$
+P=(v_1,v_2,v_3)=
+\begin{pmatrix}
+\frac1{\sqrt3}&-\frac1{\sqrt2}&-\frac1{\sqrt6}\\[5pt]
+\frac1{\sqrt3}&\frac1{\sqrt2}&-\frac1{\sqrt6}\\[5pt]
+\frac1{\sqrt3}&0&\frac2{\sqrt6}
+\end{pmatrix}.
+$$
+
+由 $Av_1=8v_1$、$Av_2=2v_2$、$Av_3=2v_3$ 以及 $P'P=I$，得
+
+$$
+P'AP=\begin{pmatrix}
+8&0&0\\
+0&2&0\\
+0&0&2
+\end{pmatrix}.
+$$
+
+**注**　上述方法也适用于 Hermite 矩阵。此时取标准正交特征向量组成酉矩阵 $P$，相应的对角阵为 $\overline{P'}AP=P^*AP$。
+
+> [!note]- Remark
+> 1. 原稿中把「标准正交基」简写为「正交基」，严格来说须是**标准**正交基（单位正交基），其过渡矩阵才满足 $P^* P = I_n$；若仅仅两两正交而长度不一，过渡矩阵只是酉阵乘以对角缩放阵。
+> 2. 注意对比本章第 1 节与本节的两种对角化：[[01 Hermite 矩阵的复相合对角化与正定判据|复相合对角化]]只要求可逆阵 $C$ 满足 $C^* A C = \Lambda$，对角元不是特征值（只有正负个数与原阵相同）；本节的**酉对角化**要求变换矩阵 $P$ 为**酉矩阵**（$P^* = P^{-1}$），因此 $P^* A P = P^{-1} A P$ 同时是复相合又是相似变换，对角元恰好就是 $A$ 的全部特征值。
+
+**练习**
 
 1. 既然 Hermite 矩阵 $A$ 总能酉相似于实对角阵 $\Lambda = P^* A P$，是否任何特征值全为实数的矩阵都是 Hermite 矩阵？
 
@@ -203,4 +206,4 @@ $$
 > 不是。例如 $A = \begin{pmatrix}1 & 1 \\ 0 & 2\end{pmatrix}$ 或 $B = \begin{pmatrix}1 & 1 \\ 0 & 1\end{pmatrix}$，特征值全为实数，但显然不是 Hermite 矩阵。准确刻画是：**正规矩阵**（满足 $A^* A = A A^*$）且特征值全为实数，才等价于 Hermite 矩阵（见下一章[[05 正定算子与半正定平方根的唯一性|第 5 章第 5 节]]）。
 
 ---
-[[05 矩阵的 QR 分解|上一页]]　·　[[线性代数导读|线性代数目录]]　·　[[01 正规算子的基本性质与 Schur 三角化定理|下一页]]　·　[线性代数.docx](file:///C:/Users/djh/Desktop/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0.docx)
+[[05 矩阵的 QR 分解|上一页]]　·　[[线性代数导读|线性代数目录]]　·　[[01 正规算子的基本性质与 Schur 三角化定理|下一页]]

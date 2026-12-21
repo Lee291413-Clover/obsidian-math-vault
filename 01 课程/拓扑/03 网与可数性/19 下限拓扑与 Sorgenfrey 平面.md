@@ -8,15 +8,13 @@ tags:
 来源: 补充推论与讲解
 ---
 
+## 命题
+
 记 $S$ 为实线上的下限拓扑空间，基为半开区间 $[a,b)$。它可分且 Lindelöf，却不第二可数。两个这样的空间相乘得到的 Sorgenfrey 平面 $S^2$ 甚至不 Lindelöf。
 
-## 证明思路
+## proof
 
-半开区间的左端点无法再向左延伸，因此任何基都必须包含不可数个集合。但在验证 Lindelöf 性时，只需先去掉每个半开区间的左端点，便可借助通常实线的第二可数性选出可数子覆盖，关键在于证明未被覆盖的左端点至多有可数个。到了平面 $S^2$ 中，两个坐标都只能向右上方延伸，反对角线上的点恰好可以彼此孤立。
-
-## 证明
-
-**Step 1（$S$ 可分但不第二可数）**　有理数集 $\mathbb Q$ 与每个非空基本开集 $[a,b)$ 相交，故 $S$ 可分。反之，设 $\mathcal B$ 是 $S$ 的任一组基；对每个 $x\in\mathbb R$ 嵌入一个基成员到 $[x,x+1)$ 中，其最小元唯一锁定 $x$：
+**Step 1**　（$S$ 可分但不第二可数）　有理数集 $\mathbb Q$ 与每个非空基本开集 $[a,b)$ 相交，故 $S$ 可分。反之，设 $\mathcal B$ 是 $S$ 的任一组基；对每个 $x\in\mathbb R$ 嵌入一个基成员到 $[x,x+1)$ 中，其最小元唯一锁定 $x$：
 
 $$
 \forall\,x\in\mathbb R,\ \exists\,B_x\in\mathcal B:\quad x\in B_x\subseteq [x,x+1) \implies \min B_x = x.
@@ -24,7 +22,7 @@ $$
 
 从而 $x\neq y \implies B_x\neq B_y$，即映射 $x\mapsto B_x$ 为单射，故 $|\mathcal B|\ge|\mathbb R|>\aleph_0$，$S$ 不是第二可数空间。
 
-**Step 2（$S$ 是 Lindelöf 空间）**　任给 $S$ 的开覆盖 $\mathcal U$，对每个 $x\in\mathbb R$ 选取 $[x,b_x)$（$b_x>x$）含于某个 $U_x\in\mathcal U$。先去掉左端点得到通常实线的开集 $O$，利用通常实线的第二可数性选出可数子集 $C$：
+**Step 2**　（$S$ 是 Lindelöf 空间）　任给 $S$ 的开覆盖 $\mathcal U$，对每个 $x\in\mathbb R$ 选取 $[x,b_x)$（$b_x>x$）含于某个 $U_x\in\mathcal U$。先去掉左端点得到通常实线的开集 $O$，利用通常实线的第二可数性选出可数子集 $C$：
 
 $$
 O := \bigcup_{x\in\mathbb R}(x,b_x) = \bigcup_{x\in C}(x,b_x), \qquad C\subseteq\mathbb R,\quad |C|\le\aleph_0.
@@ -44,7 +42,7 @@ $$
 
 即 $\{U_x:x\in C\cup E\}$ 是 $\mathcal U$ 的可数子覆盖。
 
-**Step 3（$S^2$ 不是 Lindelöf 空间）**　在 $S^2$ 中取反对角线 $D=\{(x,-x):x\in\mathbb R\}$。$D$ 在通常平面 $\mathbb R^2$ 中闭，而 $S^2$ 的拓扑更细，故 $D$ 在 $S^2$ 中仍为闭集。进一步，每个基本开矩形 $[x,x+1)\times[-x,-x+1)$ 在 $D$ 上只截出单点：
+**Step 3**　（$S^2$ 不是 Lindelöf 空间）　在 $S^2$ 中取反对角线 $D=\{(x,-x):x\in\mathbb R\}$。$D$ 在通常平面 $\mathbb R^2$ 中闭，而 $S^2$ 的拓扑更细，故 $D$ 在 $S^2$ 中仍为闭集。进一步，每个基本开矩形 $[x,x+1)\times[-x,-x+1)$ 在 $D$ 上只截出单点：
 
 $$
 \bigl([x,x+1)\times[-x,-x+1)\bigr)\cap D = \{(x,-x)\} \qquad (\forall\,x\in\mathbb R).
@@ -54,7 +52,11 @@ $$
 
 因此 $D$ 是不可数的离散闭子空间，不满足 Lindelöf 性；由[[17 Lindelöf 空间的闭子空间|Lindelöf 空间的闭子空间]]可知 $S^2$ 也不是 Lindelöf 空间。
 
-## 回看证明
+## 证明的直观思路
+
+半开区间的左端点无法再向左延伸，因此任何基都必须包含不可数个集合。但在验证 Lindelöf 性时，只需先去掉每个半开区间的左端点，便可借助通常实线的第二可数性选出可数子覆盖，关键在于证明未被覆盖的左端点至多有可数个。到了平面 $S^2$ 中，两个坐标都只能向右上方延伸，反对角线上的点恰好可以彼此孤立。
+
+## 复盘
 
 具体验证 Step 3 中的交集：若 $(t,-t)\in[x,x+1)\times[-x,-x+1)$，则同时有 $t\ge x$ 与 $-t\ge -x$（即 $t\le x$），故必有 $t=x$。取全体这类开矩形，再并上开集 $S^2\setminus D$，就显式构造出了 $S^2$ 的一个没有可数子覆盖的开覆盖。
 

@@ -6,6 +6,7 @@ tags:
 顺序: 234
 出处: 实分析.docx
 原稿段: '1351'
+原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
 **Definition:** locally compact space $\forall x$ $\exists K\supset U(x)$
@@ -19,4 +20,4 @@ tags:
 给 $\mathbb Q$ 赋以通常的子空间拓扑。若 $K$ 是 $q\in\mathbb Q$ 的紧邻域，则它必包含某个 $(q-r,q+r)\cap\mathbb Q$。由于包含映射 $\mathbb Q\hookrightarrow\mathbb R$ 连续，$K$ 在 $\mathbb R$ 中也紧，从而必为闭集，因此必须包含该区间内有理数在 $\mathbb R$ 中的全部极限点（包括无理数），矛盾。由此可见，$\mathbb Q$ 虽每点都有有界邻域，却并非局部紧空间。
 
 ---
-[[07 紧空间上的连续双射|上一页]]　·　[[实分析导读|实分析目录]]　·　[[09 局部紧 Hausdorff 空间的紧邻域收缩|下一页]]　·　[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)
+[[07 紧空间上的连续双射|上一页]]　·　[[实分析导读|实分析目录]]　·　[[09 局部紧 Hausdorff 空间的紧邻域收缩|下一页]]

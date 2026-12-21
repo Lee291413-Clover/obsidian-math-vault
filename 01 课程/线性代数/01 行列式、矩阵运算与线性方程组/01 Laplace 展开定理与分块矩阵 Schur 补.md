@@ -10,7 +10,10 @@ aliases:
 顺序: 1
 出处: 线性代数.docx
 原稿段: 1–10
+原稿链接: "[线性代数.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0.docx)"
 ---
+
+## 命题
 
 **Laplace 定理：** 设 $A=(a_{ij})$ 为 $n\times n$ 矩阵。取定 $k$ 个行指标 $1\le i_{1}<i_{2}<\cdots<i_{k}\le n$ 与 $k$ 个列指标 $1\le j_{1}<j_{2}<\cdots<j_{k}\le n$，其 $k$ 阶子式记为
 
@@ -47,17 +50,13 @@ $$
 
 当矩阵呈分块上三角形式 $\begin{pmatrix}A&B\\0&D\end{pmatrix}$ 时，按前 $m$ 行作 Laplace 展开，只有选定前 $m$ 列的唯一一项非零，立即得到 $|A||D|$。Schur 补公式则是用块初等行变换把左下角 $C$ 消为零，从而回到分块上三角情形。
 
-## 核心结构
-
 Laplace 展开的深层本质在于置换群 $S_n$ 的陪集分解：固定前 $k$ 个行号后，每个 $n$ 元置换 $\sigma\in S_n$ 都唯一拆分为「从 $\{1,\dots,n\}$ 中选出 $k$ 个列号的子集选择」以及「这两个互补子集内部的独立置换」。外代数的观点下，这对应于把 $\bigwedge^n V$ 视为 $\bigwedge^k V\wedge \bigwedge^{n-k} V$。
 
-## 证明思路
+## proof
 
-先证明 Laplace 展开定理：通过行列置换把指定的 $k$ 行和 $k$ 列分别移至左上角，将 $S_n$ 中的全部 $n!$ 个置换按前 $k$ 行所取的列指标集合 $J=\{j_1<\dots<j_k\}$ 分组，核对每组内部的符号恰好等于子式与代数余子式乘积的符号。再证明 Schur 补推论：先由 Laplace 展开验证分块三角阵行列式等于对角块行列式之积，再用单位分块三角阵左乘消去非对角块，参见[[Schur 补与分块行列式消元]]。
+### Laplace 展开定理
 
-## 补证 · Laplace 展开定理
-
-**Step 1（按列指标子集拆分置换和）**
+**Step 1**　（按列指标子集拆分置换和）
 
 记 $I=\{i_1<\dots<i_k\}$，其补集按升序排为 $I'=\{i'_1<\dots<i'_{n-k}\}$。由行列式定义，
 
@@ -71,7 +70,7 @@ $$
 |A|=\sum_{1\le j_1<\cdots<j_k\le n}\sum_{\sigma\in\mathcal{S}(J)}\operatorname{sgn}(\sigma)\left(\prod_{s=1}^{k}a_{i_s,\sigma(i_s)}\right)\left(\prod_{t=1}^{n-k}a_{i'_t,\sigma(i'_t)}\right).
 $$
 
-**Step 2（计算固定子集 $J$ 的置换符号）**
+**Step 2**　（计算固定子集 $J$ 的置换符号）
 
 对 $\sigma\in\mathcal{S}(J)$，存在唯一的 $\alpha\in S_k$ 与 $\beta\in S_{n-k}$ 满足 $\sigma(i_s)=j_{\alpha(s)}$（$1\le s\le k$）且 $\sigma(i'_t)=j'_{\beta(t)}$（$1\le t\le n-k$）。定义置换 $\pi_I,\pi_J\in S_n$ 将 $(1,\dots,n)$ 分别映至 $(i_1,\dots,i_k,i'_1,\dots,i'_{n-k})$ 与 $(j_1,\dots,j_k,j'_1,\dots,j'_{n-k})$，再令 $\alpha\oplus\beta\in S_n$ 在前 $k$ 个位置按 $\alpha$ 作用、在后 $n-k$ 个位置按 $\beta$ 作用，则
 
@@ -96,7 +95,7 @@ $$
 \end{aligned}
 $$
 
-**Step 3（分离求和得到按行与按列展开）**
+**Step 3**　（分离求和得到按行与按列展开）
 
 将 Step 2 的符号关系代回 Step 1，内层求和关于 $\alpha\in S_k$ 和 $\beta\in S_{n-k}$ 完全分离：
 
@@ -112,9 +111,9 @@ $$
 
 对转置矩阵 $A^T$ 应用按行展开公式，由 $|A^T|=|A|$ 以及转置互换子式的行、列指标，立即得到按 $k$ 列展开的公式。
 
-## 补证 · 分块矩阵的 Schur 补公式
+### 分块矩阵的 Schur 补公式
 
-**Step 1（分块上三角阵的行列式）**
+**Step 1**　（分块上三角阵的行列式）
 
 先考虑分块上三角阵 $M=\begin{pmatrix}A&B\\0&D\end{pmatrix}$。对 $M$ 按前 $m$ 行作 Laplace 展开，若所选 $m$ 个列指标中只要有一个大于 $m$，则余子式所在的后 $n$ 行中必然包含至少一列来自前 $m$ 列的全零列，导致对应 $(n\times n)$ 余子式为零。故唯有 $J=\{1,\dots,m\}$ 一项可能非零，其符号为 $(-1)^{2(1+\cdots+m)}=1$，于是
 
@@ -124,7 +123,7 @@ $$
 
 同理，对分块下三角阵亦有 $\begin{vmatrix}A&0\\C&D\end{vmatrix}=|A||D|$。
 
-**Step 2（块初等消元与矩阵乘积行列式）**
+**Step 2**　（块初等消元与矩阵乘积行列式）
 
 当 $A$ 可逆时，用分块下三角阵左乘消去左下块 $C$：
 
@@ -148,11 +147,17 @@ $$
 
 两边取行列式即得 $\begin{vmatrix}A&B\\C&D\end{vmatrix}=|D|\left|A-BD^{-1}C\right|$。
 
-## 回看证明
+## 证明的直观思路
+
+先证明 Laplace 展开定理：通过行列置换把指定的 $k$ 行和 $k$ 列分别移至左上角，将 $S_n$ 中的全部 $n!$ 个置换按前 $k$ 行所取的列指标集合 $J=\{j_1<\dots<j_k\}$ 分组，核对每组内部的符号恰好等于子式与代数余子式乘积的符号。再证明 Schur 补推论：先由 Laplace 展开验证分块三角阵行列式等于对角块行列式之积，再用单位分块三角阵左乘消去非对角块，参见[[Schur 补与分块行列式消元]]。
+
+## 复盘
 
 Laplace 展开的证明依赖两条基本事实：置换群按子集像的不交分解，以及置换复合的符号同态性（参见[[10 群同态的核与像]]）。而在推论的证明中，真正省力的做法是用块初等矩阵做一次线性消元，把一般分块阵化归为分块三角阵，这一思想在后续证明[[02 Cauchy–Binet 公式与子式乘积|Cauchy–Binet 公式]]以及建立[[Schur 补与分块行列式消元]]中都会反复出现。
 
-## 自检
+## 应用和例子
+
+**练习**
 
 设 $A\in M_{m\times n},B\in M_{n\times m}$。利用 Schur 补公式比较 $\begin{vmatrix}I_m&-A\\B&I_n\end{vmatrix}$ 的两种展开，你能得到什么关于 $|I_m+AB|$ 与 $|I_n+BA|$ 的恒等式？
 
@@ -166,4 +171,4 @@ Laplace 展开的证明依赖两条基本事实：置换群按子集像的不交
 > $$
 
 ---
-[[线性代数导读|线性代数目录]]　·　[[02 Cauchy–Binet 公式与子式乘积|下一页]]　·　[线性代数.docx](file:///C:/Users/djh/Desktop/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0.docx)
+[[线性代数导读|线性代数目录]]　·　[[02 Cauchy–Binet 公式与子式乘积|下一页]]

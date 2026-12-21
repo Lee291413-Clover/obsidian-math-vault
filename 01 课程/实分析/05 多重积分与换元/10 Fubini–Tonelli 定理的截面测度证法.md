@@ -8,7 +8,10 @@ tags:
 出处: 实分析.docx
 原稿段: 937–943
 同一原稿另引: 930–935
+原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
+
+## 命题
 
 Fubini-Tonelli Theorem: $\sigma$ -finite $(X,\mathcal{M},\mu)$ and $(Y,\mathcal{N},\nu)$
 
@@ -28,11 +31,7 @@ a.e.-defined $g(x)=\int f_{x}d\nu\in L^{1}(\mu)$ , $h(y)=\int f^{y}d\mu\in L^{1}
 
 原稿把[[08 Tonelli 定理|Tonelli 定理]]和[[09 Fubini 定理|Fubini 定理]]的证明写在一起。前半段解决非负情形，后半段说明如何在允许正负和复值时避免无穷减无穷。
 
-## 证明思路
-
-先将指示函数的累次积分化为集合的截面测度，直接援引截面测度定理；再经由非负简单函数推广到一般非负可测函数（Tonelli）；最后借绝对可积性确保实部与虚部的正负部分积分皆有限，从而可以相减（Fubini）。
-
-## Proof:
+## proof
 
 **Step 1**
 
@@ -79,9 +78,15 @@ use Tonelli´s results on every part.
 > [!note]- Remark
 > 对 $f\in L^1$，先对 $|f|$ 应用已证的 Tonelli 定理，知 $x\mapsto\int_Y|f_x|\,d\nu$ 在 $X$ 上可积，因而几乎处处有限（即 $f_x\in L^1(\nu)$ a.e.），且内层积分的模受其控制。再将 $f$ 分解为 $u^+-u^-+i(v^+-v^-)$ 并对四项分别应用 Tonelli 定理，因四项积分均有限，可放心作线性组合；另一方向同理。
 
-## 为什么要用三次单调收敛
+## 证明的直观思路
+
+先将指示函数的累次积分化为集合的截面测度，直接援引截面测度定理；再经由非负简单函数推广到一般非负可测函数（Tonelli）；最后借绝对可积性确保实部与虚部的正负部分积分皆有限，从而可以相减（Fubini）。
+
+## 复盘
+
+### 为什么要用三次单调收敛
 
 三次单调收敛作用在三个不同的空间上：先在 $Y$ 上固定 $x$，由 $(s_n)_x\uparrow f_x$ 推出内层积分 $g_n(x)\uparrow g(x)$（同时确立 $g$ 的可测性）；再在 $X$ 上将 $g_n\uparrow g$ 的极限移出积分号；最后在 $X\times Y$ 上将 $\int s_n\,d(\mu\times\nu)$ 还原为 $\int f\,d(\mu\times\nu)$。若漏掉第一次，第二步所需的 $g_n\uparrow g$ 便失去依据。
 
 ---
-[[09 Fubini 定理|上一页]]　·　[[实分析导读|实分析目录]]　·　[[11 完备乘积与欧氏空间的截面|下一页]]　·　[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)
+[[09 Fubini 定理|上一页]]　·　[[实分析导读|实分析目录]]　·　[[11 完备乘积与欧氏空间的截面|下一页]]

@@ -19,7 +19,11 @@ aliases:
 专题序号: 6
 专题内顺序: 4
 专题内总数: 4
+顺序: 230
+原稿链接: "[数分.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E6%95%B0%E5%88%86.docx)"
 ---
+
+## 命题
 
 Vitali收敛定理: $p\in[0,\infty)$ , $f_{n}\in L^{p}$ , $f_{n}\to f$ a.e.,then $\lim||f_{n}-f||_{p}=0$ iff
 
@@ -38,11 +42,7 @@ ii): $\{|f_{n}|^{p}\}$ is tight: $\forall\varepsilon>0\exists\mu(A)<\infty$ such
 
 ![[07 数学插图/数学分析专题/数析-07-04 相同的积分可以集中也可以移向远处.svg]]
 
-## 证明思路
-
-将 $u_n=|f_n|^p$ 与 $v_n=|f_n-f|^p$ 都视为 $L^1$ 中的非负函数，利用基本不等式在 $u_n$ 与 $v_n$ 之间互相传递一致可积性与紧性，最后对几乎处处趋于 $0$ 的 $v_n$ 应用 $L^1$ 版本的[[28 Vitali 收敛定理|Vitali 收敛定理]]即可。
-
-## 补证
+## proof
 
 记 $u_n:=|f_n|^p$、$v_n:=|f_n-f|^p$ 与 $C_p:=\max(1,2^{p-1})$，由幂函数的次加性可得双向控制：
 
@@ -50,7 +50,7 @@ $$
 u_n \le C_p\bigl(v_n + |f|^p\bigr), \qquad v_n \le C_p\bigl(u_n + |f|^p\bigr).
 $$
 
-**Step 1（必要性）**　设 $\int_X v_n\to 0$。任给 $\varepsilon>0$，取 $N$ 使对一切 $n\ge N$ 有 $C_p\int_X v_n<\varepsilon/2$；再由 $|f|^p\in L^1$ 选取 $\delta_0>0$ 与有限测度集 $A_0$，使 $\mu(E)<\delta_0\Rightarrow C_p\int_E|f|^p<\varepsilon/2$ 且 $C_p\int_{X\setminus A_0}|f|^p<\varepsilon/2$。于是对一切 $n\ge N$：
+**Step 1**　（必要性）　设 $\int_X v_n\to 0$。任给 $\varepsilon>0$，取 $N$ 使对一切 $n\ge N$ 有 $C_p\int_X v_n<\varepsilon/2$；再由 $|f|^p\in L^1$ 选取 $\delta_0>0$ 与有限测度集 $A_0$，使 $\mu(E)<\delta_0\Rightarrow C_p\int_E|f|^p<\varepsilon/2$ 且 $C_p\int_{X\setminus A_0}|f|^p<\varepsilon/2$。于是对一切 $n\ge N$：
 
 $$
 \int_E u_n \le C_p\int_X v_n + C_p\int_E |f|^p < \varepsilon, \qquad \int_{X\setminus A_0} u_n \le C_p\int_X v_n + C_p\int_{X\setminus A_0} |f|^p < \varepsilon.
@@ -58,7 +58,7 @@ $$
 
 对前有限项 $u_1,\dots,u_{N-1}\in L^1$ 各自取小集阈值 $\delta_k$ 与有限测度集 $A_k$，令 $\delta=\min_{0\le k<N}\delta_k$、$A=\bigcup_{k=0}^{N-1}A_k$，即得整列 $\{u_n\}$ 的一致可积性与紧性。
 
-**Step 2（验证 $f\in L^p$）**　反向证明时若未事先假定 $f\in L^p$，先由紧性取有限测度集 $A$ 使 $\sup_n\int_{X\setminus A}u_n\le 1$；再由一致可积性取 $\delta>0$ 使 $\mu(E)<\delta\Rightarrow\sup_n\int_E u_n\le 1$。在有限测度集 $A$ 上用 Egorov 定理挖去测度小于 $\delta$ 的 $E$，使 $f_n\rightrightarrows f$ 于 $A\setminus E$，从而存在 $N$ 使对一切 $n\ge N$ 在 $A\setminus E$ 上 $|f_n-f_N|\le 1$。将全空间拆为三块估计：
+**Step 2**　（验证 $f\in L^p$）　反向证明时若未事先假定 $f\in L^p$，先由紧性取有限测度集 $A$ 使 $\sup_n\int_{X\setminus A}u_n\le 1$；再由一致可积性取 $\delta>0$ 使 $\mu(E)<\delta\Rightarrow\sup_n\int_E u_n\le 1$。在有限测度集 $A$ 上用 Egorov 定理挖去测度小于 $\delta$ 的 $E$，使 $f_n\rightrightarrows f$ 于 $A\setminus E$，从而存在 $N$ 使对一切 $n\ge N$ 在 $A\setminus E$ 上 $|f_n-f_N|\le 1$。将全空间拆为三块估计：
 
 $$
 \begin{aligned}
@@ -73,19 +73,27 @@ $$
 \int_X |f|^p \le \liminf_{n\to\infty}\int_X u_n < \infty \implies f\in L^p.
 $$
 
-**Step 3（充分性）**　既然 $f\in L^p$，由第二个控制不等式知 $\{v_n\}$ 同样满足一致可积性与紧性，且 $v_n\to 0$ 几乎处处；应用 $L^1$ 版本的[[28 Vitali 收敛定理|Vitali 收敛定理]]即得
+**Step 3**　（充分性）　既然 $f\in L^p$，由第二个控制不等式知 $\{v_n\}$ 同样满足一致可积性与紧性，且 $v_n\to 0$ 几乎处处；应用 $L^1$ 版本的[[28 Vitali 收敛定理|Vitali 收敛定理]]即得
 
 $$
 \lim_{n\to\infty}\int_X |f_n-f|^p = \lim_{n\to\infty}\int_X v_n = 0.
 $$
 
-## 怎样往下检验
+## 证明的直观思路
+
+将 $u_n=|f_n|^p$ 与 $v_n=|f_n-f|^p$ 都视为 $L^1$ 中的非负函数，利用基本不等式在 $u_n$ 与 $v_n$ 之间互相传递一致可积性与紧性，最后对几乎处处趋于 $0$ 的 $v_n$ 应用 $L^1$ 版本的[[28 Vitali 收敛定理|Vitali 收敛定理]]即可。
+
+## 复盘
+
+要控制 $\int |f_n-f|^p$，先区分两种可能的损失。函数值可能在小集合上变得很大，也可能向远处移动。前者需要一致可积性，后者在无限测度空间上还需紧性。
+
+## 补充
+
+### 怎样往下检验
 
 分别见[[一致可积性的高次矩判别（分析版）|一致可积性的高次矩判别（分析版）]]和[[紧性的控制函数与权重判别（分析版）|紧性的控制函数与权重判别（分析版）]]。
 
----
+> [[00 函数列与函数项级数总览|07 · 函数列与函数项级数]]　›　[[00 函数列与函数项级数总览#06 · 一致可积性、紧性与积分收敛|一致可积性、紧性与积分收敛]]　·　专题内顺序 **04 / 04**
 
-> **知识大类**　[[00 函数列与函数项级数总览|07 · 函数列与函数项级数]]
-> **所属专题**　[[00 函数列与函数项级数总览#06 · 一致可积性、紧性与积分收敛|一致可积性、紧性与积分收敛]]　·　专题内顺序 **04 / 04**
-> **专题路线**　上一篇：[[紧性的控制函数与权重判别（分析版）|03 · 紧性的控制函数与权重判别（分析版）]]　｜　下一篇：—　｜　[[数学分析导读|返回专题地图]]
-> **原稿**　[数分.docx](file:///C:/Users/djh/Desktop/%E6%95%B0%E5%88%86.docx)
+---
+[[紧性的控制函数与权重判别（分析版）|上一页]]　·　[[数学分析导读|数学分析导读]]

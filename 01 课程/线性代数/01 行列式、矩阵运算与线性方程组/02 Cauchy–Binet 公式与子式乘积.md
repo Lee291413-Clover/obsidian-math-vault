@@ -9,7 +9,10 @@ aliases:
 顺序: 2
 出处: 线性代数.docx
 原稿段: 13–22
+原稿链接: "[线性代数.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0.docx)"
 ---
+
+## 命题
 
 **Cauchy–Binet 公式：** 设 $A$ 为 $m\times n$ 矩阵，$B$ 为 $n\times m$ 矩阵，则乘积方阵 $AB$ 的行列式满足：
 
@@ -47,8 +50,6 @@ $$
 
 这正是高维空间的 **Pythagoras 定理**：$m$ 个向量在 $\mathbb{R}^n$ 中张成的 $m$ 维平行多面体的体积平方（Gram 行列式 $|AA^T|$），等于它在所有 $\binom{n}{m}$ 个 $m$ 维坐标超平面上的正交投影体积平方之和。当 $m=1$ 时，它化为向量模长公式 $\|\mathbf{a}\|^2=\sum_{j=1}^n a_j^2$；当 $m=2,n=3$ 时，化为 Lagrange 恒等式 $\|\mathbf{u}\times\mathbf{v}\|^2=\|\mathbf{u}\|^2\|\mathbf{v}\|^2-(\mathbf{u}\cdot\mathbf{v})^2$。
 
-## 核心结构
-
 若把 $A$ 的所有 $r$ 阶子式按字典序排成 $\binom{m}{r}\times\binom{n}{r}$ 矩阵 $C_r(A)$（称为 $A$ 的 $r$ 阶**复合矩阵**），则结论 4 简洁地写作
 
 $$
@@ -57,13 +58,9 @@ $$
 
 在多重线性代数中，$C_r(A)$ 正是线性映射 $A$ 在 $r$ 阶外幂 $\bigwedge^r$ 上诱导的映射 $\bigwedge^r A$，而 Cauchy–Binet 公式无非是函子性 $\bigwedge^r(AB)=(\bigwedge^r A)(\bigwedge^r B)$ 的坐标展开。
 
-## 证明思路
+## proof
 
-先借助[[01 Laplace 展开定理与分块矩阵 Schur 补|分块矩阵 Schur 补]]构造一个 $(m+n)$ 阶分块辅助矩阵 $M=\begin{pmatrix}A&0\\-I_n&B\end{pmatrix}$：一方面用块消元把 $|M|$ 化为 $|AB|$，另一方面按前 $m$ 行作 Laplace 展开，立即同时得到结论 1 与 2。再截取 $A$ 的对应 $r$ 行与 $B$ 的对应 $r$ 列，即可将结论 3 与 4 归结为前两条。
-
-## 补证
-
-**Step 1（构造 $(m+n)$ 阶分块矩阵并消元）**
+**Step 1**　（构造 $(m+n)$ 阶分块矩阵并消元）
 
 构造 $(m+n)\times(m+n)$ 分块矩阵
 
@@ -84,14 +81,14 @@ $$
 |M|=(-1)^{mn}\begin{vmatrix}-I_n&B\\0&AB\end{vmatrix}=(-1)^{mn}|-I_n||AB|=(-1)^{mn+n}|AB|.
 $$
 
-**Step 2（对 $M$ 按前 $m$ 行作 Laplace 展开）**
+**Step 2**　（对 $M$ 按前 $m$ 行作 Laplace 展开）
 
 对原分块矩阵 $M=\begin{pmatrix}A&0\\-I_n&B\end{pmatrix}$ 按前 $m$ 行作[[01 Laplace 展开定理与分块矩阵 Schur 补|Laplace 展开]]：
 
 - 若 $m>n$，前 $m$ 行仅有前 $n$ 列可能非零，其余 $m$ 列全为零。因此任选 $m$ 列组成的 $m$ 阶子式至少包含 $m-n\ge 1$ 个全零列，必为零。于是 $|M|=0$，由 Step 1 即得 $|AB|=0$，证毕结论 1。
 - 若 $m\le n$，仅当所选 $m$ 个列指标全部落在前 $n$ 列中（即 $1\le j_1<\cdots<j_m\le n$）时，对应的 $m$ 阶子式才可能非零，此时恰为 $A\begin{pmatrix}1&\cdots&m\\j_1&\cdots&j_m\end{pmatrix}$。
 
-**Step 3（化简对应的 $n$ 阶代数余子式）**
+**Step 3**　（化简对应的 $n$ 阶代数余子式）
 
 固定 $J=\{j_1<\cdots<j_m\}\subseteq\{1,\dots,n\}$，记其补集升序为 $J'=\{j'_1<\cdots<j'_{n-m}\}$。划去 $M$ 的前 $m$ 行与第 $j_1,\dots,j_m$ 列后，剩余的 $n\times n$ 余子式 $N_J$ 由 $-I_n$ 删去第 $j_1,\dots,j_m$ 列后的 $n\times(n-m)$ 块与完整的 $B_{n\times m}$ 左右拼成。
 
@@ -120,7 +117,7 @@ $$
 
 与 Step 1 中 $|M|=(-1)^{mn+n}|AB|$ 比较，消去 $(-1)^{mn+n}$ 即得结论 2。
 
-**Step 4（推广至任意 $r$ 阶子式）**
+**Step 4**　（推广至任意 $r$ 阶子式）
 
 取 $A$ 的第 $i_1,\dots,i_r$ 行组成 $r\times n$ 子矩阵 $\tilde{A}$，取 $B$ 的第 $j_1,\dots,j_r$ 列组成 $n\times r$ 子矩阵 $\tilde{B}$。按矩阵乘法定义，$\tilde{A}\tilde{B}$ 恰是 $AB$ 截取第 $i_1,\dots,i_r$ 行与第 $j_1,\dots,j_r$ 列所得的 $r\times r$ 子矩阵，即
 
@@ -130,11 +127,17 @@ $$
 
 对 $\tilde{A}_{r\times n}$ 与 $\tilde{B}_{n\times r}$ 直接套用已证的结论 1 与 2，即得结论 3 与 4。
 
-## 回看证明
+## 证明的直观思路
+
+先借助[[01 Laplace 展开定理与分块矩阵 Schur 补|分块矩阵 Schur 补]]构造一个 $(m+n)$ 阶分块辅助矩阵 $M=\begin{pmatrix}A&0\\-I_n&B\end{pmatrix}$：一方面用块消元把 $|M|$ 化为 $|AB|$，另一方面按前 $m$ 行作 Laplace 展开，立即同时得到结论 1 与 2。再截取 $A$ 的对应 $r$ 行与 $B$ 的对应 $r$ 列，即可将结论 3 与 4 归结为前两条。
+
+## 复盘
 
 这一证明最精妙之处在于「增广一倍维度，把乘积搬进同一个分块阵」：对 $M=\begin{pmatrix}A&0\\-I_n&B\end{pmatrix}$ 从两个方向计算行列式，一侧用块消元（[[Schur 补与分块行列式消元]]），另一侧用 Laplace 展开，两种算法的结果被迫相等，便自动拼出了乘积子式的展开恒等式。
 
-## 自检
+## 应用和例子
+
+**练习**
 
 由 Cauchy–Binet 公式说明：对任意实矩阵 $A_{m\times n}$，为什么总有 $|AA^T|\ge 0$，且等号严格大于零当且仅当 $\operatorname{rank}(A)=m$？
 
@@ -145,4 +148,4 @@ $$
 > 若 $m>n$，公式 1 得 $|AA^T|=0$（此时 $\operatorname{rank}(A)\le n<m$）。若 $m\le n$，因 $A^T\binom{j_1,\dots,j_m}{1,\dots,m}=A\binom{1,\dots,m}{j_1,\dots,j_m}$，公式 2 化为 $|AA^T|=\sum_{1\le j_1<\cdots<j_m\le n}\left[A\binom{1,\dots,m}{j_1,\dots,j_m}\right]^2\ge 0$。该平方和严格大于 $0$ 当且仅当至少存在一个非零的 $m$ 阶子式，这正是 $\operatorname{rank}(A)=m$。
 
 ---
-[[01 Laplace 展开定理与分块矩阵 Schur 补|上一页]]　·　[[线性代数导读|线性代数目录]]　·　[[03 Cramer 法则与 Vandermonde 行列式|下一页]]　·　[线性代数.docx](file:///C:/Users/djh/Desktop/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0.docx)
+[[01 Laplace 展开定理与分块矩阵 Schur 补|上一页]]　·　[[线性代数导读|线性代数目录]]　·　[[03 Cramer 法则与 Vandermonde 行列式|下一页]]

@@ -6,6 +6,7 @@ tags:
 顺序: 285
 出处: 实分析.docx
 原稿段: 1619–1624
+原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
 Functional Analysis
@@ -37,4 +38,4 @@ $$
 Banach 空间要求每条关于诱导度量 $d(x,y)=\|x-y\|$ 的柯西列都在空间内部有极限。若只取有限支撑序列并赋以 $\ell^1$ 范数，就会遗漏某些极限，具体反例见[[02 Banach 空间的级数判别|Banach 空间的级数判别]]。
 
 ---
-[[58 非紧空间上的 Stone–Weierstrass 定理|上一页]]　·　[[实分析导读|实分析目录]]　·　[[02 Banach 空间的级数判别|下一页]]　·　[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)
+[[58 非紧空间上的 Stone–Weierstrass 定理|上一页]]　·　[[实分析导读|实分析目录]]　·　[[02 Banach 空间的级数判别|下一页]]

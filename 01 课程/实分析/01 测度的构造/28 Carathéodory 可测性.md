@@ -7,6 +7,7 @@ tags:
 顺序: 28
 出处: 实分析.docx
 原稿段: 100–102
+原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
 **Definition:**  $A$ is $\mu^{*}$ -measurable if $\forall E\subset X$ , $\mu^{*}(E)=\mu^{*}(E\cap A)+\mu^{*}(E\cap A^{C})$
@@ -34,4 +35,4 @@ Motivation:if $A\subset E$ , $A$ 的外测度 $=\mu^{*}(E\cap A)=\mu^{*}(E)-\mu^
 正因为定义要求对任意 $E\subset X$ 都成立，我们才能把已经被另一个可测集 $B$ 切过的 $E\cap B$ 再次当作测试集代入。这一点正是[[31 Carathéodory 定理|Carathéodory 定理]]证明可测集族对交运算封闭的关键。
 
 ---
-[[27 Lebesgue 外测度的非有限可加性|上一页]]　·　[[实分析导读|实分析目录]]　·　[[29 外测度的次可减性与可测集差公式|下一页]]　·　[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)
+[[27 Lebesgue 外测度的非有限可加性|上一页]]　·　[[实分析导读|实分析目录]]　·　[[29 外测度的次可减性与可测集差公式|下一页]]

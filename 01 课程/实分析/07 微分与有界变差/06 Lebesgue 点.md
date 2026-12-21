@@ -6,6 +6,7 @@ tags:
 顺序: 195
 出处: 实分析.docx
 原稿段: 1151–1152
+原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
 **Definition:**  Lebesgue set 
@@ -27,4 +28,4 @@ $$
 当 $f=\mathbf{1}_E$ 且 $x\in E$ 时，平均绝对误差正好等于 $m(B(x,r)\setminus E)/m(B(x,r))$。因此 $x$ 成为 $\mathbf{1}_E$ 的 Lebesgue 点，等价于 $E$ 在以 $x$ 为心的球内体积占比趋于 $1$（即 $x$ 为 $E$ 的密度点）。这也从局部几何上刻画了集合边界：若 $x$ 位于半空间边界上，任意小球内 $E$ 与 $E^c$ 恰好各占一半，因而 $x$ 不可能是该指示函数的 Lebesgue 点。
 
 ---
-[[05 球平均的几乎处处收敛（Lebesgue 微分推论）|上一页]]　·　[[实分析导读|实分析目录]]　·　[[07 Lebesgue 点的几乎处处存在性|下一页]]　·　[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)
+[[05 球平均的几乎处处收敛（Lebesgue 微分推论）|上一页]]　·　[[实分析导读|实分析目录]]　·　[[07 Lebesgue 点的几乎处处存在性|下一页]]
