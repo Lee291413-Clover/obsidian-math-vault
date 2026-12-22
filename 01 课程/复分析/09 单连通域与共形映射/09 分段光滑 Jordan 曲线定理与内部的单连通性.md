@@ -7,7 +7,7 @@ tags:
 顺序: 218
 ---
 
-## 命题
+## theorem
 
 设 $\Gamma$ 是分段正则 $C^1$ 的简单闭曲线。其平面补集恰有两个分支，有界的内部 $\Omega$ 单连通，无界的外部为 $U$，且 $\partial\Omega=\partial U=\Gamma$。取正向后，
 

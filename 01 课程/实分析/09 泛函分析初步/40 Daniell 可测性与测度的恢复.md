@@ -7,7 +7,7 @@ tags:
 顺序: 394
 ---
 
-## 命题
+## proposition
 
 设 $J$ 为[[38 Daniell 上下积分与可和函数|Daniell 上下积分的共同值]]。若对所有可和的 $g\le0\le h$，截断
 $$

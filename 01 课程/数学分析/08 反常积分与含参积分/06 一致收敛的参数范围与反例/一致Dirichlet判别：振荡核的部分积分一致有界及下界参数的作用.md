@@ -21,10 +21,10 @@ aliases:
 专题序号: 6
 专题内顺序: 2
 专题内总数: 4
-顺序: 259
+顺序: 330
 ---
 
-## 命题
+## proposition
 
 记
 
@@ -128,6 +128,36 @@ $$
 > \int_A^{2A}\frac{\sin(yx)}{1+x}\,dx\ge\frac{\sqrt2}{2}\int_A^{3A/2}\frac{1}{1+x}\,dx=\frac{\sqrt2}{2}\ln\frac{1+3A/2}{1+A}\to\frac{\sqrt2}{2}\ln\frac{3}{2}>0,
 > $$
 > 破坏一致 Cauchy 准则（这正是 [[振荡积分在正参数半轴上的非一致收敛|移动尺度的振荡反例]] 的核心机制）。
+
+### 频率趋零时的对数权
+
+令 $x>0$，$F(x)=\int_2^\infty\sin(xt)/\ln t\,dt$。固定 $x$ 时积分由 Dirichlet 判别法收敛。若令 $u=xt$ 再把缓慢变化的对数项看成常数，将遇到发散的 $\int_0^\infty\sin u\,du$。
+
+改用在零点消失的原函数 $1-\cos(xt)$。记 $R=1/x$，当 $R>4$ 时，分部积分给出
+$$
+xF(x)=-\frac{1-\cos(2x)}{\ln 2}
++\int_2^\infty\frac{1-\cos(xt)}{t\ln^2t}\,dt.
+$$
+在 $[2,\sqrt R]$ 上分子不超过 $1/(2R)$，这一段为 $O(1/R)$。在 $[\sqrt R,R]$ 上用 $1-\cos(xt)\le t^2/(2R^2)$ 和 $\ln t\ge(\ln R)/2$，积分至多为
+$$
+\frac{2}{R^2\ln^2 R}\int_{\sqrt R}^R t\,dt\le\frac1{\ln^2 R}.
+$$
+在 $[R,\infty)$ 上令 $w(t)=1/(t\ln^2t)$，$H(t)=\int_R^t\cos(xs)\,ds$。有
+$$
+\int_R^\infty w(t)\,dt=\frac1{\ln R},\qquad |H(t)|\le2/x.
+$$
+因 $H(R)=0,\ w\downarrow0$，由分部积分，
+$$
+\left|\int_R^\infty w(t)\cos(xt)\,dt\right|
+\le \frac2x\int_R^\infty(-w'(t))\,dt
+=\frac2{xR\ln^2R}=\frac2{\ln^2R}.
+$$
+因此
+$$
+xF(x)=\frac1{\ln(1/x)}+O\left(\frac1{\ln^2(1/x)}\right),\qquad
+\lim_{x\downarrow0}x\ln x\,F(x)=-1.
+$$
+这里[[无穷积分尾部控制与对数尺度判别|无穷积分的尾部估计]]把尾部的常数主项与较低阶的振荡项分开了。
 
 > [[00 反常积分与含参积分总览|08 · 反常积分与含参积分]]　›　[[00 反常积分与含参积分总览#06 · 一致收敛的参数范围与反例|一致收敛的参数范围与反例]]　·　专题内顺序 **02 / 04**
 

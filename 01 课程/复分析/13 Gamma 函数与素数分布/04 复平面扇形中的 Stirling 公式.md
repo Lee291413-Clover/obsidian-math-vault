@@ -7,7 +7,7 @@ tags:
 顺序: 272
 ---
 
-## 命题
+## theorem
 
 令 $0<\delta<\pi$，$|\operatorname{Arg}s|\le\pi-\delta$，$|s|\to\infty$。对每个整数 $N\ge0$，
 

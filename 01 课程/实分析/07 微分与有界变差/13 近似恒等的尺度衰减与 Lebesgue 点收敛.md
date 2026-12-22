@@ -7,7 +7,7 @@ tags:
 顺序: 248
 ---
 
-## 命题
+## theorem
 
 设 $f\in L^1(\mathbb R^d)$，$K_\delta$ 可测，$\int K_\delta=a$。若存在固定的 $A,\eta>0$ 使
 $$

@@ -7,7 +7,7 @@ tags:
 顺序: 261
 ---
 
-## 命题
+## theorem
 
 设 $f:\mathbb R\to\mathbb C$ 连续且 $|f(x)|\le A/(1+x^2)$，$B\ge0$。以下条件等价。
 1. $\widehat f(\xi)=0$ 当 $|\xi|>B$。

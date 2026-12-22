@@ -7,7 +7,7 @@ tags:
 顺序: 275
 ---
 
-## 命题
+## proposition
 
 对固定实数 $\nu>-1/2$，当 $s\to+\infty$，
 

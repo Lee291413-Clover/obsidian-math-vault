@@ -10,7 +10,7 @@ tags:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## lemma
 
 **Proposition:** Fatou’s Lemma(向下version): $g\in L^{+}\cap L^{1}$ ,measurable $f_{n}\ge-g$
 

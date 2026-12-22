@@ -23,10 +23,10 @@ updated: 2026-12-19
 专题序号: 3
 专题内顺序: 1
 专题内总数: 6
-顺序: 244
+顺序: 315
 ---
 
-## 命题
+## theorem
 
 设 $f,g$ 在任意有限区间 $[a,A]$ 上可积：
 1. **Abel 判别法**：若 $\int_a^\infty f(x)\,dx$ 收敛，且 $g$ 在 $[a,\infty)$ 上单调有界（$|g(x)|\le M$），则 $\int_a^\infty f(x)g(x)\,dx$ 收敛。
@@ -108,9 +108,20 @@ $$
 
 ## 高阶/现代视角
 
-### 高阶视角：乘子理论与分部积分（Summation by Parts）的连续化
+### 怎样把单调性放宽成有界变差
 
-离散级数中的 Abel 变换（分部求和）与积分中的分部积分完全同构：它们都把两个序列/函数之一替换为“差分/导数”（要求变差小），另一个替换为“部分和/原函数”（要求有界）。在调和分析中，满足 $\int|g'|<\infty$ 的函数 $g$ 正属于全变差空间 $BV([a,\infty))$，它是所有局部原函数有界函数（含全部周期零均值函数）的可靠**收敛乘子**。
+设 $F(x)=\int_a^x f(t)\,dt$ 满足 $|F|\le M$，$g$ 在半轴上有有限总变差并且 $g(x)\to0$。对 $a\le R<S$，分部积分得
+$$
+\int_R^S fg=F(S)g(S)-F(R)g(R)-\int_R^S F\,dg.
+$$
+最后一项是[[Riemann–Stieltjes 积分的振幅判据与跳跃点|Riemann–Stieltjes 积分]]。因 $F$ 连续、$g$ 有界变差，它的绝对值不超过 $M\operatorname{Var}_{[R,S]}g$。若 $f$ 只按局部 Lebesgue 可积理解，同一式可由 $F$ 的绝对连续性和 Stieltjes 测度换序得到。因此
+$$
+\left|\int_R^S fg\right|\le
+M\left(2\sup_{x\ge R}|g(x)|+\operatorname{Var}_{[R,\infty)}g\right)\longrightarrow0.
+$$
+尾部变差趋零是因为 $\operatorname{Var}_{[a,R]}g$ 递增到有限总变差。$g$ 若局部绝对连续，$\int_a^\infty|g'|<\infty$ 就足以控制总变差。
+
+还须单独检查边界值。取 $g=1$、$f(x)=\sin x$，则 $g'=0$，$F$ 也有界，但 $\int_a^\infty fg$ 发散。若 $F$ 自己有极限，边界乘积就只需 $g$ 有有限极限，这与 Abel 判别法的条件相符。
 
 ## 可提炼出的技术和思想
 
@@ -149,6 +160,48 @@ $$
 
 > [!tip]- 答案
 > **收敛。** 取 $f(x)=\frac{\sin x}{x}$ 与 $g(x)=\arctan x$。由 Dirichlet 判别法已知 $\int_1^\infty\frac{\sin x}{x}\,dx$ 收敛；又 $g(x)=\arctan x$ 在 $[1,\infty)$ 上单调递增且一致有界（$|\arctan x|<\frac{\pi}{2}$）。由 **Abel 判别法**直接得出 $\int_1^\infty \frac{\sin x}{x}\arctan x\,dx$ 收敛。
+
+### 振荡积分的收敛与原函数的存在
+
+设 $f(0)=0,\ f(x)=x^\alpha\sin(1/x)$（$x>0$）。令 $p=\alpha+2$。若存在一直到 $0$ 都以 $f$ 为导数的原函数 $F$，则
+$$
+F(x)-F(0)=\int_0^x f(t)\,dt=\int_{1/x}^{\infty}\frac{\sin u}{u^p}\,du.
+$$
+当 $p\le0$ 时，在 $[2k\pi+\pi/6,2k\pi+5\pi/6]$ 上积分不趋于零，违背 Cauchy 准则。当 $p>0$ 时分部积分，并在余项中再分部积分一次，
+$$
+\begin{aligned}
+&\int_R^\infty u^{-p}\sin u\,du\\
+&\quad =R^{-p}\cos R-p\int_R^\infty u^{-p-1}\cos u\,du\\
+&\quad =R^{-p}\cos R+O(R^{-p-1}).
+\end{aligned}
+$$
+最后一个积分的绝对值至多为 $2R^{-p-1}$。因此差商为 $x^{p-1}(\cos(1/x)+O(x))$，恰在 $\alpha>-1$ 时趋于零。必要性可沿 $1/x=2k\pi$ 检查。此时以积分本身为原函数即可。特别地，$\alpha=0$ 时积分在 $1/x=k\pi$ 处最终交替变号，在原点附近有无穷多个零点。
+
+### 分部积分前先消去无穷远的边界项
+
+设 $f\in C^1[0,\infty)$，$f(\infty)=0$，$\alpha>-1$，且 $\int_0^\infty t^{\alpha+1}f'(t)\,dt$ 收敛。仅从 $f\to0$ 不能断言 $x^{\alpha+1} f(x)\to0$。记
+$$
+\eta(x)=\sup_{y\ge x}\left|\int_x^y t^{\alpha+1}f'(t)\,dt\right|.
+$$
+由 Cauchy 准则，$\eta(x)\to0$。对 $t^{-\alpha-1}$ 用积分第二中值定理，或对上述部分积分作分部积分，得
+$$
+\left|\int_x^y f'(t)\,dt\right|\le x^{-\alpha-1}\eta(x).
+$$
+令 $y\to\infty$ 即得 $x^{\alpha+1}|f(x)|\le\eta(x)$。现在两端的边界项都消失，所以
+$$
+\int_0^\infty t^\alpha f(t)\,dt
+=-\frac1{\alpha+1}\int_0^\infty t^{\alpha+1}f'(t)\,dt .
+$$
+
+### 一列越来越短的积分
+
+令 $I_n=\int_0^{1/n}\sin(x^\alpha)/(1+x)\,dx$。若 $\alpha>0$，$|I_n|\le n^{-1-\alpha}/(1+\alpha)$。若 $\alpha=0$，$I_n=(\sin1)\ln(1+1/n)$，级数发散。
+
+若 $\alpha=-p<0$，直接估计被积函数的绝对值只得 $1/n$。令 $u=x^{-p}$，则
+$$
+I_n=\frac1p\int_{n^p}^\infty\frac{\sin u}{u^{1+1/p}+u}\,du.
+$$
+因权重递减到零，且 $\left|\int_{n^p}^t\sin u\,du\right|\le2$，得 $|I_n|\le2/[p(n^{p+1}+n^p)]$。故 $\sum I_n$ 在 $\alpha\ne0$ 时均绝对收敛。
 
 > [[00 反常积分与含参积分总览|08 · 反常积分与含参积分]]　›　[[00 反常积分与含参积分总览#03 · Abel 与 Dirichlet 判别、条件收敛|Abel 与 Dirichlet 判别、条件收敛]]　·　专题内顺序 **01 / 06**
 

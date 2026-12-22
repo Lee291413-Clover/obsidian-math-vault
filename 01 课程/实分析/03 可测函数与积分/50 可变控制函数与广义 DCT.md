@@ -11,7 +11,7 @@ tags:
 原稿定位: ["原稿第 626 段"]
 ---
 
-## 命题
+## theorem
 
 **Theorem(generalized DCT):**  $f_{n},g_{n},f,g\in L^{1}$ , $f_{n}\mathop{\to}\limits^{a.e.}f$ , $g_{n}\mathop{\to}\limits^{a.e.}g$
 

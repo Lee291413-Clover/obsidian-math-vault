@@ -11,7 +11,7 @@ tags:
 原稿定位: ["第 128 段"]
 ---
 
-## 命题
+## theorem
 
 Caratheodory’s Theorem:if $\mu^{*}$ is an outer measure,then $\mathcal{M}$ ={all $\mu^{*}$ -measurable sets} is a $\sigma$ -AL
 

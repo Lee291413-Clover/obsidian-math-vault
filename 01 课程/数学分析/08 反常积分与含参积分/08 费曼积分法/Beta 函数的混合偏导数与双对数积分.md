@@ -13,10 +13,10 @@ aliases:
 方法分组: "Beta 与 Gamma 函数的参数积分"
 专题内顺序: 25
 专题内总数: 27
-顺序: 290
+顺序: 362
 ---
 
-## 命题
+## proposition
 
 $$
 \int_0^1\frac{\ln x\,\ln(1-x)}{\sqrt{x(1-x)}}\,dx

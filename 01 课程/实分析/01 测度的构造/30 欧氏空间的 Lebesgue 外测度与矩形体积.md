@@ -7,7 +7,7 @@ tags:
 顺序: 30
 ---
 
-## 命题
+## definition
 
 对 $E\subseteq\mathbb R^d$，定义 **Lebesgue 外测度**
 

@@ -7,7 +7,7 @@ tags:
 顺序: 234
 ---
 
-## 命题
+## theorem
 
 设 $A\subseteq\mathbb R^d$，$\mathcal V$ 为轴平行的非退化闭立方体族。若对任意 $x\in A$ 和 $\delta>0$ 都有 $Q\in\mathcal V$ 满足 $x\in Q$ 且边长 $\ell(Q)<\delta$，称 $\mathcal V$ 为 $A$ 的 Vitali 覆盖。
 

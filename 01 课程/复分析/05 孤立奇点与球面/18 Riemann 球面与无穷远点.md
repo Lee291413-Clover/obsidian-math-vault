@@ -9,7 +9,9 @@ tags:
 原稿链接: "[复分析.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E5%A4%8D%E5%88%86%E6%9E%90.docx)"
 ---
 
-**Definition:** the topology of $\tau_{\overline{\mathbb{C}}}$ , $D\in\tau_{\overline{\mathbb{C}}}$ iff the following conditions are satisfied
+## definition
+
+the topology of $\tau_{\overline{\mathbb{C}}}$ , $D\in\tau_{\overline{\mathbb{C}}}$ iff the following conditions are satisfied
 
 (a) $D\cap\mathbb{C}\in\,\tau_{\mathbb{C}}$
 
@@ -25,7 +27,7 @@ $$
 
 换言之，点列趋于 $\infty$ 只需模长趋于 $+\infty$，而不必固定发散的方向；例如 $n$、$-n$ 与 $ne^{in}$ 在球面上都收敛于同一个点 $\infty$。
 
-这正是复平面的[[49 单点紧化|单点紧化]]。对 $\widehat{\mathbb C}$ 的任意开覆盖，任取其中一个含 $\infty$ 的开集，它便已覆盖某个闭圆盘的外部；剩余的闭圆盘由紧性只需有限个开集覆盖，故整个球面紧致。借助球极投影，可将 $\infty$ 几何地视为球面的北极。
+这正是复平面的[[76 单点紧化|单点紧化]]。对 $\widehat{\mathbb C}$ 的任意开覆盖，任取其中一个含 $\infty$ 的开集，它便已覆盖某个闭圆盘的外部；剩余的闭圆盘由紧性只需有限个开集覆盖，故整个球面紧致。借助球极投影，可将 $\infty$ 几何地视为球面的北极。
 
 ## 其它视角
 

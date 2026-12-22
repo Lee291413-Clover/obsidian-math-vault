@@ -11,7 +11,7 @@ tags:
 原稿定位: ["第 92 段"]
 ---
 
-## 命题
+## proposition
 
 **Proposition:**  Lebesgue Outer Measure 
 

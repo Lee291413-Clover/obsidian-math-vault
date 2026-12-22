@@ -7,7 +7,7 @@ tags:
 顺序: 378
 ---
 
-## 命题
+## theorem
 
 设 $X$ 是局部紧 Hausdorff 空间，$C_c(X)$ 为 $X$ 上所有具有紧支集的复值连续函数组成的空间。称复线性泛函 $\Lambda:C_c(X)\to\mathbb C$ 为**正线性泛函**，若
 

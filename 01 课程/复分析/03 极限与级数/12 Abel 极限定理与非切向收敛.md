@@ -7,7 +7,7 @@ tags:
 顺序: 78
 ---
 
-## 命题
+## theorem
 
 若 $\sum_{n\ge0}a_n=s$ 收敛，$f(z)=\sum_{n\ge0}a_nz^n$，则对任意固定的 $M\ge1$，
 

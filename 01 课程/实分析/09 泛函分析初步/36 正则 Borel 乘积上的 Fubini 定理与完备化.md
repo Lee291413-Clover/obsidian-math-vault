@@ -7,7 +7,7 @@ tags:
 顺序: 390
 ---
 
-## 命题
+## theorem
 
 沿用[[35 局部紧空间上的正则 Borel 乘积测度|正则 Borel 乘积测度]] $\rho$ 的记号。设 Borel 函数 $f$ 在 $A\times B$ 外为零，其中 $A,B$ 分别是 $\mu,\nu$ 下的 $\sigma$ 有限 Borel 集。若 $f\ge0$ 或 $\int|f|\,d\rho<\infty$，则
 $$

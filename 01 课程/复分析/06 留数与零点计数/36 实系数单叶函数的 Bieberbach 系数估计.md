@@ -7,7 +7,7 @@ tags:
 顺序: 177
 ---
 
-## 命题
+## theorem
 
 若 $f(z)=z+\sum_{n\ge2}a_nz^n$ 在单位圆盘全纯单叶且 $a_n\in\mathbb R$，则 $|a_n|\le n$。函数 $z/(1-z)^2$ 对所有阶同时取等。
 

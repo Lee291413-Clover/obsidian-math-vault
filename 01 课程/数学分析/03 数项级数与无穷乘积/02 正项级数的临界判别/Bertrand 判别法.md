@@ -19,11 +19,11 @@ aliases:
 专题序号: 2
 专题内顺序: 4
 专题内总数: 4
-顺序: 73
+顺序: 87
 原稿链接: "[数分.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E6%95%B0%E5%88%86.docx)"
 ---
 
-## 命题
+## theorem
 
 5.Bertrand判别法: $\mathop{\lim}\limits_{n\to\infty}n\ln n\left(\frac{a_{n}}{a_{n+1}}-1-\frac{1}{n}\right)=r$ , $r>1$ 收敛, $r<1$ 发散
 
@@ -66,6 +66,35 @@ $$
 ## 复盘
 
 $1/n$ 是相邻项之比偏离 $1$ 的第一项，到了这一阶仍无法判断，就继续比较余量与 $1/(n\ln n)$。参照级数中对数的指数，正是这一阶的系数。
+
+## 推广
+
+### 临界点的可和误差
+
+若 $a_n>0$ 且从 $n=N\ge2$ 起有
+$$
+\frac{a_n}{a_{n+1}}\le 1+\frac1n+\frac1{n\ln n}+b_n,\qquad
+\sum_{n\ge N}|b_n|<\infty,
+$$
+则 $\sum a_n$ 发散。事实上，$\ln u\le u-1$ 给出
+$$
+\ln\frac{a_N}{a_{m+1}}
+\le\sum_{n=N}^m\left(\frac1n+\frac1{n\ln n}+|b_n|\right)
+\le C+\ln m+\ln\ln m .
+$$
+最后一步对两个递减正函数用积分比较。于是 $a_{m+1}\ge c/(m\ln m)$。这里真正需要的是误差的各段前缀和有统一上界，甚至可以不要求绝对可和。
+
+## 其它视角
+
+### 对数形式
+
+对正项级数 $\sum a_n$，从 $n\ge2$ 起记 $Q_n=\ln n\,(n\ln(a_n/a_{n+1})-1)$。若 $\liminf Q_n>1$，取 $1<p<\liminf Q_n$。则当 $N$ 充分大、$m\ge N$ 时，
+$$
+\ln\frac{a_N}{a_{m+1}}
+\ge\sum_{n=N}^m\left(\frac1n+\frac p{n\ln n}\right)
+=\ln m+p\ln\ln m+O(1) .
+$$
+末步由[[积分比较与凝聚判别|单调函数与积分之差有界]]得到。于是 $a_{m+1}\le C/[m(\ln m)^p]$，级数收敛。若 $\limsup Q_n<1$，改取 $\limsup Q_n<p<1$，反向比较便得 $a_{m+1}\ge c/[m(\ln m)^p]$，故发散。乘积型通项常能直接写出这个对数差，不必先还原相邻比。
 
 ## 注意
 

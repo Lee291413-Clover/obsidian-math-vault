@@ -7,7 +7,7 @@ tags:
 顺序: 301
 ---
 
-## 命题
+## definition
 
 对 $\tau\in\mathbb H$ 及整数 $k\ge3$，定义未归一化的 Eisenstein 级数
 

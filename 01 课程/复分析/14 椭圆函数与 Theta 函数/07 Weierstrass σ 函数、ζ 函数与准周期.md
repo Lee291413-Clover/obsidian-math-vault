@@ -7,7 +7,7 @@ tags:
 顺序: 300
 ---
 
-## 命题
+## definition
 
 设 $\Lambda=\mathbb Z+\tau\mathbb Z$，$\Im\tau>0$。记
 

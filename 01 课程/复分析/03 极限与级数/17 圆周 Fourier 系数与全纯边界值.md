@@ -7,7 +7,7 @@ tags:
 顺序: 83
 ---
 
-## 命题
+## proposition
 
 设 $f(z)=\sum_{n\ge0}a_n(z-p)^n$ 在 $|z-p|<R$ 全纯。若 $0<r<R$，则
 

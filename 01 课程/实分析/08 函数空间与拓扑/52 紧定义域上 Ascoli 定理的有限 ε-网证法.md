@@ -13,7 +13,7 @@ aliases:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## theorem
 
 Arzela-Ascoli Theorem:def点态像集 $\forall a\in X$ , $F_{a}=\{f(a):f\in F\}$
 
@@ -101,6 +101,10 @@ $\overline{F}$ is totally bounded+ $C(X)$ is complete $\Rightarrow$ $\overline{F
 上述构造顺带得到了覆盖 $F$ 所需 $\varepsilon$-球个数的显式上界 $m^n$。例如对 $[0,1]$ 上取值于 $[0,1]$ 的 $1$-Lipschitz 函数族，以步长 $1/N<\varepsilon/4$ 同时网格化横轴与纵轴，至多只需 $(N+1)^{N+1}$ 种记录，从而把抽象的相对紧性转化为定量的覆盖数估计。
 
 如果把相邻采样点间函数值的变化约束也纳入计数，这个上界还可大幅改进为 $(N+1)3^N$，详见[[有限 ε-网的选取策略]]（前面的 $m^n$ 适用于一般等度连续族，后者才用到 Lipschitz 条件）。
+
+## 应用和例子
+
+把标量取样值换成度量空间的点时，有界能否保证存在有限网，取决于[[41 Ascoli 定理的积空间证明#度量值函数族的紧性判据|度量值函数族的紧性判据]]中对值域的紧性假设。
 
 ---
 [[51 Arzelà–Ascoli 定理|上一页]]　·　[[实分析导读|实分析目录]]　·　[[53 紧耗尽与局部一致收敛子列|下一页]]

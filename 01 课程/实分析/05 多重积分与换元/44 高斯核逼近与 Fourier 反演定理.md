@@ -7,7 +7,7 @@ tags:
 顺序: 209
 ---
 
-## 命题
+## theorem
 
 设 $f\in L^1(\mathbb R^d)$，$\widehat f(\xi)=\int f(y)e^{-iy\cdot\xi}\,dy$。若 $\widehat f\in L^1(\mathbb R^d)$，则
 $$
@@ -91,6 +91,8 @@ $$
 ## 补充
 
 对指定的代表元，反演等式在它的每个 Lebesgue 点都成立。左侧的热核卷积由[[13 近似恒等的尺度衰减与 Lebesgue 点收敛|二进环带估计]]在这些点趋于 $f(x)$，右侧仍由 $\widehat f\in L^1$ 使用支配收敛。若只改一个点的值，反演积分不变，指定点是否为 Lebesgue 点却可能改变。
+
+[[平方可积函数的 Fourier 变换与正算子的可逆性|平方可积情形的 Fourier 变换]]先在光滑紧支函数上由反演推出等距，再用稠密性延拓。
 
 ## 高阶/现代视角
 

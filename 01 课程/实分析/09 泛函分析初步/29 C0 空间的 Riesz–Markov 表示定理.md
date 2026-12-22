@@ -7,7 +7,7 @@ tags:
 顺序: 383
 ---
 
-## 命题
+## theorem
 
 设 $X$ 为局部紧 Hausdorff 空间。每个 $L\in C_0(X)^*$ 都有唯一的有限正则实符号 Borel 测度或有限正则复 Borel 测度 $\nu$ 表示，且
 $$

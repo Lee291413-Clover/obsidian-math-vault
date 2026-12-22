@@ -19,11 +19,11 @@ aliases:
 专题序号: 11
 专题内顺序: 2
 专题内总数: 5
-顺序: 207
+顺序: 258
 原稿链接: "[数分.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E6%95%B0%E5%88%86.docx)"
 ---
 
-## 命题
+## definition
 
 罗巴切夫斯基函数 $L(x):=-\int_{0}^{x} \ln\cos t\,dt$
 

@@ -11,7 +11,7 @@ aliases:
 来源: 补充推论与讲解
 ---
 
-## 命题
+## proposition
 
 设 $f$ 在闭圆盘 $\overline B(a,r)$ 的一个开邻域全纯，$M_r=\max_{|\zeta-a|=r}|f(\zeta)|$。则
 

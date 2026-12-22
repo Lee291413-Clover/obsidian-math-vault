@@ -7,7 +7,7 @@ tags:
 顺序: 257
 ---
 
-## 命题
+## definition
 
 沿用[[43 L1 函数的 Fourier 变换与 Riemann–Lebesgue 引理|实分析中的角频率]]，
 

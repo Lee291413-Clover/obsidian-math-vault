@@ -11,7 +11,7 @@ tags:
 原稿链接: "[复分析.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E5%A4%8D%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## theorem
 
 **Theorem:** if $a$ is an isolated singularity of analytic $f$ ,then the singularity $a$ is essential,
 iff $f(\mathop{U}\limits^{\circ}(a))=\mathbb{C}$ or $\mathbb{C}\setminus\{c\}$ for a suitable $c$

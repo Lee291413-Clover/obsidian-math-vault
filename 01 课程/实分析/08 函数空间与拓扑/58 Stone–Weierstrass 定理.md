@@ -12,7 +12,7 @@ aliases:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## theorem
 
 The Stone-Weierstrass Theorem: $X$ is CH,a closed subalgebra $\mathcal{A}\subset C(X,\mathbb{R})$ separates points
 
@@ -185,6 +185,8 @@ $$
 ## 可提炼出的技术和思想
 
 [[上下包络与单侧逼近]]在这里能用有限次最大、最小运算完成。固定 $x$ 后，让每个候选在 $x$ 处都等于 $f(x)$，取最大值就能同时满足各处的下界。再让 $x$ 变化，取最小值以补足各处的上界。两次都用紧性选出有限多个函数，因而只需代数对有限的格运算封闭。
+
+只保留逐点最大和最小运算，就能抽出[[14 连续函数格的两点逼近判据与距离坐标|连续函数格的两点逼近判据与距离坐标]]中不依赖乘法的部分。
 
 ## 应用和例子
 

@@ -11,7 +11,7 @@ tags:
 原稿定位: ["原稿第 648 段"]
 ---
 
-## 命题
+## theorem
 
 **Theorem(R-L Criterion for Riemann Integrability):** bounded $f:[a,b]\to\mathbb{R}$ ,partition $P$
 

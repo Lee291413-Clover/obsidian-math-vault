@@ -7,7 +7,7 @@ tags:
 顺序: 257
 ---
 
-## 命题
+## lemma
 
 设 $G:\mathbb R\to\mathbb R$ 连续，令
 $$

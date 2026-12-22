@@ -7,7 +7,7 @@ tags:
 顺序: 259
 ---
 
-## 命题
+## proposition
 
 设约分后的 $R=P/Q$ 在实轴上无极点，$\deg Q\ge\deg P+2$。在每个极点 $\alpha$ 写主部 $\sum_{j=1}^{m_\alpha} b_{\alpha,j}(z-\alpha)^{-j}$。当 $\xi\ne0$，
 

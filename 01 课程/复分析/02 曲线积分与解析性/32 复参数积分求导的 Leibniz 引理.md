@@ -14,7 +14,7 @@ aliases:
 原稿链接: "[复分析.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E5%A4%8D%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## lemma
 
 Lemma(Leibniz rule): $D\subset\mathbb{C}$ open, continuous $f:[a,b]\times D\to\mathbb{C}$ is analytic in $D$ for any fixed
 

@@ -10,7 +10,7 @@ tags:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## proposition
 
 5\. $\int_{0}^{\infty} x^{a-1}(e^{x}-1)^{-1}dx=\Gamma(a)\zeta(a)$ for $a>1$ , $\zeta(x):=\sum_{1}^{\infty} n^{-x}$
 

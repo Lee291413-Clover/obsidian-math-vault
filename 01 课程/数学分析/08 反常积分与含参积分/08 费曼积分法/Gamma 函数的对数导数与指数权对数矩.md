@@ -14,10 +14,10 @@ aliases:
 方法分组: "Beta 与 Gamma 函数的参数积分"
 专题内顺序: 24
 专题内总数: 27
-顺序: 289
+顺序: 361
 ---
 
-## 命题
+## proposition
 
 记 $\gamma=\lim_{N\to\infty}(\sum_{k=1}^N1/k-\ln N)$。证明
 
@@ -102,6 +102,18 @@ $$
 $$
 
 特别地，$\psi'(1)=\zeta(2)=\pi^2/6$。也可以对[[Euler 反射公式]]取对数后求两次导数，得到 $2\psi'(1/2)=\pi^2$，再由奇偶分拆 $\psi'(1/2)=3\zeta(2)$ 确定这个值。这正是[[Beta 函数的混合偏导数与双对数积分|Beta 函数混合偏导数]]里出现的修正项。
+
+### 相同奇性的两项相减
+
+对 $\delta>0$，直接积分第一项，对第二项分部积分，
+$$
+\begin{aligned}
+\int_\delta^\infty\left(\frac{e^{-x}}{1-e^{-x}}-\frac{e^{-x}}x\right)dx
+&=-\ln(1-e^{-\delta})+e^{-\delta}\ln\delta
+-\int_\delta^\infty e^{-x}\ln x\,dx .
+\end{aligned}
+$$
+前两项之和为 $-\ln((1-e^{-\delta})/\delta)+(e^{-\delta}-1)\ln\delta\to0$。所以原积分为 $-\Gamma'(1)=\gamma$。必须先保留相同的截断点，否则两个对数发散项没有各自的极限。
 
 > [[00 反常积分与含参积分总览|08 · 反常积分与含参积分]]　›　[[费曼积分法]]　·　专题内顺序 **24 / 27**
 

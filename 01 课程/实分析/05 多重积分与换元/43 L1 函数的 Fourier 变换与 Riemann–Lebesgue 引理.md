@@ -10,7 +10,7 @@ aliases:
 顺序: 208
 ---
 
-## 命题
+## lemma
 
 对 $f\in L^1(\mathbb R^d)$ 定义
 $$

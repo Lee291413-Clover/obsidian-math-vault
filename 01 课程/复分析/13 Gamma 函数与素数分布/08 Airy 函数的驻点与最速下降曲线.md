@@ -7,7 +7,7 @@ tags:
 顺序: 276
 ---
 
-## 命题
+## proposition
 
 对 $s\in\mathbb R$ 令
 

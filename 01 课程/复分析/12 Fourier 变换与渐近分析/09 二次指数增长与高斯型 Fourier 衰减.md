@@ -7,7 +7,7 @@ tags:
 顺序: 265
 ---
 
-## 命题
+## proposition
 
 若 $F$ 整，满足 $|F(z)|\le Ce^{c|z|^2}$ 及 $|F(x)|\le Ce^{-d x^2}$，$c,d>0$，则存在 $a,b>0$ 使
 

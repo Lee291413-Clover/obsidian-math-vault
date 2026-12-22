@@ -7,7 +7,7 @@ tags:
 顺序: 194
 ---
 
-## 命题
+## theorem
 
 设 $A,B\subseteq\mathbb R^n$ 非空。两个集合的 **Minkowski 和** 定义为
 

@@ -7,7 +7,7 @@ tags:
 顺序: 254
 ---
 
-## 命题
+## definition
 
 对 $F:[a,b]\to\mathbb R$，记 $q(x,y)=(F(y)-F(x))/(y-x)$。在内点定义四个 Dini 导数
 $$

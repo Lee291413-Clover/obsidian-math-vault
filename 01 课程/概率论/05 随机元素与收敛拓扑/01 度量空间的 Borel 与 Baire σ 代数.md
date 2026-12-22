@@ -40,7 +40,7 @@ $$
 and $\mathcal{B}a(S)\subseteq\mathcal{B}(S)$ is trivial
 
 > [!note]- Remark
-> 每个连续实函数天然都是 Borel 可测的，因此反向包含 $\mathcal B a(S)\subseteq\mathcal B(S)$ 始终成立。整段证明不依赖可分性，仅用到[[31 距离函数与度量拓扑|距离函数与度量拓扑]]的基本性质。
+> 每个连续实函数天然都是 Borel 可测的，因此反向包含 $\mathcal B a(S)\subseteq\mathcal B(S)$ 始终成立。整段证明不依赖可分性，仅用到[[50 距离函数与度量拓扑|距离函数与度量拓扑]]的基本性质。
 
 ## 证明的直观思路
 
@@ -54,7 +54,7 @@ and $\mathcal{B}a(S)\subseteq\mathcal{B}(S)$ is trivial
 
 ### 与 Baire 空间的区别
 
-本页讨论的 Baire $\sigma$ 代数是与连续函数相伴的一族可测集，而[[31 Baire 空间的两种等价定义|Baire 空间的两种等价定义]]刻画的是稠密开集的可数交是否依然稠密，两者并无蕴含关系。例如赋予通常距离的有理数空间 $\mathbb Q$ 依然满足 $\mathcal B(\mathbb Q)=\mathcal B a(\mathbb Q)$，但它并不是 Baire 空间。
+本页讨论的 Baire $\sigma$ 代数是与连续函数相伴的一族可测集，而[[44 Baire 空间的两种等价定义|Baire 空间的两种等价定义]]刻画的是稠密开集的可数交是否依然稠密，两者并无蕴含关系。例如赋予通常距离的有理数空间 $\mathbb Q$ 依然满足 $\mathcal B(\mathbb Q)=\mathcal B a(\mathbb Q)$，但它并不是 Baire 空间。
 
 ---
 [[10 Hewitt–Savage 零一律|上一页]]　·　[[概率论导读|概率论目录]]　·　[[02 随机元素与距离的可测性|下一页]]

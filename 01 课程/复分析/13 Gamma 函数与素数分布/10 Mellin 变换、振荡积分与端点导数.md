@@ -7,7 +7,7 @@ tags:
 顺序: 278
 ---
 
-## 命题
+## proposition
 
 在积分收敛的竖带内记 $\mathcal Mf(s)=\int_0^\infty f(t)t^{s-1}dt$，$\sigma=\Re s$。有
 

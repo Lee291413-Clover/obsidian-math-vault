@@ -11,7 +11,7 @@ aliases:
 来源: 补充推论与讲解
 ---
 
-## 命题
+## definition
 
 设 $D\subset\mathbb C$ 为开集，$f:D\to\mathbb C$ 在 $D$ 上实可微。记 $f_x,f_y$ 为 $f$ 对两个实坐标的偏导数，定义
 

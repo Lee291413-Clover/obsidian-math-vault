@@ -7,7 +7,7 @@ tags:
 顺序: 307
 ---
 
-## 命题
+## theorem
 
 在上半平面 $\mathbb H$ 中取
 

@@ -7,7 +7,7 @@ tags:
 顺序: 255
 ---
 
-## 命题
+## theorem
 
 设 $f\not\equiv0$ 为有限阶 $\rho$ 的整函数，在原点有阶 $m\ge0$，非零零点 $a_j$ 按重数计。取 $k=\lfloor\rho\rfloor$，则
 

@@ -19,11 +19,11 @@ aliases:
 专题序号: 2
 专题内顺序: 2
 专题内总数: 4
-顺序: 71
+顺序: 85
 原稿链接: "[数分.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E6%95%B0%E5%88%86.docx)"
 ---
 
-## 命题
+## theorem
 
 4.Rabbe判别法: $\mathop{\lim}\limits_{n\to\infty}n\left(\frac{x_{n}}{x_{n+1}}-1\right)=r$ , $r>1$ 收敛, $r<1$ 发散
 
@@ -70,6 +70,17 @@ $$
 ## 复盘
 
 比值趋于 $1$ 时，先乘 $n$ 看偏离 $1$ 的速度。与 $n^{-p}$ 比较的理由是 $(1+1/n)^p=1+p/n+O(n^{-2})$，其中 $p$ 又恰好决定参照级数的敛散性。
+
+## 推广
+
+### 当 Raabe 比值趋于正无穷
+
+设 $a_n,b_n>0$，$b_n=o(n)$ 且 $\liminf b_n(a_n/a_{n+1}-1)>0$。则任取正整数 $m$，最终 $a_n/a_{n+1}\ge1+m/n$。从固定的 $N$ 乘至 $n-1$，
+$$
+a_n\le a_N\prod_{k=N}^{n-1}\frac k{k+m}
+=a_N\frac{N(N+1)\cdots(N+m-1)}{n(n+1)\cdots(n+m-1)}=O(n^{-m}).
+$$
+故 $\sum a_n$ 收敛，且任意固定幂次乘上 $a_n$ 后仍趋零。若 $b_n=n^\alpha$，$0<\alpha<1$，且 $b_n(a_n/a_{n+1}-1)$ 收敛到 $\lambda\in(0,\infty)$，则 $\ln(a_k/a_{k+1})\sim\lambda k^{-\alpha}$。两端求和并与积分比较，得 $\ln a_n\sim-\lambda n^{1-\alpha}/(1-\alpha)$。
 
 ## 应用和例子
 

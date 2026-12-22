@@ -7,7 +7,7 @@ tags:
 顺序: 228
 ---
 
-## 命题
+## theorem
 
 设 $\mu$ 是 $\sigma$ 有限正测度，$\nu$ 是任意正测度且 $\nu\ll\mu$。则存在可测 $g:X\to[0,\infty]$，使
 $$

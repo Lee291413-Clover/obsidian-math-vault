@@ -10,7 +10,7 @@ tags:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## theorem
 
 **Theorem:** if $F:\mathbb{R}\to\mathbb{R}$ is any单增右连续function,then $\exists$ a unique Borel measure $\mu_{F}$ on $\mathbb{R}$
 
@@ -97,6 +97,10 @@ Remarks:
 2\. $\mu$ is a finite Borel measure on $\mathbb{R}$ then $\mu=\mu_{F}$
 
 若 $\mu$ 有限，可直接取[[01 实线上 Borel 测度与分布函数的对应|累积分布函数]]，与本页取法仅差常数 $\mu((-\infty,0])$。下文对 Borel 测度再作[[05 半开区间覆盖与 Stieltjes 测度完备化|完备化]]。
+
+## 补充
+
+从有限区间上的标记和出发，[[Riemann–Stieltjes 积分的振幅判据与跳跃点|振幅判据]]把可积性转化为对右连续化测度几乎处处连续。
 
 ---
 [[02 区间增量诱导的 Stieltjes 预测度|上一页]]　·　[[实分析导读|实分析目录]]　·　[[04 分布函数跳跃与单点测度|下一页]]

@@ -7,7 +7,7 @@ tags:
 顺序: 280
 ---
 
-## 命题
+## proposition
 
 定义 Bernoulli 数 $B_m$，使
 

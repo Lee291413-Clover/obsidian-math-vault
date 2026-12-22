@@ -7,7 +7,7 @@ tags:
 顺序: 263
 ---
 
-## 命题
+## theorem
 
 设 $B\ge0$。下列条件等价。
 1. $F(z)=\sum_{n\ge0}a_nz^n$ 整，任意 $\epsilon>0$ 均有 $|F(z)|\le C_\epsilon e^{(B+\epsilon)|z|}$。

@@ -10,7 +10,7 @@ tags:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## theorem
 
 如果将条件1的可数无穷改成有限也无法消除矛盾,事实上Banach和Tarski证明了:
 

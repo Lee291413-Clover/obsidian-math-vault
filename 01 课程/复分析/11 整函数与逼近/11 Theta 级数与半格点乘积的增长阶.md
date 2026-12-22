@@ -7,7 +7,7 @@ tags:
 顺序: 256
 ---
 
-## 命题
+## proposition
 
 固定 $\tau\in\mathbb H$，记 $t=\Im\tau$。下列两个整函数的增长阶均为二。
 

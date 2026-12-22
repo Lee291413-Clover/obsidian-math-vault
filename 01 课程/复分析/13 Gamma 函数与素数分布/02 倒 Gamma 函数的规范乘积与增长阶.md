@@ -7,7 +7,7 @@ tags:
 顺序: 270
 ---
 
-## 命题
+## theorem
 
 令 $\gamma=\lim_{N\to\infty}(\sum_{n=1}^N1/n-\log N)$。则 $G=1/\Gamma$ 为一阶整函数，且
 

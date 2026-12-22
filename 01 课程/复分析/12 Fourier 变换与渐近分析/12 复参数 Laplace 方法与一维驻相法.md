@@ -7,7 +7,7 @@ tags:
 顺序: 268
 ---
 
-## 命题
+## theorem
 
 设 $\phi,\psi$ 在 $[a,b]$ 上光滑，$\phi$ 实值，在内点 $x_0$ 有唯一驻点，$\lambda=\phi''(x_0)>0$。当 $\Re s\ge0,\ |s|\to\infty$，一致有
 

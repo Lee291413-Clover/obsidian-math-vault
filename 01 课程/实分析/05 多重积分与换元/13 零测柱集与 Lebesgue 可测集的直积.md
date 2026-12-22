@@ -7,7 +7,7 @@ tags:
 顺序: 178
 ---
 
-## 命题
+## proposition
 
 若 $A\subseteq\mathbb R^p$、$B\subseteq\mathbb R^q$ 均 Lebesgue 可测，则 $A\times B$ 在 $\mathbb R^{p+q}$ 中 Lebesgue 可测，且
 $$

@@ -7,7 +7,7 @@ tags:
 顺序: 244
 ---
 
-## 命题
+## theorem
 
 设 $E\subseteq\mathbb R^d$ 可测，称满足
 $$

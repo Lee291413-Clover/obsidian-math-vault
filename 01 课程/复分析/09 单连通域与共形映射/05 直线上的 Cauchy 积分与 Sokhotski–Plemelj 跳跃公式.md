@@ -7,7 +7,7 @@ tags:
 顺序: 214
 ---
 
-## 命题
+## theorem
 
 设 $h:\mathbb R\to\mathbb C$ 连续，支集包含于 $[-M,M]$。对 $z\notin[-M,M]$ 令
 

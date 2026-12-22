@@ -7,7 +7,7 @@ tags:
 顺序: 100
 ---
 
-## 命题
+## theorem
 
 设开集 $\Omega$ 关于实轴对称，$I=\Omega\cap\mathbb R$。若 $f$ 在上半部 $\Omega^+$ 全纯，连续延伸到 $I$ 且在 $I$ 上取实值，则
 

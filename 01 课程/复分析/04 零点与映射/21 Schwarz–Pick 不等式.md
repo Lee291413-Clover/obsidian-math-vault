@@ -7,7 +7,7 @@ tags:
 来源: 补充推论与讲解
 ---
 
-## 命题
+## theorem
 
 设 $f:\mathbb D\to\mathbb D$ 全纯。任取 $a,z\in\mathbb D$，则
 

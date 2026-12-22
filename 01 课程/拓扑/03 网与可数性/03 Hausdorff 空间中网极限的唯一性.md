@@ -3,13 +3,13 @@ tags:
 - math
 - 拓扑
 - 类型/命题
-顺序: 97
+顺序: 145
 出处: 拓扑.docx
 原稿段: 239–240
 原稿链接: "[拓扑.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E6%8B%93%E6%89%91.docx)"
 ---
 
-## 命题
+## proposition
 
 X是H空间,网最多收敛到一点
 

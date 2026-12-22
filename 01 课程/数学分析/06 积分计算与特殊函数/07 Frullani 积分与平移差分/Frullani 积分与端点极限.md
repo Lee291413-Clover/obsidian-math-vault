@@ -22,10 +22,10 @@ aliases:
 专题序号: 7
 专题内顺序: 1
 专题内总数: 3
-顺序: 192
+顺序: 239
 ---
 
-## 命题
+## theorem
 
 设 $f$ 在 $(0,\infty)$ 上连续，且两个端点处的有限极限
 $$
@@ -138,6 +138,25 @@ Frullani 积分的本质是在对数尺度 $d(\ln x)=dx/x$ 上比较函数与其
 - 取 $f(x)=\sin x$，它在 $+\infty$ 处没有极限，但由 Dirichlet 判别法可知 $\int_0^\infty\frac{\sin(ax)-\sin(bx)}{x}\,dx$ 依然条件收敛（且两项分别收敛到 $\frac{\pi}{2}$，相减为 $0$）。
 - 反过来，若没有这种高频振荡抵消，端点极限缺失时积分通常不再收敛。
 
+## 推广
+
+### 端点没有函数极限时
+
+设 $f$ 在正半轴局部可积，$a,b>0$。令 $0<\delta<R$，分别换元得
+$$
+\int_\delta^R\frac{f(ax)-f(bx)}x\,dx
+=W(\delta)-W(R),\qquad W(A)=\int_{aA}^{bA}\frac{f(t)}t\,dt .
+$$
+故在任一端点，只需知道这一段的极限。若在该端点有局部绝对连续的原函数 $F$ 满足 $F'=f$ 几乎处处且 $F(t)/t\to M$，记 $G(t)=F(t)-Mt$。分部积分得
+$$
+W(A)-M\ln\frac ba
+=\left[\frac{G(t)}t\right]_{aA}^{bA}
++\int_{aA}^{bA}\frac{G(t)}{t^2}\,dt .
+$$
+右端绝对值不超过 $(2+|\ln(b/a)|)$ 乘以这段上 $|G(t)/t|$ 的上确界，故趋于零。两端分别有平均极限 $M_0,M_\infty$ 时，整个差的积分为 $(M_0-M_\infty)\ln(b/a)$。零端的原函数须选取趋零的那一个。
+
+特别地，周期函数在无穷远处的平均极限就是一个周期的均值，因为整周期外的剩余积分有界。另一个常用条件是 $\int_1^\infty f(t)\,dt/t$ 收敛，这时 Cauchy 准则直接推出 $W(A)\to0$。例如 $f(t)=\cos t$ 在无穷远没有函数极限，但周期平均为零，故 $\int_0^\infty(\cos ax-\cos bx)\,dx/x=\ln(b/a)$。
+
 ## 可提炼出的技术和思想
 
 - [[无穷积分尾部控制与对数尺度判别]]　在对数坐标下，乘法缩放变成平移。中间部分相消，剩下两个端点附近等长的积分。
@@ -160,6 +179,36 @@ Frullani 积分的本质是在对数尺度 $d(\ln x)=dx/x$ 上比较函数与其
 > 2. 不能直接套用公式结论，因为 $\lim_{x\to +\infty}\cos x$ 不存在。但仍可在 $[\delta,A]$ 上化为 $\int_{a\delta}^{b\delta}\frac{\cos u}{u}\,du-\int_{aA}^{bA}\frac{\cos u}{u}\,du$：当 $\delta\to 0^+$ 时，由 $\cos 0=1$ 得前一项趋于 $\ln\frac{b}{a}$；当 $A\to +\infty$ 时，分部积分可得 $\int_{aA}^{bA}\frac{\cos u}{u}\,du=\left.\frac{\sin u}{u}\right|_{aA}^{bA}+\int_{aA}^{bA}\frac{\sin u}{u^2}\,du\to 0$。因此该积分收敛且仍等于 $\ln\frac{b}{a}$。
 
 指数核下的两个尺度可以由[[正切换元与指数差商积分|正切换元]]自然产生。若再令 $u=e^{-t}$，就得到[[对数分母的幂差积分与多项式积分|对数分母的幂差积分]]，也能直接从幂指数求导证明。
+
+### 根号端点与双曲正弦同时出现时
+
+对 $\alpha>0$ 记 $\delta=\pi\alpha$。要算
+$$
+\lim_{\alpha\downarrow0}\left(
+\frac1{2\alpha}-\int_1^\infty\frac{dx}{\sinh(\delta x)\sqrt{x^2-1}}
+\right),
+$$
+先把第一项也写在相同的积分号里。由 $x=\sec\theta$ 有 $\int_1^\infty dx/(x\sqrt{x^2-1})=\pi/2$，所以括号内为
+$$
+\int_1^\infty\left(\frac1{\delta x}-\frac1{\sinh(\delta x)}\right)
+\frac{dx}{\sqrt{x^2-1}}
+=\int_0^\infty G\big(\sqrt{y^2+\delta^2}\big)\,dy ,
+$$
+其中令 $y=\delta\sqrt{x^2-1}$，$G(u)=(1/u-1/\sinh u)/u$。这样变换把会移动的端点固定在零处，根号也不再出现在分母的奇异位置。
+
+由 $\sinh u=u+u^3/6+O(u^5)$ 有 $G(0+)=1/6$，而 $u\ge1$ 时 $0\le G(u)\le1/u^2$。因而在任意有限区间上一致收敛到 $G(y)$，上限 $R\ge1$ 以外的尾部至多为 $1/R$。极限就是 $\int_0^\infty G(y)\,dy$。
+
+最后利用 $\coth(y/2)-\coth y=1/\sinh y$。令 $F(y)=\coth y-1/y$，则 $F(0+)=0,\ F(\infty)=1$，故
+$$
+\begin{aligned}
+\int_\varepsilon^R G(y)\,dy
+&=\int_\varepsilon^R \frac{F(y)-F(y/2)}y\,dy\\
+&=\int_{R/2}^R\frac{F(t)}t\,dt
+-\int_{\varepsilon/2}^{\varepsilon}\frac{F(t)}t\,dt
+\longrightarrow(1-0)\ln2 .
+\end{aligned}
+$$
+两段上 $dt/t$ 的总质量都等于 $\ln2$，而 $F$ 分别一致趋于一和零。
 
 > [[00 积分计算与特殊函数总览|06 · 积分计算与特殊函数]]　›　[[00 积分计算与特殊函数总览#07 · Frullani 积分与平移差分|Frullani 积分与平移差分]]　·　专题内顺序 **01 / 03**
 

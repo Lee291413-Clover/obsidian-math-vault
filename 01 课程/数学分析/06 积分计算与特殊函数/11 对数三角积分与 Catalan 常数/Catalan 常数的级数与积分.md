@@ -18,11 +18,11 @@ aliases:
 专题序号: 11
 专题内顺序: 3
 专题内总数: 5
-顺序: 208
+顺序: 259
 原稿链接: "[数分.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E6%95%B0%E5%88%86.docx)"
 ---
 
-## 命题
+## definition
 
 $$
 G:=\sum\limits_{0}^{\infty}\frac{(-1)^{n}}{(2n+1)^{2}}=\int_{0}^{1}\frac{\arctan x}{x}dx=0.9159\cdots

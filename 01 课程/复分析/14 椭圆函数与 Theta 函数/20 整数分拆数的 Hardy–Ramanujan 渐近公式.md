@@ -7,7 +7,7 @@ tags:
 顺序: 313
 ---
 
-## 命题
+## theorem
 
 记 $p(n)$ 为正整数 $n$ 的分拆数，$K=\pi\sqrt{2/3},\ N=n-1/24$。当 $n\to\infty$，
 

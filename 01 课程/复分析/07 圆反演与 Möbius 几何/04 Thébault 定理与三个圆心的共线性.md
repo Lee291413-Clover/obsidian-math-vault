@@ -7,7 +7,7 @@ tags:
 顺序: 181
 ---
 
-## 命题
+## theorem
 
 在 $\triangle ABC$ 中取 $D$ 为 $BC$ 的内点。两个圆都在外接圆内且与之内切，在 $A$ 所在的半平面与 $BC$ 相切，并分别内切于角 $BDA,ADC$ 的两条边。记其圆心为 $O_1,O_2$，三角形内心为 $I$。令 $\theta=\angle ADC,\ t=\tan(\theta/2)$，则
 

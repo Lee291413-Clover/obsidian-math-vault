@@ -10,7 +10,7 @@ tags:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## proposition
 
 推广:将 $\mu(X)<\infty$ 替换成 $|f_{1}|,|f_{2}|\cdots|f|\le g\in L^{1}$ (利用 $g$ 制造一个有限测度空间)
 

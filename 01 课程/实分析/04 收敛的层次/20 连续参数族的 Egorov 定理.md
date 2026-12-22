@@ -7,7 +7,7 @@ tags:
 顺序: 143
 ---
 
-## 命题
+## theorem
 
 设 $\mu(X)<\infty$，$f_t$ 为实值可测函数，$t\ge0$，且 $f_t(x)\to f(x)$ 在 $t\to\infty$ 时几乎处处成立，$f$ 可测。若
 $$

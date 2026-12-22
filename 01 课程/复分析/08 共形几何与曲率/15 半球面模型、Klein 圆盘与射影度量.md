@@ -7,7 +7,7 @@ tags:
 顺序: 207
 ---
 
-## 命题
+## definition
 
 从[[13 Poincaré 圆盘、双曲距离与 Schwarz–Pick 不等式|Poincaré 圆盘]]的点 $z$ 作南极投影的逆映射到上半球，再铅直投影到赤道面，得 Klein 圆盘的坐标
 

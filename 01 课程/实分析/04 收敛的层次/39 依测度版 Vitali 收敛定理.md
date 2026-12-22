@@ -9,7 +9,7 @@ tags:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## theorem
 
 **Remark:** 将 $f_{n}\to f$ a.e.换成 $f_{n}\mathop{\to}\limits^{\mu}f$ 结论依然成立,证明方法是反证+Riesz子列
 

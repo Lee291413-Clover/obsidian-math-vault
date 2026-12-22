@@ -9,7 +9,7 @@ aliases:
 顺序: 123
 ---
 
-## 命题
+## theorem
 
 设 $f_n\in C([a,b])$，具有共同的绝对值上界 $|f_n|\le M$，且每一点都有 $f_n(x)\to0$。则仅用 Riemann 积分与紧性就能证明
 $$

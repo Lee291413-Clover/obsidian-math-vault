@@ -7,7 +7,7 @@ tags:
 顺序: 216
 ---
 
-## 命题
+## theorem
 
 非空域 $D\subsetneq\mathbb C$ 与单位圆盘 $E$ 双全纯等价，当且仅当 $D$ 单连通。对 $p\in D$，恰有一个双全纯映射 $f:D\to E$ 满足
 

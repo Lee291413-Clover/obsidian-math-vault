@@ -7,7 +7,7 @@ tags:
 顺序: 274
 ---
 
-## 命题
+## proposition
 
 取 $\nu>-1/2,\ x>0$。第一类 Bessel 函数满足
 

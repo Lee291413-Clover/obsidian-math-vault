@@ -7,7 +7,7 @@ tags:
 顺序: 146
 ---
 
-## 命题
+## theorem
 
 设 $f$ 是 $\mathbb R^d$ 上实值 Lebesgue 可积函数。对每个 $\varepsilon>0$，存在上半连续的 $u$ 和下半连续的 $v$，使
 $$

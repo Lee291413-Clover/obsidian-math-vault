@@ -7,7 +7,7 @@ tags:
 顺序: 219
 ---
 
-## 命题
+## proposition
 
 设 $0\in D_0\subset E$ 单连通。每步若 $D_j\ne E$，取 $a_j\in\partial D_j$，使
 

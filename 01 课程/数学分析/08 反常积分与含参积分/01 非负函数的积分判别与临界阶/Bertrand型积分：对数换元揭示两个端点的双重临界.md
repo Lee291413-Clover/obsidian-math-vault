@@ -22,10 +22,10 @@ updated: 2026-12-19
 专题序号: 1
 专题内顺序: 2
 专题内总数: 6
-顺序: 232
+顺序: 301
 ---
 
-## 命题
+## proposition
 
 考察 Bertrand 型反常积分
 
@@ -150,6 +150,26 @@ $$
 - **Cauchy 积分判别法与 Bertrand 级数**：因为当 $p>0,q>0$ 时 $f(x)=\frac{1}{x^p(\ln x)^q}$ 在 $[2,\infty)$ 单调递减，Bertrand 级数 $\sum_{n=2}^\infty\frac{1}{n^p(\ln n)^q}$ 与 $\int_2^\infty\frac{dx}{x^p(\ln x)^q}$ 同敛散（即 $p>1$ 或 $p=1,q>1$）。
 
 - [[无穷积分尾部控制与对数尺度判别]]　代换 $u=\ln x$ 后，原来的两端分别对应 $u=0$ 和 $u=\infty$，要分别检查可积性。
+
+## 注意
+
+### 光靠递增不能逐层推出发散
+
+即使 $f>e$ 严格递增，前两个积分发散也不能推出第三个发散，
+$$
+\int_1^\infty\frac{dx}{f(x)},\qquad
+\int_1^\infty\frac{dx}{x\ln f(x)},\qquad
+\int_1^\infty\frac{dx}{x\ln f(x)\ln\ln f(x)} .
+$$
+要让前两个积分每段都贡献固定的量，同时让最后一项可求和，取 $A_n=\exp(\exp(n^2))$，$n\ge1$。在 $[A_{n-1},A_n)$ 上令 $f(x)=A_n+x$（$n\ge2$），首段 $[1,A_1)$ 也令 $f(x)=A_1+x$。
+
+由于 $A_n\le f(x)\le2A_n$，第一项的分段积分至少为 $(A_n-A_{n-1})/(2A_n)\to1/2$。第二项的分段积分介于
+$$
+\frac{\ln A_n-\ln A_{n-1}}{\ln(2A_n)}
+\quad\text{与}\quad
+\frac{\ln A_n-\ln A_{n-1}}{\ln A_n}
+$$
+之间，两端都趋于一。第三项的分段积分至多是第二项的 $1/n^2$，于是收敛。
 
 ## 应用和例子
 

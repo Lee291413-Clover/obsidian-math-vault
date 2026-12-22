@@ -13,7 +13,7 @@ aliases:
 原稿链接: "[复分析.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E5%A4%8D%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## theorem
 
 C-R equations: $z=x+iy$ , $f(z)=u(x,y)+iv(x,y)$ . $f$ 可微iff $\frac{\partial u}{\partial x}=\frac{\partial v}{\partial y},\frac{\partial u}{\partial y}=-\frac{\partial v}{\partial x}$
 

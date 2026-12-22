@@ -13,7 +13,7 @@ aliases:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## theorem
 
 Arzela-Ascoli Theorem:def点态像集 $\forall a\in X$ , $F_{a}=\{f(a):f\in F\}$
 
@@ -124,7 +124,7 @@ thus $\mathcal{G}$ is compact in紧开拓扑
 
 ## 证明的直观思路
 
-任意多个紧空间的乘积仍紧，先借[[32 Tychonoff 乘积定理|Tychonoff 乘积定理]]取得逐点拓扑下的紧集。接着要解决两个关键问题：闭包中新增的函数是否依然连续？逐点拓扑下的紧性又如何传递到更细的紧开拓扑？这两步都依赖于等度连续性。
+任意多个紧空间的乘积仍紧，先借[[48 Tychonoff 乘积定理|Tychonoff 乘积定理]]取得逐点拓扑下的紧集。接着要解决两个关键问题：闭包中新增的函数是否依然连续？逐点拓扑下的紧性又如何传递到更细的紧开拓扑？这两步都依赖于等度连续性。
 
 ## 复盘
 

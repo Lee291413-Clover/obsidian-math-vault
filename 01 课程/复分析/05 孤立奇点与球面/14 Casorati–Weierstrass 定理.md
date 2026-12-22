@@ -7,7 +7,7 @@ tags:
 来源: 补充推论与讲解
 ---
 
-## 命题
+## theorem
 
 **Casorati–Weierstrass 定理。** 若 $a$ 是本性奇点，那么对任意 $b\in\mathbb C$、任意 $\varepsilon>0$，在每个足够小的去心邻域中都有点 $z$ 满足 $|f(z)-b|<\varepsilon$。
 

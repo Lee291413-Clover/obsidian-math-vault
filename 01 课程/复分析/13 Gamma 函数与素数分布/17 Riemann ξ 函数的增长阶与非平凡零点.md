@@ -7,7 +7,7 @@ tags:
 顺序: 285
 ---
 
-## 命题
+## proposition
 
 令
 

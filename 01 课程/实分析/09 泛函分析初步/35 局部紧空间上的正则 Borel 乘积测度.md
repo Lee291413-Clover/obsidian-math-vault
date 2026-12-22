@@ -7,7 +7,7 @@ tags:
 顺序: 389
 ---
 
-## 命题
+## theorem
 
 设 $X,Y$ 为局部紧 Hausdorff 空间，$\mu,\nu$ 为相应的正 Borel 测度，均在紧集上有限，对所有 Borel 集外正则，对开集内正则。则 $X\times Y$ 上有唯一满足相同条件的 Borel 测度 $\rho$，使对每个 $f\in C_c(X\times Y)$，
 $$

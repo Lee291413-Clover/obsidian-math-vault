@@ -11,7 +11,7 @@ tags:
 原稿定位: ["第 723 段"]
 ---
 
-## 命题
+## theorem
 
 **Theorem:** Ky Fan度量的完备性
 

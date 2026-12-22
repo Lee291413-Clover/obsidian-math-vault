@@ -10,7 +10,7 @@ tags:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## proposition
 
 **Corollary:**  $f\in L^{1}(m)\Rightarrow F(x)=\int_{-\infty}^{x} f(t)dt\in \mathrm{NBV}$ and is absolutely continuous, ${F'}=f$ a.e.
 

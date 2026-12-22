@@ -7,7 +7,7 @@ tags:
 顺序: 302
 ---
 
-## 命题
+## proposition
 
 设 $\tau\in\mathbb H$。撇号表示删去 $(n,m)=(0,0)$。记
 

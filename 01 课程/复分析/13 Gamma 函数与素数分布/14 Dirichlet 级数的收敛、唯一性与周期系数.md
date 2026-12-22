@@ -7,7 +7,7 @@ tags:
 顺序: 282
 ---
 
-## 命题
+## theorem
 
 对复数列 $a_n$ 记 $A_n=\sum_{j\le n}a_j$，$D(s)=\sum_{n\ge1}a_nn^{-s}$。
 - 若 $A_n$ 有界，则级数在 $\Re s>0$ 局部一致收敛，$D$ 全纯。

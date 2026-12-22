@@ -7,7 +7,7 @@ tags:
 顺序: 220
 ---
 
-## 命题
+## theorem
 
 设 $D$ 是有界域，边界是一条 Jordan 曲线，即存在连续双射 $j:\partial E\to\partial D$。若 $F:E\to D$ 双全纯，则 $F$ 唯一地延拓为同胚
 

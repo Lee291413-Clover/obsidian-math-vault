@@ -21,10 +21,10 @@ aliases:
 专题序号: 12
 专题内顺序: 2
 专题内总数: 2
-顺序: 212
+顺序: 263
 ---
 
-## 命题
+## proposition
 
 对任意参数 $\alpha>0$，反常积分 $\int_0^\infty e^{-\alpha x}|\sin x|\,\mathrm{d}x$ 收敛，且其值为
 

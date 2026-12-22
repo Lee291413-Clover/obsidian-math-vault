@@ -7,7 +7,7 @@ tags:
 顺序: 273
 ---
 
-## 命题
+## definition
 
 记 $(a)_0=1,\ (a)_n=a(a+1)\cdots(a+n-1)$。当 $c\notin\{0,-1,-2,\ldots\}$，
 

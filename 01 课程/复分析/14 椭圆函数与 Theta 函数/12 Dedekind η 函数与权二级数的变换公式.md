@@ -7,7 +7,7 @@ tags:
 顺序: 305
 ---
 
-## 命题
+## theorem
 
 在 $\mathbb H$ 上定义
 

@@ -10,7 +10,7 @@ tags:
 原稿链接: "[复分析.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E5%A4%8D%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## theorem
 
 **Theorem:**  $f\in\mathcal{M}(\overline{\mathbb{C}})$ ,then $f$ is a rational function, $f(z)=g(z)+\sum\limits_{s\in\mathbb{C}} h_{s}(\frac{1}{z-s})$
 

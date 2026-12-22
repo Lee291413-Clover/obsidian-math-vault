@@ -11,7 +11,7 @@ tags:
 原稿定位: ["原稿第 1209 段"]
 ---
 
-## 命题
+## lemma
 
 **Lemma:** if $F\in BV$ is real-valued,then $T_{F}\pm F$ is increasing
 

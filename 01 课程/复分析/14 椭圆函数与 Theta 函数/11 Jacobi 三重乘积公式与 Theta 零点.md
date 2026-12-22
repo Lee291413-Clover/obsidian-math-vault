@@ -7,7 +7,7 @@ tags:
 顺序: 304
 ---
 
-## 命题
+## theorem
 
 写 $q=e^{\pi i\tau},\ u=e^{2\pi iz},\ h=(1+\tau)/2$。则
 

@@ -11,7 +11,7 @@ tags:
 原稿定位: ["原稿第 547 段"]
 ---
 
-## 命题
+## lemma
 
 Fatou´s Lemma:if $\{f_{n}\}\subset L^{+}$ ,then $\int\underline{\lim}f_{n}\le\underline{\lim}\int f_{n}\le\overline{\lim}\int f_{n}\le\int\overline{\lim}f_{n}$
 

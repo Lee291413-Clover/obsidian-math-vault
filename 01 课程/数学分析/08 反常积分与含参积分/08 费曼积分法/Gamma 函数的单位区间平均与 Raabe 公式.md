@@ -13,10 +13,10 @@ aliases:
 方法分组: "Beta 与 Gamma 函数的参数积分"
 专题内顺序: 23
 专题内总数: 27
-顺序: 288
+顺序: 360
 ---
 
-## 命题
+## proposition
 
 $$
 \int_1^3\ln\Gamma(x)\,dx=\ln\pi+3\ln2-3.

@@ -17,12 +17,12 @@ aliases:
 大类序号: 9
 专题: "振荡积分与周期平均"
 专题序号: 7
-专题内顺序: 3
-专题内总数: 5
-顺序: 325
+专题内顺序: 7
+专题内总数: 9
+顺序: 406
 ---
 
-## 命题
+## theorem
 
 设 $g$ 在 $(0,+\infty)$ 上有界可测（记 $M=\|g\|_\infty<\infty$），且其 Cesàro 平均存在极限
 
@@ -172,17 +172,58 @@ $$
 
 若只假设 $\frac{1}{x}\int_0^x g(t)\,\mathrm{d}t\to A$ 而允许 $g$ 无界，定理对一般 $f\in L^1(0,+\infty)$ 未必成立。例如在每个整数 $t=n\ge 1$ 附近构造宽度为 $n^{-2}$、高度为 $n$ 的狭窄脉冲，其积分贡献之和满足 $\int_0^x g(t)\,\mathrm{d}t = O(\ln x) = o(x)$（故 $A=0$），且对 $C_c^1$ 函数仍有 $\int \varphi(y)g(xy)\,\mathrm{d}y\to 0$；但由于 $\|g\|_\infty=+\infty$，可以构造在伸缩脉冲位置附近集中质量的 $L^1$ 函数 $f$，使 $\int_0^\infty f(y)g(xy)\,\mathrm{d}y$ 不趋于零。可见一致有界性正是从稠密子空间延拓到整个 $L^1$ 的安全阀。
 
+### 两侧的平均值及其逆命题
+
+若 $g$ 在实轴上有界可测，$A_\pm=\lim_{t\to\pm\infty}t^{-1}\int_0^t g$ 均存在，则对 $f\in L^1(\mathbb R)$，
+$$
+\lim_{\lambda\to+\infty}\int_{\mathbb R} f(x)g(\lambda x)\,dx
+=A_-\int_{-\infty}^0f+A_+\int_0^\infty f .
+$$
+负半轴作 $x=-u$ 即得。只知正半轴的均值时，取 $g=\mathbf1_{(0,\infty)}$ 即能看出不能用一个常数代替两者。
+
+反过来，若在某一 $[a,b]$（$a<b,\ b>0$）上对所有连续权都有极限 $A\int_a^b f$，则 $A_+=A$。取 $\max(a,0)<c<d<b$，用两端线性过渡的连续函数逼近 $\mathbf1_{[c,d]}$。因 $g$ 有界，误差不超过 $\|g\|_\infty$ 乘权的 $L^1$ 误差。故令 $G(t)=t^{-1}\int_0^t(g-A)$，$r=c/d$，有
+$$
+G(t)-rG(rt)=\frac1{d}\int_c^d(g(tx/d)-A)\,dx\to0 .
+$$
+由 $G$ 有界，$L=\limsup_{t\to\infty}|G(t)|$ 满足 $L\le rL$。因 $0<r<1$，必有 $L=0$。
+
+## 推广
+
+### Abel 平均与 Cesàro 平均
+
+设 $f\ge0$ 在半轴局部可积，$M(T)=T^{-1}\int_0^T f$，$A(\lambda)=\lambda\int_0^\infty e^{-\lambda t}f(t)\,dt$。非负换序给出
+$$
+A(\lambda)=\lambda^2\int_0^\infty e^{-\lambda T}T M(T)\,dT
+=\int_0^\infty ue^{-u}M(u/\lambda)\,du .
+$$
+权的积分为一。固定 $R>0$，第一式在 $[0,R]$ 部分至多为 $\lambda^2R\int_0^R f$，因而趋于零。在剩余部分用 $\inf_{T\ge R}M(T)$ 和 $\sup_{T\ge R}M(T)$ 夹住平均，剩余权重趋于一。先令 $\lambda\downarrow0$ 再令 $R\to\infty$，便有
+$$
+\liminf_{T\to\infty}M(T)\le\liminf_{\lambda\downarrow0}A(\lambda)
+\le\limsup_{\lambda\downarrow0}A(\lambda)\le\limsup_{T\to\infty}M(T).
+$$
+允许出现无穷大。与[[Cesàro 平均、对数平均与慢振荡条件|数列的平均法]]相同，关键在于固定的前段所占权重趋于零。
+
 ## 高阶/现代视角
 
-### 现代分析视角：弱 $*$ 收敛与泛函一致有界性
+### 每个固定权重看见平均值，随参数改变的权重却未必
 
-在泛函分析中，可将 $g_x(y):=g(xy)$ 视为 $(L^1(0,+\infty))^*\cong L^\infty(0,+\infty)$ 中的一族有界线性泛函：
-
+令 $g_x(y)=g(xy)$、$T_x(f)=\int_0^\infty f(y)g_x(y)\,dy$。对 $x>0$，伸缩保持零测集，故 $\|g_x\|_\infty=\|g\|_\infty=M$。由[[杨氏不等式与赫尔德积分不等式|Hölder 不等式与对偶范数]]，$\|T_x\|\le M$。当 $0<\varepsilon<M$ 时，$\{|g_x|>M-\varepsilon\}$ 总有一个正且有限测度的子集，取这个子集上的归一化符号函数就得反向估计 $\|T_x\|\ge M-\varepsilon$。正文的结论正是
 $$
-T_x(f) = \int_0^\infty f(y)g_x(y)\,\mathrm{d}y, \qquad \|T_x\| = \|g_x\|_\infty = \|g\|_\infty \le M.
+g_x\rightharpoonup^* A\mathbf1\quad\text{于 }L^\infty(0,\infty).
 $$
+所谓弱星收敛，是对每个固定的 $L^1$ 检验函数取极限。若已在稠密的一类 $\varphi$ 上算出极限，对一般 $f$ 只需
+$$
+\left|\int f(g_x-A)\right|
+\le (M+|A|)\|f-\varphi\|_1+\left|\int\varphi(g_x-A)\right|.
+$$
+先选好 $\varphi$ 再令 $x\to\infty$ 即可。这里已经知道范数一致有界，无须再从逐点有界推出它。
 
-Step 2 表明，在 $L^1(0,+\infty)$ 的稠密子空间 $C_c^1(0,+\infty)$（或同样稠密的阶梯函数空间）上，$T_x(\varphi)\to A\int_0^\infty\varphi(y)\,\mathrm{d}y$。配合算子范数一致有界 $\|T_x\|\le M$，由 Banach–Steinhaus 定理（或稠密子集上的等度连续延拓原则）立得 $g_x \rightharpoonup^* A\mathbf{1}$ 于 $L^\infty(0,+\infty)$ 的弱 $*$ 拓扑 $\sigma(L^\infty,L^1)$。这一视角也将离散序列中的 [[Toeplitz定理：趋集中的加权平均保持极限|Toeplitz 定理]]与连续积分中的平均化定理统一起来。
+若 $g(t)=\sin t$，平均值为零，却有 $\|g_x\|_\infty=1$。取随参数改变的 $f_x(y)=\mathbf1_{[0,1]}(y)\sin(xy)$，则 $\|f_x\|_1\le1$，而
+$$
+T_x(f_x)=\int_0^1\sin^2(xy)\,dy
+=\frac12-\frac{\sin(2x)}{4x}\to\frac12.
+$$
+所以不能把“对每个固定权重收敛”改成“在全部单位球权重上一致收敛”。
 
 ## 可提炼出的技术和思想
 
@@ -220,7 +261,21 @@ $$
 > \lim_{x\to+\infty}\int_0^\infty e^{-y}\bigl(3+\sin\sqrt{xy}\bigr)\,\mathrm{d}y = 3\int_0^\infty e^{-y}\,\mathrm{d}y = 3.
 > $$
 
-> [[00 渐近分析与求和总览|09 · 渐近分析与求和]]　›　[[00 渐近分析与求和总览#07 · 振荡积分与周期平均|振荡积分与周期平均]]　·　专题内顺序 **03 / 05**
+### 用平滑权求和
+
+设 $S_n=\sum_{j=0}^na_j$ 有界，且 $(S_0+\cdots+S_n)/(n+1)\to A$。若 $w\in C^1[0,\infty)$，$w(0)=1,\ w(\infty)=0,\ w'\in L^1$，则
+$$
+\lim_{t\downarrow0}\sum_{n\ge0}a_n w(nt)=A .
+$$
+令 $g(x)=S_{\lfloor x\rfloor}$。其积分平均也趋于 $A$，因为最后一个不足一的区间只贡献有界的误差。对每个 $t>0$ 分部求和，末项由 $S_n$ 有界且 $w(nt)\to0$ 消去，
+$$
+\sum_{n\ge0}a_nw(nt)
+=\sum_{n\ge0}S_n\big[w(nt)-w((n+1)t)\big]
+=-\int_0^\infty g(y/t)w'(y)\,dy .
+$$
+中间级数的绝对值之和至多为 $\sup_n|S_n|\int|w'|$，也就证明了左边本身收敛。应用本页的伸缩平均，极限为 $-A\int_0^\infty w'=A$。例如 $w(y)=e^{-y}$ 给出 Abel 求和。
+
+> [[00 渐近分析与求和总览|09 · 渐近分析与求和]]　›　[[00 渐近分析与求和总览#07 · 振荡积分与周期平均|振荡积分与周期平均]]　·　专题内顺序 **07 / 09**
 
 ---
 [[快速周期调制的平均：非零频率被平均掉|上一页]]　·　[[数学分析导读|数学分析导读]]　·　[[周期尖峰核的平均：离散化后的Riemann逼近|下一页]]

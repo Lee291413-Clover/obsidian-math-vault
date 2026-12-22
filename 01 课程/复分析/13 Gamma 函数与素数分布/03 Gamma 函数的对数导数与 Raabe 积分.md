@@ -7,7 +7,7 @@ tags:
 顺序: 271
 ---
 
-## 命题
+## proposition
 
 令 $\psi=\Gamma'/\Gamma$。避开 $0,-1,-2,\ldots$，有
 

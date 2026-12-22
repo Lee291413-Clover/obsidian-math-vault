@@ -7,7 +7,7 @@ tags:
 顺序: 184
 ---
 
-## 命题
+## definition
 
 设 $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$，$\Delta=ad-bc\ne0$。分式线性变换
 

@@ -7,7 +7,7 @@ tags:
 顺序: 297
 ---
 
-## 命题
+## definition
 
 对 $\Lambda=\mathbb Z+\tau\mathbb Z,\ \Im\tau>0$，令
 

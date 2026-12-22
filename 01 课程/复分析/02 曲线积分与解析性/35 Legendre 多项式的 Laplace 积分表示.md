@@ -7,7 +7,7 @@ tags:
 顺序: 62
 ---
 
-## 命题
+## proposition
 
 对 $n\ge0$，令
 
@@ -60,6 +60,10 @@ $$
 $$
 |x+s\cos t|^2=x^2+(1-x^2)\cos^2t\le1\quad\Longrightarrow\quad |P_n(x)|\le1.
 $$
+
+## 应用和例子
+
+同一个 Rodrigues 公式在实区间上可直接分部积分，得到[[28 Legendre 多项式的正交性、递推与微分方程|Legendre 多项式的正交性、递推与微分方程]]。
 
 ---
 [[34 Cauchy 估计|上一页]]　·　[[复分析导读|复分析目录]]　·　[[36 Morera 定理|下一页]]

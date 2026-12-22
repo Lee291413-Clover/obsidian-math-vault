@@ -7,7 +7,7 @@ tags:
 顺序: 293
 ---
 
-## 命题
+## theorem
 
 设 $\Omega\subset\mathbb R^2$ 是有界开集，$\Gamma=\partial\Omega$。则
 $$

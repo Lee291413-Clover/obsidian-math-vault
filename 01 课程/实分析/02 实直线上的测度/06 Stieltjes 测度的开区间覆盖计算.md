@@ -10,7 +10,7 @@ tags:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## lemma
 
 **Lemma:** for any $E\in\mathcal{M}_{\mu}$ , $\mu(E)=\inf\{\sum\limits_{1}^{\infty}\mu((a_{j},b_{j})):E\subset\bigcup\limits_{1}^{\infty}(a_{j},b_{j})\}$
 

@@ -7,7 +7,7 @@ tags:
 顺序: 303
 ---
 
-## 命题
+## theorem
 
 设 $\tau\in\mathbb H,\ q=e^{\pi i\tau}$，记
 

@@ -7,7 +7,7 @@ tags:
 顺序: 264
 ---
 
-## 命题
+## proposition
 
 令 $L=\sum_{j=0}^n a_j D^j$，$D=d/dt$，$a_n\ne0$，$P(z)=\sum_{j=0}^n a_j(iz)^j$。若 $f\in C_c^2(\mathbb R)$，取实数 $c$ 避开 $P$ 的所有根的虚部，沿 $L_c=\mathbb R+ic$ 从左向右积分，则
 

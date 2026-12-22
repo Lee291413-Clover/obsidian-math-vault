@@ -7,7 +7,7 @@ tags:
 顺序: 283
 ---
 
-## 命题
+## theorem
 
 当 $\sigma=\Re s>1$，有
 

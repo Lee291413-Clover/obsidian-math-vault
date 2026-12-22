@@ -7,7 +7,7 @@ tags:
 顺序: 221
 ---
 
-## 命题
+## theorem
 
 设 $P$ 为简单多边形的内部，正向各顶点 $a_j$ 的内角为 $\pi\alpha_j$，$0<\alpha_j<2$，令 $\beta_j=1-\alpha_j$。双全纯映射 $F:\mathbb H\to P$ 若满足 $F(\infty)$ 在开边上，则存在 $A_1<\cdots<A_n$、$c\ne0$、$d\in\mathbb C$ 使
 

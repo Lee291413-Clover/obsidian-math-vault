@@ -10,7 +10,7 @@ tags:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## definition
 
 Borel $\sigma$ -Algebra on $X$ : $\mathcal{B}_{X}$ := $\sigma(\tau)$ on $(X,\tau)$ $\mathcal{B}_{\overline{\mathbb{R}}}=\{E\subset\overline{\mathbb{R}}:E\cap\mathbb{R}\in\mathcal{B}_{\mathbb{R}}\}$ , $\overline{\mathbb{R}}=[-\infty,+\infty]$
 
@@ -97,7 +97,7 @@ $$
 
 图中 $G$ 表示开集，$F$ 表示闭集，添一个下标 $\delta$ 意味着取可数交，添一个 $\sigma$ 意味着取可数并。横排和交叉的符号都表示包含关系。例如左上方的 $G$ 包含于右下方的 $F_\sigma$，正是上面取补所得的结论。
 
-在实线上，$\mathbb Q$ 虽为 $F_\sigma$，却不可能是 $G_\delta$。否则写成 $\mathbb Q=\bigcap_nU_n$ 时，每个开集 $U_n$ 都含有稠密的 $\mathbb Q$。枚举 $\mathbb Q=\{q_k:k\ge1\}$，由[[32 Baire 范畴定理]]，下列可数多个稠密开集的交应当稠密，实际上却有
+在实线上，$\mathbb Q$ 虽为 $F_\sigma$，却不可能是 $G_\delta$。否则写成 $\mathbb Q=\bigcap_nU_n$ 时，每个开集 $U_n$ 都含有稠密的 $\mathbb Q$。枚举 $\mathbb Q=\{q_k:k\ge1\}$，由[[45 Baire 范畴定理]]，下列可数多个稠密开集的交应当稠密，实际上却有
 
 $$
 \bigcap_nU_n\ \cap\ \bigcap_k(\mathbb R\setminus\{q_k\})

@@ -7,7 +7,7 @@ tags:
 顺序: 121
 ---
 
-## 命题
+## theorem
 
 设 $f:[a,b]\to\mathbb R$，$a<b$。给定分割 $P:a=t_0<\cdots<t_m=b$，在每个小区间任选标记点 $\xi_j\in[t_{j-1},t_j]$。记
 

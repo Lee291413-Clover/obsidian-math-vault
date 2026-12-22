@@ -7,7 +7,7 @@ tags:
 顺序: 291
 ---
 
-## 命题
+## definition
 
 令 $q\ge2$ 为整数，$G=(\mathbb Z/q\mathbb Z)^\times$ 为可逆剩余类乘法群，$\varphi(q)=|G|$。群同态 $\chi:G\to\{z:|z|=1\}$ 称为特征。按模 $q$ 延为整数上的周期函数，在与 $q$ 不互素处令其为零。主特征 $\chi_0$ 在 $G$ 上恒为一。
 模 $q$ 恰有 $\varphi(q)$ 个这样的特征。若 $(\ell,q)=1$，

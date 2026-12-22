@@ -9,7 +9,7 @@ tags:
 原稿链接: "[拓扑.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E6%8B%93%E6%89%91.docx)"
 ---
 
-## 命题
+## proposition
 
 De Morgan: $B\setminus\cup A_{i}=\cap(B\setminus A_{i})$ $B\setminus\cap A_{i}=\cup(B\setminus A_{i})$
 
@@ -27,7 +27,7 @@ $$
 x\notin\bigcap_i A_i\iff \exists i,\ x\notin A_i\iff x\in\bigcup_i(B\setminus A_i)\text{。}
 $$
 
-以后取 $B=X$，就能将开集的任意并、有限交翻译成闭集的任意交、有限并。见[[03 拓扑的三条公理|拓扑的三条公理]]。
+以后取 $B=X$，就能将开集的任意并、有限交翻译成闭集的任意交、有限并。见[[09 拓扑的三条公理|拓扑的三条公理]]。
 
 ## 证明的直观思路
 

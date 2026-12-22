@@ -10,7 +10,7 @@ tags:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## theorem
 
 **Theorem:**  $X$ (非紧)is LCH,a closed subalgebra $\mathcal{A}\subset C_{0}(X,\mathbb{R})$ separates points,then either
 
@@ -71,7 +71,7 @@ $$
 
 ## 证明的直观思路
 
-先作[[49 单点紧化|单点紧化]]：若代数在 $X$ 内没有公共零点，则可直接套用紧空间版本；若有公共零点 $x_0$，则把 $x_0$ 与 $\infty$ 黏合为同一点，恰好消去唯一无法分离的点对。
+先作[[76 单点紧化|单点紧化]]：若代数在 $X$ 内没有公共零点，则可直接套用紧空间版本；若有公共零点 $x_0$，则把 $x_0$ 与 $\infty$ 黏合为同一点，恰好消去唯一无法分离的点对。
 
 ## 复盘
 

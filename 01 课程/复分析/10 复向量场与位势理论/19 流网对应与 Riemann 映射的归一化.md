@@ -7,7 +7,7 @@ tags:
 顺序: 243
 ---
 
-## 命题
+## proposition
 
 设 $D$ 为非全平面的单连通域，$p\in D$。双全纯映射 $f:D\to E$ 由 $f(p)=0$ 和 $\arg f'(p)=\varphi\bmod 2\pi$ 唯一确定。若两个外域都含无穷远且指定 $\infty\mapsto\infty$，把其中之一映到单位圆外只余一个旋转参数。
 

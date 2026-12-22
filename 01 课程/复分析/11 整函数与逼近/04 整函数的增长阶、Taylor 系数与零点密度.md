@@ -7,7 +7,7 @@ tags:
 顺序: 249
 ---
 
-## 命题
+## definition
 
 设 $f(z)=\sum_{n\ge0}c_nz^n\not\equiv0$ 为整函数，$M(r)=\max_{|z|=r}|f(z)|$，定义增长阶
 

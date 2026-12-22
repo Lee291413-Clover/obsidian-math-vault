@@ -10,7 +10,9 @@ tags:
 原稿链接: "[复分析.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E5%A4%8D%E5%88%86%E6%9E%90.docx)"
 ---
 
-**Definition:**  $D\subset\overline{\mathbb{C}}$ , $f:D\to\overline{\mathbb{C}}$ is meromorphic,iff the following holds
+## definition
+
+$D\subset\overline{\mathbb{C}}$ , $f:D\to\overline{\mathbb{C}}$ is meromorphic,iff the following holds
 
 (a) $f$ is meromorphic in $D\cap\mathbb{C}$
 

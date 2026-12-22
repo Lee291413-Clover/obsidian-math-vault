@@ -7,7 +7,7 @@ tags:
 顺序: 310
 ---
 
-## 命题
+## theorem
 
 设 $r_2(n)=\#\{(a,b)\in\mathbb Z^2:a^2+b^2=n\}$，符号和顺序均计入。对 $n\ge1$，记 $d_j(n)=\#\{d>0:d\mid n,\ d\equiv j\bmod4\}$，则
 

@@ -13,7 +13,7 @@ aliases:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## theorem
 
 2.(Fubini) if $f\in L^{1}(\mu\times\nu)$ ,then $f_{x}\in L^{1}(\nu)$ a.e., $f^{y}\in L^{1}(\mu)$ a.e.
 

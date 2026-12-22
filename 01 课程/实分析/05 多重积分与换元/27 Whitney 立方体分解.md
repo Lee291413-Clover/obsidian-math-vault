@@ -7,7 +7,7 @@ tags:
 顺序: 192
 ---
 
-## 命题
+## theorem
 
 对非空真开集 $\Omega\subsetneq\mathbb R^d$，可以选取至多可数个内部两两不交的二进闭立方体 $Q$，其并为 $\Omega$，并且
 $$

@@ -10,7 +10,7 @@ tags:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## proposition
 
 **Corollary:** LCH is T3.5
 
@@ -30,7 +30,7 @@ tags:
 (2)one-point compactify $X\to X^{*}$ , $X^{*}$ is T4 $\Rightarrow X^{*}$ is T3.5 $\Rightarrow X$ is T3.5
 
 > [!note]- Remark
-> 当 $X$ 非紧时作[[49 单点紧化|单点紧化]]。注意 $F$ 虽在 $X$ 中闭，在 $X^*$ 中却未必闭（例如 $\mathbb R$ 中的 $[0,\infty)$ 逼近无穷远点 $\infty$），因此应改取 $F\cup\{\infty\}$，其补集 $X\setminus F$ 在 $X^*$ 中开，故 $F\cup\{\infty\}$ 在 $X^*$ 中闭；在正规空间 $X^*$ 中分离 $\{x\}$ 与 $F\cup\{\infty\}$ 后限制回 $X$ 即可。若 $X$ 本身已紧，则直接应用[[06 紧 Hausdorff 空间的正规性|紧 Hausdorff 空间的正规性]]。
+> 当 $X$ 非紧时作[[76 单点紧化|单点紧化]]。注意 $F$ 虽在 $X$ 中闭，在 $X^*$ 中却未必闭（例如 $\mathbb R$ 中的 $[0,\infty)$ 逼近无穷远点 $\infty$），因此应改取 $F\cup\{\infty\}$，其补集 $X\setminus F$ 在 $X^*$ 中开，故 $F\cup\{\infty\}$ 在 $X^*$ 中闭；在正规空间 $X^*$ 中分离 $\{x\}$ 与 $F\cup\{\infty\}$ 后限制回 $X$ 即可。若 $X$ 本身已紧，则直接应用[[06 紧 Hausdorff 空间的正规性|紧 Hausdorff 空间的正规性]]。
 
 > [!note]- Remark
 > 这是利用紧支集截断函数的做法，它还要求支集紧。

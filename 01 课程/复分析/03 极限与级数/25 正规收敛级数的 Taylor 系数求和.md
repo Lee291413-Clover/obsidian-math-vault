@@ -9,7 +9,7 @@ tags:
 原稿链接: "[复分析.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E5%A4%8D%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## proposition
 
 4\. $f_{j}(z):=\sum_{k=0}^{\infty} c_{jk}(z-a)^{k}$ be convergent in $U_{r}(a)$ , $\sum_{j=0}^{n} f_{j}\mathop{\to}\limits^{\mathrm{normal}}F$ in $U_{r}(a)$
 

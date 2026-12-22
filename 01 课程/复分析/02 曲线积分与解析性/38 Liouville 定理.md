@@ -12,7 +12,7 @@ aliases:
 原稿链接: "[复分析.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E5%A4%8D%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## theorem
 
 Liouville’s Theorem: $\forall$ bounded entire $f\equiv C$ ,equivalently $f\ne C\Rightarrow f$ is unbounded
 

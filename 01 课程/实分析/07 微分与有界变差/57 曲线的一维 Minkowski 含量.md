@@ -7,7 +7,7 @@ tags:
 顺序: 292
 ---
 
-## 命题
+## theorem
 
 设 $z:[a,b]\to\mathbb R^d$ 连续，$d\ge2$，$\Gamma=z([a,b])$，$L$ 为参数曲线的长度。记
 $$

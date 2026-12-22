@@ -11,10 +11,10 @@ tags:
 方法分组: "Beta 与 Gamma 函数的参数积分"
 专题内顺序: 26
 专题内总数: 27
-顺序: 291
+顺序: 363
 ---
 
-## 命题
+## proposition
 
 $$
 I=\int_0^1\frac{\ln x}{\sqrt{x(1-x^2)}}\,dx

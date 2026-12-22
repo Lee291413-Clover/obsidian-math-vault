@@ -7,7 +7,7 @@ tags:
 顺序: 169
 ---
 
-## 命题
+## proposition
 
 设 $f(z)=\sum_{n=0}^\infty a_nz^n$ 在 $|z|<R$ 全纯。按覆盖次数计算的像面积满足
 

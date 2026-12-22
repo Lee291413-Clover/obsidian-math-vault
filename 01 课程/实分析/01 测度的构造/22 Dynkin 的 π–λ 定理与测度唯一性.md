@@ -10,7 +10,7 @@ aliases:
 顺序: 22
 ---
 
-## 命题
+## theorem
 
 设 $X$ 是一个集合，$\mathcal C,\mathcal D\subseteq\mathcal P(X)$。
 

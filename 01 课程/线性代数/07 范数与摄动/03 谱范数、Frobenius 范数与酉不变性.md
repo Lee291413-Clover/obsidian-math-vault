@@ -3,12 +3,16 @@ tags:
   - math
   - 线性代数
   - 类型/定理
-顺序: 91
+顺序: 132
 ---
 
-## 命题
+## definition
 
-设 $A\in\mathbb C^{m\times n}$ 的秩为 $r$，定义 $\|A\|_F^2=\sum_{i,j}|a_{ij}|^2$。若 $U,V$ 是阶数相合的酉矩阵，则谱范数与 Frobenius 范数都在 $A\mapsto UAV$ 下不变，并且
+设 $A\in\mathbb C^{m\times n}$ 的秩为 $r$，定义 $\|A\|_F^2=\sum_{i,j}|a_{ij}|^2$。
+
+## proposition
+
+若 $U,V$ 是阶数相合的酉矩阵，则谱范数与 Frobenius 范数都在 $A\mapsto UAV$ 下不变，并且
 
 $$
 \|A\|_2\le\|A\|_F=\Big(\sum_{j=1}^r\sigma_j^2\Big)^{1/2}
@@ -71,6 +75,16 @@ $$
 
 第二式先固定 $x$。若 $Ax\ne0$，取 $y=Ax/\|Ax\|_2$ 即达 Cauchy–Schwarz 上界。
 
+## 推广
+
+### 只检验秩一矩阵就够了
+
+设 $P$ 可逆。若对每个 $X$ 都有 $\|PXP^{-1}\|_F=\|X\|_F$，取 $X=uv^*$，由 $\|uv^*\|_F=\|u\|\|v\|$ 得
+$$
+\|Pu\|\cdot\|(P^{-1})^*v\|=\|u\|\cdot\|v\|.
+$$
+固定任意一个非零 $v$，得 $\|Pu\|=c\|u\|$ 对所有 $u$ 成立，$c>0$ 与 $u$ 无关。由极化，$P^*P=c^2I$，即 $P$ 是酉矩阵的正数倍。反过来，数乘因子在相似变换中抵消，故范数保持。实数域将酉改为正交即可。
+
 ## 高阶/现代视角
 
 对 $A\ne0$，称 $\operatorname{sr}(A)=\|A\|_F^2/\|A\|_2^2$ 为**稳定秩**。每个方向的权重是其奇异值与最大奇异值之比的平方，故 $1\le\operatorname{sr}(A)\le r$。例如 $A=\operatorname{diag}(1,\varepsilon,\ldots,\varepsilon)$ 在 $0<\varepsilon<1$ 时始终满秩，而稳定秩为 $1+(n-1)\varepsilon^2$。当维数固定、$\varepsilon\downarrow0$ 时，它连续地趋向一。
@@ -114,6 +128,54 @@ $$
 $$
 
 把前面的缩放因子换成 $\max(m,n)$ 仍然次乘。事实上 $\max(m,n)\max(n,k)\ge n\max(m,k)$，分别考虑 $m\ge k$ 和 $k\ge m$ 即可。
+
+### 用一个迹等式检验自伴性
+
+将要证明为零的 $A-A^*$ 代入 Frobenius 范数，展开得
+$$
+\|A-A^*\|_F^2=2\|A\|_F^2-2\operatorname{Re}\operatorname{tr}(A^2).
+$$
+因此只要 $\operatorname{Re}\operatorname{tr}(A^2)=\operatorname{tr}(A^*A)$，就有 $A=A^*$。条件 $A^2=A^*A$ 与 $A^2=AA^*$ 都能推出这个迹等式。单从 $A(A-A^*)=0$ 一类乘积等式消因子需要可逆性，平方范数没有这个限制。
+
+### 奇异值给出的谱环带
+
+若 $Ax=\lambda x$，$\|x\|=1$，则由奇异值分解 $\sigma_{\min}(A)\le\|Ax\|=|\lambda|\le\sigma_{\max}(A)$。特别地，给对角阵 $\operatorname{diag}(a_i)$ 的左边或右边乘任意酉矩阵，所有特征值仍在 $\min_i|a_i|\le |z|\le\max_i|a_i|$ 的环带内。这里保留的是最小、最大伸缩率，各个特征值的模却可能变化。
+
+### 将迹配给像空间的投影
+
+令 $P$ 为到 $\operatorname{im}A$ 的正交投影，则 $PA=A$。用 Frobenius 内积的 Cauchy 不等式，
+$$
+|\operatorname{tr}A|^2=|\operatorname{tr}(P^*A)|^2
+\le\|P\|_F^2\|A\|_F^2=r(A)\|A\|_F^2 .
+$$
+当 $A\ne0$ 时，取等当且仅当 $A$ 为这个正交投影的标量倍。零矩阵也取等。
+
+例如 $k$ 阶实矩阵 $M$ 对角元全正，且 $(\operatorname{tr}M)^2>(k-1)\|M\|_F^2$，则 $\det M>0$。把所有非对角元同时乘以 $t\in[0,1]$，迹不变，Frobenius 范数不增。于是全程秩都大于 $k-1$，行列式不经过零。$t=0$ 时符号为正，故 $t=1$ 也为正。
+
+另取任意 $j$ 阶主块 $H$，将其余 $k-j$ 个对角元排成向量 $d$。若 $(\operatorname{tr}H)^2\le(j-1)\|H\|_F^2$，则
+$$
+\begin{aligned}
+\operatorname{tr}M
+&\le\sqrt{j-1}\,\|H\|_F+\sqrt{k-j}\,\|d\|_2\\
+&\le\sqrt{k-1}\,(\|H\|_F^2+\|d\|_2^2)^{1/2}
+\le\sqrt{k-1}\,\|M\|_F,
+\end{aligned}
+$$
+与假设矛盾。故每个主块都满足相应阶数的严格迹界，其行列式均为正。
+
+### 固定一个特征值后分配其余的和
+
+若 $A$ 为 $n\ge2$ 阶实对称矩阵，取绝对值最大的特征值 $\lambda$，记其余特征值之和为 $s$。则
+$$
+\begin{aligned}
+\|A\|_F^2+\frac{(\operatorname{tr}A)^2}{n-1}
+&\ge\lambda^2+\frac{s^2+(\lambda+s)^2}{n-1}\\
+&=\frac{2n-1}{2n-2}\lambda^2+\frac{2(s+\lambda/2)^2}{n-1}.
+\end{aligned}
+$$
+第一步是对其余 $n-1$ 个特征值用 Cauchy 不等式。因 $\lambda^2=\|A\|_2^2$，可将右端下界写成 $\frac{2n-1}{2n-2}\|Av\|^2/\|v\|^2$，其中 $v\ne0$。当其余特征值全为 $-\lambda/(2n-2)$ 且 $v$ 取在 $\lambda$ 的特征方向时取等，故常数不能提高。
+
+对任意非零实矩阵 $V\in\mathbb R^{n\times m}$，逐列使用 $\|Av_j\|^2\le\lambda^2\|v_j\|^2$ 再求和，得到同一下界 $\frac{2n-1}{2n-2}\|AV\|_F^2/\|V\|_F^2$。只取一列非零便能达到原来的等号。
 
 ---
 [[02 诱导矩阵范数与相容性|上一页]]　·　[[线性代数导读|线性代数目录]]　·　[[04 Gelfand 公式与矩阵幂的增长率|下一页]]

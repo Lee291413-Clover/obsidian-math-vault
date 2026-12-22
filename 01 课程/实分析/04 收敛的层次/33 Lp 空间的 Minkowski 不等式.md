@@ -7,7 +7,7 @@ tags:
 顺序: 156
 ---
 
-## 命题
+## theorem
 
 设 $f,g\in L^p(\mu)$，$1\le p\le\infty$。则 $f+g\in L^p$，且
 $$

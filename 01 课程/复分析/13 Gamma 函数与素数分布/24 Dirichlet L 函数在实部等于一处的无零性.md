@@ -7,7 +7,7 @@ tags:
 顺序: 292
 ---
 
-## 命题
+## theorem
 
 对固定模 $q$ 的[[23 Dirichlet 特征的正交性与剩余类筛选|Dirichlet 特征]] $\chi$，$L(s,\chi)$ 在 $\Re s=1$ 无零点。只有主特征在 $s=1$ 有单极点。对 $\sigma\ge1,\ |t|\ge1$，记 $H=\log(2+|t|)$，则
 

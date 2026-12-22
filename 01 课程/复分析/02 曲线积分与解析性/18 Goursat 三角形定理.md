@@ -10,7 +10,7 @@ tags:
 原稿链接: "[复分析.docx](file:///C:/Users/djh/Desktop/%E7%AC%94%E8%AE%B0/%E5%A4%8D%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## theorem
 
 Cauchy Integral Theorem1:analytic $f:D\to\mathbb{C}$ , $D\subset\mathbb{C}$ open,then $\int_{\left\langle z_{1},z_{2},z_{3}\right\rangle} f=0$
 

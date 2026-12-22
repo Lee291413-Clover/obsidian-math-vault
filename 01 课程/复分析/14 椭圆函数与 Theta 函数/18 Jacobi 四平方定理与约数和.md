@@ -7,7 +7,7 @@ tags:
 顺序: 311
 ---
 
-## 命题
+## theorem
 
 设 $r_k(n)=\#\{\mathbf a\in\mathbb Z^k:\sum a_j^2=n\}$。对任意 $n\ge1$，
 

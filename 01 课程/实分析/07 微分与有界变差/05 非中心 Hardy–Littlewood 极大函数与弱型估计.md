@@ -7,7 +7,7 @@ tags:
 顺序: 240
 ---
 
-## 命题
+## theorem
 
 设 $f\in L^1_{\mathrm{loc}}(\mathbb R^d)$，定义非中心极大函数
 $$

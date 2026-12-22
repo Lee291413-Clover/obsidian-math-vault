@@ -10,7 +10,7 @@ tags:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## theorem
 
 Caratheodory’s Approximation Theorem: algebra $\mathcal{A}\subset\mathcal{P}(X)$ ,def $\mathcal{A}_{\sigma}=\{\bigcup_{1}^{\infty} E_{i}:E_{i}\in\mathcal{A}\}$
 

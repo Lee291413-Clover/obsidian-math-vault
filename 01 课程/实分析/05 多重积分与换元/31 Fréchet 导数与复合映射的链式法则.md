@@ -7,7 +7,7 @@ tags:
 顺序: 196
 ---
 
-## 命题
+## theorem
 
 设 $X,Y,Z$ 为实赋范空间，$G:U\subseteq X\to Y$，$U$ 开。在 $x$ 处若有有界线性算子 $A$ 满足
 $$

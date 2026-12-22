@@ -7,7 +7,7 @@ tags:
 顺序: 381
 ---
 
-## 命题
+## definition
 
 设 $X$ 是局部紧 Hausdorff 空间，正 Borel 测度 $\mu$ 对开集具有紧集内正则性。定义
 $$

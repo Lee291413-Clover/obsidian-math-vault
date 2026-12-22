@@ -10,7 +10,7 @@ tags:
 原稿链接: "[实分析.docx](file:///C:/Users/djh/Desktop/%E5%AE%9E%E5%88%86%E6%9E%90.docx)"
 ---
 
-## 命题
+## proposition
 
 第一类Cantor set: $0<a_{n}<1$ , $C_{n}$ 每一段区间去掉正中间比例为 $a_{n}$ 的一段开区间, $C=\bigcap\limits_{1}^{\infty} C_{n}$
 

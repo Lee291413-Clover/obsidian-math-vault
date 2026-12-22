@@ -7,7 +7,7 @@ tags:
 顺序: 86
 ---
 
-## 命题
+## theorem
 
 在所有实值函数 $f:\mathbb R\to\mathbb R$ 中，**Borel 可测函数全体**是满足下列条件的最小实向量空间 $\mathcal V$。
 

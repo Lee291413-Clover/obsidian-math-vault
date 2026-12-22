@@ -11,7 +11,7 @@ tags:
 原稿定位: ["第 298 段", "第 304 段"]
 ---
 
-## 命题
+## proposition
 
 Proposition $F:\mathbb{R}\to\mathbb{R}$ 单增且右连续,def $\mu_{0}(\sqcup_{1}^{n}(a_{j},b_{j}])=\sum\limits_{1}^{n}[F(b_{j})-F(a_{j})]$ , $\mu_{0}(\varnothing)=0$
 
